@@ -550,6 +550,8 @@ Regola vincolante (Mario, 4/9/2026, RIBADITA il 20/9/2026 — "la sezione confro
 
 Markup di riferimento (già presente e testato in template.html/index.html): due `.duel-side` (left/right) dentro il primo `.duel-grid`, poi un secondo `.duel-grid` con `style="grid-template-columns:1fr; border-top:1px solid var(--rule);"` contenente il solo `.duel-side.third` a piena larghezza. Non modificare il CSS: questo secondo `.duel-grid` con lo style inline è il modo corretto, già previsto dal template, per ottenere la terza voce senza toccare la regola `.duel-grid{grid-template-columns:1fr 1fr;}`.
 
+DIVIETO ASSOLUTO (Mario, 29/11/2026, «non deve capitare mai più»): la terza voce NON va MAI messa dentro la prima `.duel-grid` insieme ad A e B. Prima di `<div class="duel-side third">` ci vuole SEMPRE `</div><div class="duel-grid" style="grid-template-columns:1fr; border-top:1px solid var(--rule);">`. Se la terza finisce nella griglia a 2 colonne resta un grande spazio bianco accanto (successo il 29/11/2026). `strumenti/controlla_pagina.py` ora lo controlla e stampa «ROTTA»: in quel caso NON pubblicare e correggere.
+
 La sezione non deve essere costruita per creare artificialmente un equilibrio 50/50 — la terza voce serve ad aggiungere un elemento verificabile o un'angolazione diversa, non a fare da ago della bilancia forzato.
 
 Se una versione è supportata da prove molto più solide, va detto.

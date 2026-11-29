@@ -10,6 +10,11 @@ Controlla:
    Confronto si sovrappongono, come il 25/11/2026);
 3. una sola nota «Edizione … Orari italiani; eventi soggetti a cambiamenti.»
    (quella del giorno precedente va sostituita, non lasciata).
+4. Confronto (Mario, 29/11/2026, «una volta e per sempre»): la prima
+   .duel-grid contiene SOLO Prospettiva A e B (.duel-side left/right);
+   la terza voce (.duel-side third) sta DA SOLA in una seconda .duel-grid
+   con style="grid-template-columns:1fr; …". Se la terza finisce nella
+   griglia a 2 colonne resta un grande spazio bianco accanto (29/11/2026).
 """
 import re
 import sys
@@ -23,6 +28,7 @@ class Check(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.stack, self.errors, self.outside = [], [], []
+        self.grids, self.grid_open = [], []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -30,6 +36,12 @@ class Check(HTMLParser):
         if tag == 'div' and 'section' in cls and a.get('id'):
             if not any('main-col' in (c or '').split() for _, c, _ in self.stack):
                 self.outside.append((a['id'], self.getpos()[0]))
+        if tag == 'div' and 'duel-grid' in cls:
+            rec = {'line': self.getpos()[0], 'style': (a.get('style') or '').replace(' ', ''), 'sides': []}
+            self.grids.append(rec)
+            self.grid_open.append((len(self.stack), rec))
+        if tag == 'div' and 'duel-side' in cls and self.grid_open:
+            self.grid_open[-1][1]['sides'].append(' '.join(c for c in cls if c != 'duel-side'))
         if tag not in VOID:
             self.stack.append((tag, a.get('class'), self.getpos()[0]))
 
@@ -49,6 +61,8 @@ class Check(HTMLParser):
                     break
         else:
             self.stack.pop()
+        while self.grid_open and self.grid_open[-1][0] >= len(self.stack):
+            self.grid_open.pop()
 
 
 def controlla(path):
@@ -59,6 +73,14 @@ def controlla(path):
     errs = list(p.errors)
     errs += [f'tag non chiuso: <{t}> riga {l}' for t, _, l in p.stack]
     errs += [f'sezione #{i} (riga {l}) fuori da .main-col' for i, l in p.outside]
+    for g in p.grids:
+        sides = g['sides']
+        if 'third' in sides:
+            if sides != ['third'] or 'grid-template-columns:1fr' not in g['style']:
+                errs.append(f'Confronto (riga {g["line"]}): la terza voce deve stare DA SOLA in una seconda .duel-grid '
+                            f'con style="grid-template-columns:1fr; border-top:1px solid var(--rule);" — trovato {sides}')
+        elif len(sides) > 2:
+            errs.append(f'Confronto (riga {g["line"]}): {len(sides)} prospettive nella griglia a 2 colonne {sides}')
     note = re.findall(r'Edizione [^<]{0,60}?Orari italiani; eventi soggetti a cambiamenti', s)
     if path.endswith('index.html') and len(note) > 1:
         errs.append(f'{len(note)} note «Edizione … Orari italiani»: deve essercene una sola -> ' + ' | '.join(note))
