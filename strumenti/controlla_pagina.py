@@ -15,6 +15,8 @@ Controlla:
    la terza voce (.duel-side third) sta DA SOLA in una seconda .duel-grid
    con style="grid-template-columns:1fr; …". Se la terza finisce nella
    griglia a 2 colonne resta un grande spazio bianco accanto (29/11/2026).
+   Dal 29/11/2026 il CSS .duel-side.third{grid-column:1 / -1;} la mette
+   comunque a piena larghezza: la pagina è ROTTA se quella regola manca.
 """
 import re
 import sys
@@ -73,7 +75,12 @@ def controlla(path):
     errs = list(p.errors)
     errs += [f'tag non chiuso: <{t}> riga {l}' for t, _, l in p.stack]
     errs += [f'sezione #{i} (riga {l}) fuori da .main-col' for i, l in p.outside]
+    css_ok = re.search(r'\.duel-side\.third\s*\{[^}]*grid-column\s*:\s*1\s*/\s*-1', s) is not None
+    if p.grids and not css_ok:
+        errs.append('CSS: manca grid-column:1 / -1 in .duel-side.third (terza voce del Confronto a piena larghezza)')
     for g in p.grids:
+        if css_ok:
+            continue
         sides = g['sides']
         if 'third' in sides:
             if sides != ['third'] or 'grid-template-columns:1fr' not in g['style']:
