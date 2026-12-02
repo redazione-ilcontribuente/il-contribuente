@@ -1848,6 +1848,7 @@ Sezione fissa dell'index, approvata da Mario il 10/11/2026. Posizione: subito do
 - Controllo: Google Analytics → Report → Tempo reale (conta solo chi clicca «Accetta»; le visite totali restano in Cloudflare Web Analytics).
 
 ## 61. EDITORIALE (Mario, 10/11/2026)
+- ECCEZIONE (Mario, 02/12/2026): l'editoriale del 2 dicembre 2026 «La Grande Israele si costruisce alla luce del sole…» (sezione `#editoriale`, firma M.B., immagine `assets/editoriali/2026-12-02-grande-israele.jpg`, voce «Editoriale» nell'indice) RESTA ONLINE per i 3 giorni successivi: le parti 1 e 2 del 3, 4 e 5 dicembre 2026 lo copiano IDENTICO (testo, immagine, fonti, firma) nella stessa posizione, prima del Primo piano. Va tolto solo nell'edizione di domenica 6 dicembre 2026.
 - Un editoriale della redazione (sezione `#editoriale`, prima del Confronto) vale SOLO per il giorno in cui è pubblicato. Nell'edizione del giorno dopo va eliminato insieme alla sua voce nel ticker, ai suoi badge e al conteggio delle fonti, a meno che Mario non ne scriva uno nuovo per quel giorno.
 
 ## 62. VIDEO E CONFRONTO — REGOLE DELL'11/11/2026 (Mario)
