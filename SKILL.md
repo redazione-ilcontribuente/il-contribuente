@@ -494,6 +494,14 @@ La domanda editoriale da applicare a ogni paragrafo è:
 - Non si cambia la dimensione dei caratteri né il CSS: si accorcia solo il testo.
 - Esempio. NO: «Stati Uniti, John Bolton condannato a sei mesi di carcere e a una multa di 2,25 milioni di dollari per aver conservato informazioni classificate. In aula ammette: «Ho sbagliato». Trump lo attacca: «Uno sporco individuo»». SÌ: «Bolton condannato a sei mesi di carcere per aver conservato documenti classificati».
 
+## INTRO BREVI — «IL FATTO» E «DA SAPERE PER CAPIRE» (Mario, 05/12/2026, regola permanente; prevale sulla sezione 8 «max 60 parole» e su ogni limite più lungo)
+- Sono un'introduzione, non una notizia: devono occupare poco spazio.
+- **«Il fatto»** (`.duel-fact` del Confronto e di Dall'estero): 1-2 frasi, MASSIMO 30 parole. Solo chi, cosa, dove. Niente citazioni, reazioni o «lo stesso giorno…»: vanno nelle prospettive sotto.
+- **«Da sapere per capire»** (`.context-box` di ogni sezione): MASSIMO 2 frasi e 30 parole. Solo ciò che serve davvero (una definizione o un precedente), niente che sia già nell'articolo.
+- **«In poche parole»** (Dall'estero): una sola frase, massimo 25 parole.
+- Si accorcia solo il testo: grafica, CSS e caratteri non si toccano.
+- Esempio «Il fatto». NO (69 parole): «Venerdì 4 dicembre gli inviati statunitensi Steve Witkoff e Jared Kushner hanno incontrato a Washington i consiglieri per la sicurezza nazionale di Regno Unito, Francia e Germania sulla fine della guerra in Ucraina. Lo stesso giorno il Cremlino ha fatto sapere che…». SÌ (28 parole): «Gli inviati Usa Witkoff e Kushner hanno visto a Washington i consiglieri di Londra, Parigi e Berlino sulla pace in Ucraina. Il Cremlino: Putin non andrà al G20.»
+
 ---
 
 # 14. CONFRONTO TRA FONTI — IL CUORE DEL GIORNALE
