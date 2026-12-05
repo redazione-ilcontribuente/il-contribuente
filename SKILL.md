@@ -487,6 +487,13 @@ La domanda editoriale da applicare a ogni paragrafo è:
 
 **Cosa è successo e perché conta?**
 
+## TITOLI CORTI — REGOLA PERMANENTE (Mario, 05/12/2026, modello New York Times)
+- Ogni titolo (`<h2 class="section-title">`, `<h3>` degli articoli, `.duel-headline`, titolo del Primo piano e del Confronto) è UNA SOLA frase con UN SOLO fatto: massimo 15 parole.
+- Vietato mettere più frasi o più fatti uno dopo l'altro (separati da punti, due punti o virgole), elenchi di cifre e più citazioni. Al massimo una citazione breve, solo se è il fatto.
+- I dettagli (cifre secondarie, reazioni, citazioni, contesto) vanno sotto: il primo paragrafo `<p class="body">` fa da sommario di 2-3 righe, come il New York Times.
+- Non si cambia la dimensione dei caratteri né il CSS: si accorcia solo il testo.
+- Esempio. NO: «Stati Uniti, John Bolton condannato a sei mesi di carcere e a una multa di 2,25 milioni di dollari per aver conservato informazioni classificate. In aula ammette: «Ho sbagliato». Trump lo attacca: «Uno sporco individuo»». SÌ: «Bolton condannato a sei mesi di carcere per aver conservato documenti classificati».
+
 ---
 
 # 14. CONFRONTO TRA FONTI — IL CUORE DEL GIORNALE
