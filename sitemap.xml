@@ -79,6 +79,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ilcontribuente.com/petrolioBasilicata/petrolio.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ilcontribuente.com/archivio.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>

@@ -36,6 +36,7 @@ PAGINE_FISSE = [
     ("dazi/dazi1.html", "daily", "0.7"),
     ("conflittiMondo/conflitto.html", "daily", "0.7"),
     ("glossario/glossario.html", "daily", "0.6"),
+    ("petrolioBasilicata/petrolio.html", "weekly", "0.7"),
     ("archivio.html", "daily", "0.6"),
     ("redazione.html", "monthly", "0.5"),
     ("spazioPartner/comeFunziona.html", "monthly", "0.4"),
