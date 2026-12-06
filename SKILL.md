@@ -152,20 +152,22 @@ L'ordine operativo corretto è:
 ---
 
 # 6. INDICE — STRUTTURA DA RISPETTARE
-L'indice attuale di Il Contribuente è:
+L'indice attuale di Il Contribuente è (aggiornato al 6/12/2026):
 
-1. Confronto
-2. Dall'estero
-3. Italia
-4. Disagio città
-5. Europa
-6. Mondo
-7. Finanza
-8. Benessere
-9. Tecnologia
-10. IA
-11. Immigrazione Italia
-12. Dati Immigrazione
+1. Primo piano
+2. Confronto
+3. Dall'estero
+4. Italia
+5. Cronaca dalle città
+6. Europa
+7. Mondo
+8. Finanza
+9. Benessere
+10. Tecnologia
+11. Intelligenza Artificiale
+12. Immigrazione Italia
+
+Sotto l'indice ci sono le card fisse (`.toc-dashboard-card`), in quest'ordine: Video in evidenza, Cronaca dalle città (video), Dati Immigrazione, Immigrazione in Europa (pagina `immigrazioneEuropa/immigrazione.html`), Sicurezza Pubblica, Petrolio Basilicata (pagina `petrolioBasilicata/petrolio.html`). Dati Immigrazione e Sicurezza Pubblica sono dashboard dentro l'index; Immigrazione in Europa e Petrolio Basilicata sono pagine a sé.
 
 Queste sono le voci da rispettare.
 
@@ -178,7 +180,8 @@ Le notizie sull'immigrazione europea possono essere trattate:
 - nella sezione Europa, quando sono principalmente una notizia europea;
 - nella sezione Immigrazione Italia, quando riguardano l'Italia;
 - nel Confronto, quando esiste un vero contrasto di prospettive;
-- nei Dati Immigrazione, quando si tratta di dati e serie statistiche.
+- nei Dati Immigrazione, quando si tratta di dati e serie statistiche;
+- nella pagina fissa «Immigrazione in Europa», che aggiorna ogni mattina la parte 3.
 
 L'ordine delle sezioni deve rimanere invariato.
 
@@ -258,16 +261,17 @@ Può contenere:
 
 Non deve diventare un resoconto del lavoro della redazione.
 
-REGOLA VINCOLANTE (Mario, 20/10/2026, sostituisce la regola del 20/9/2026 sui 3-5 frasi): il box "Da sapere per capire" di OGNI sezione deve essere BREVE, non un articolo prima dell'articolo. LUNGHEZZA MASSIMA: 2-3 frasi e al massimo 60 parole. Solo il contesto indispensabile (un precedente, un dato, una definizione), niente cronaca e niente ripetizione degli articoli. Vale SOLO per la rassegna stampa quotidiana (`index.html`: tutte le sue sezioni, Confronto incluso), ogni giorno; NON per gli approfondimenti fissi, le dashboard e «I fatti della settimana».
+REGOLA VINCOLANTE (Mario, 20/10/2026, aggiornata il 05/12/2026): il box "Da sapere per capire" di OGNI sezione deve essere BREVE, non un articolo prima dell'articolo. LUNGHEZZA MASSIMA: 2 frasi e al massimo 30 parole (regola «Intro brevi» del 05/12/2026, sezione 13). Solo il contesto indispensabile (un precedente, un dato, una definizione), niente cronaca e niente ripetizione degli articoli. Vale SOLO per la rassegna stampa quotidiana (`index.html`: tutte le sue sezioni, Confronto incluso), ogni giorno; NON per gli approfondimenti fissi, le dashboard e «I fatti della settimana».
 
 ---
 
 # 9. IMMAGINI — RICERCA E SELEZIONE AUTONOMA
 
 ## REGOLA PRIORITARIA — SOLO FOTO LIBERE (Mario, 25/10/2026, prevale su tutto il resto della sezione e su ogni altra regola sulle immagini)
-- In TUTTA la rassegna (`index.html`: Confronto con le 3 prospettive, Dall'estero, Italia, Disagio città, Europa, Mondo, Finanza, Benessere, Tecnologia, IA, Immigrazione Italia) si usano SOLO fotografie libere: pubblico dominio, CC0, CC BY, CC BY-SA, da **Wikimedia Commons**.
+- In TUTTA la rassegna (`index.html`: Confronto con le 3 prospettive, Dall'estero, Italia, Cronaca dalle città, Europa, Mondo, Finanza, Benessere, Tecnologia, IA, Immigrazione Italia) si usano SOLO fotografie libere: pubblico dominio, CC0, CC BY, CC BY-SA, da **Wikimedia Commons**.
 - VIETATO: og:image dei giornali, foto di agenzie (Ansa, Reuters, AP, AFP, Getty, LaPresse…), licenze NC/ND, "fair use", immagini IA.
 - Inserimento: `src="https://commons.wikimedia.org/wiki/Special:FilePath/<nome file codificato>?width=1280"` con `referrerpolicy="no-referrer"`, una per card, tutte diverse.
+- STATO AL 06/12/2026: le istruzioni attuali delle parti 1, 2 e 3 usano `Special:FilePath/<nome>?width=1280` con `referrerpolicy="no-referrer"` (come nella riga sopra) e l'index pubblicato usa questo formato. L'indirizzo diretto upload.wikimedia.org descritto qui sotto non è applicato dalle attività notturne: va reintrodotto solo se Mario lo chiede.
 - AGGIORNAMENTO (Mario, 26/11/2026, prevale sulla riga sopra per `index.html` e `template.html`): Google non può aprire gli indirizzi «Special:FilePath» (vietati dal robots.txt di Wikimedia), quindi le foto non risultano a Google. Nell'index si usa l'indirizzo diretto di upload.wikimedia.org con la riserva automatica sul vecchio indirizzo:
   `src="https://upload.wikimedia.org/wikipedia/commons/thumb/<h[0]>/<h[0:2]>/<NOME>/1280px-<NOME>" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/<NOME>?width=1280'"`
   dove `<NOME>` è il nome del file con gli spazi sostituiti da `_` e codificato per URL (`urllib.parse.quote(nome, safe="(),-_.")`, apostrofo compreso come %27), e `h = hashlib.md5(nome_con_underscore.encode('utf-8')).hexdigest()`. Solo per jpg, jpeg, png, gif, webp; per altri formati resta Special:FilePath. Il link «Foto:» alla pagina File: di Commons resta invariato. Mai togliere l'`onerror`: se l'indirizzo diretto non carica, il browser usa da solo quello vecchio.
@@ -299,7 +303,7 @@ REGOLA VINCOLANTE E PERMANENTE — IMMAGINI TUTTE NUOVE OGNI GIORNO (Mario, 26/1
 - Nessuna foto (stesso file di Wikimedia Commons) già usata nelle edizioni dei 7 giorni precedenti.
 - Anche quando la persona, il luogo o l'istituzione è lo stesso (es. Zelensky, Meloni, la Borsa di Milano), usare uno scatto diverso.
 - Controllo obbligatorio con script prima del push: confrontare i nomi file delle foto di oggi con quelli delle edizioni degli ultimi 7 giorni (`rassegne/AAAA-MM-GG.html` e cronologia git di `index.html`). Se anche una sola foto coincide, sostituirla prima di pubblicare. Il nome del file si legge dal link «Foto:» (`https://commons.wikimedia.org/wiki/File:<nome>`), che è uguale con entrambi i formati di `src` (upload.wikimedia.org o Special:FilePath); confrontarlo dopo aver decodificato l'URL e sostituito `_` con spazio.
-- Restano valide le regole su licenze libere, autore e licenza verificati e foto inerenti alla notizia (sezioni 57 e 65). Non riguarda dashboard fisse, Petrolio Basilicata, Spazio partner e anteprime dei video.
+- Restano valide le regole su licenze libere, autore e licenza verificati e foto inerenti alla notizia (sezioni 57 e 65). Non riguarda le dashboard fisse (Dati Immigrazione; Sicurezza Pubblica, che ha una foto fissa), la pagina Petrolio Basilicata, lo Spazio partner e le anteprime dei video.
 
 Controllo obbligatorio prima di pubblicare: verificare tutte le immagini effettivamente usate nell'edizione e assicurarsi che non ci siano duplicati. Se un doppione emerge, sostituirlo con un'altra immagine pertinente e distinta. Non rimuovere l'immagine dal secondo articolo: continuare la ricerca finché ogni articolo dispone di una propria immagine distinta e pertinente.
 
@@ -323,10 +327,10 @@ Resta fermo quanto segue:
 
 ## Dimensione e resa delle immagini nelle card
 
-Le immagini degli articoli devono avere maggiore presenza visiva rispetto alle versioni precedenti della rassegna, senza alterare la struttura generale del template. Devono essere un poco più grandi in TUTTA la rassegna stampa, comprese le tre prospettive del Confronto e le card di Petrolio Basilicata.
+Le immagini degli articoli devono avere maggiore presenza visiva rispetto alle versioni precedenti della rassegna, senza alterare la struttura generale del template. Devono essere un poco più grandi in TUTTA la rassegna stampa, comprese le tre prospettive del Confronto (le card degli articoli della pagina Petrolio Basilicata mantengono il loro formato).
 
 - REGOLA AGGIORNATA (Mario, 25/10/2026, sostituisce i 145/120 px): immagini GRANDI in tutta la rassegna, come la foto della notizia MotoGP del 25/10. Desktop/tablet: altezza `.article-image` **420 px**; mobile (≤640px): **230 px**.
-- Applicata nell'index con il blocco `<style id="immagini-grandi">` in `<head>`, che vale per le sezioni `#ultime-news`, `#confronto` (3 prospettive), `#estero`, `#italia`, `#disagio`, `#europa`, `#mondo`, `#finanza`, `#benessere`, `#tecnologia`, `#ia`, `#immigrazione-italia`. Va copiato IDENTICO ogni giorno, mai rimosso. Non riguarda le dashboard fisse (Dati Immigrazione, Sicurezza Pubblica, Petrolio Basilicata).
+- Applicata nell'index con il blocco `<style id="immagini-grandi">` in `<head>`, che vale per le sezioni `#ultime-news`, `#confronto` (3 prospettive), `#estero`, `#italia`, `#disagio`, `#europa`, `#mondo`, `#finanza`, `#benessere`, `#tecnologia`, `#ia`, `#immigrazione-italia`. Va copiato IDENTICO ogni giorno, mai rimosso. Non riguarda le dashboard fisse (Dati Immigrazione, Sicurezza Pubblica) né la pagina Petrolio Basilicata. Eccezione: la foto fissa di Sicurezza Pubblica ha le stesse dimensioni (420/230 px) con il suo blocco `<style id="sicurezza-foto">` (sezione 67).
 - AGGIORNAMENTO (Mario, 05/12/2026): la regola vale per TUTTE le sezioni, presenti e future (anche Editoriale/Approfondimento e ogni sezione nuova), non più per un elenco di id. Selettore: `.section:not(#primo-piano):not(#petrolio-basilicata):not(#sicurezza-pubblica):not(#dati-immigrazione) .article-image` (420 px desktop, 230 px mobile). Il Primo piano resta con il suo blocco `primo-piano-css` (più grande); le dashboard fisse restano escluse. Il blocco è anche in `template.html`.
 - Usare `object-fit: cover` per mantenere la card ordinata e riempire correttamente lo spazio.
 - L'immagine non deve diventare sproporzionata o dominare il testo: deve valorizzare visivamente l'articolo mantenendo l'equilibrio del template.
@@ -371,37 +375,19 @@ REGOLA VINCOLANTE E PERMANENTE (Mario, 20/9/2026): le sezioni NON mostrano più 
 ---
 
 # 11. NUMERO DI ARTICOLI
-Il giornale deve essere PIENO E CORPOSO.
+Il giornale deve essere pieno ma leggero da produrre (regola «Rassegna leggera», sezione 58). Numero di articoli per sezione, aggiornato al 6/12/2026:
 
-Per le sezioni principali a formato articoli, lo standard è:
+- Primo piano → 1 articolo lungo (parte 1);
+- Confronto → sempre 3 voci (parte 1);
+- Italia, Cronaca dalle città, Europa, Mondo → 3 articoli ciascuna (parte 1);
+- Immigrazione Italia → 2 articoli (parte 1);
+- Dall'estero → 1 notizia con due versioni opposte + 1 articolo normale (parte 2);
+- Finanza, Benessere, Tecnologia → 3 articoli ciascuna (parte 2);
+- Intelligenza Artificiale → 2 articoli (parte 2).
 
-- 4 articoli;
-- 1 lead;
-- 3 articoli successivi.
+Se una sezione ha più articoli, va riportata a questo numero (il primo resta `class="article lead"`). Se non ci sono abbastanza notizie fresche (massimo 12 ore), meglio meno articoli (minimo 1) che una notizia vecchia.
 
-Lo standard di 4 vale per:
-
-- Italia;
-- Disagio città;
-- Europa;
-- Mondo;
-- Finanza;
-- Benessere;
-- Tecnologia.
-
-Per Dall'estero e IA:
-
-- minimo 2;
-- massimo 4.
-
-Per Immigrazione Italia:
-
-- minimo 2;
-- massimo 4.
-
-Confronto non rientra nella regola numerica standard perché utilizza un formato editoriale differente.
-
-Dati Immigrazione non rientra nella regola perché è una dashboard.
+Dati Immigrazione e Sicurezza Pubblica non rientrano nella regola perché sono dashboard.
 
 ### Regola anti-filler
 
@@ -428,7 +414,7 @@ Gli articoli devono essere brevi e densi di fatti: meno parole, stesse informazi
 
 Obiettivo indicativo:
 
-REGOLA VINCOLANTE (Mario, 20/10/2026, sostituisce i 250-350 parole): articoli più corti in TUTTA la rassegna del giorno (`index.html`: Confronto e le sue 3 prospettive, tutte le sezioni dell'indice). Lunghezza: **180-230 parole per articolo, MASSIMO 250**. La regola NON riguarda gli approfondimenti fissi (SuperPotenze, sanzioni, immigrazioneEuropa, guerre, glossario, dazi, conflittiMondo), le dashboard e «I fatti della settimana».
+REGOLA VINCOLANTE (Mario, 20/10/2026, sostituisce i 250-350 parole): articoli più corti in TUTTA la rassegna del giorno (`index.html`: Confronto e le sue 3 prospettive, tutte le sezioni dell'indice). Lunghezza: **150-200 parole per articolo** (aggiornato: istruzioni delle parti 1 e 2; il Primo piano 250-320 parole). La regola NON riguarda gli approfondimenti fissi (SuperPotenze, sanzioni, immigrazioneEuropa, guerre, glossario, dazi, conflittiMondo), le dashboard e «I fatti della settimana».
 
 La priorità non è raggiungere un numero artificiale di parole, ma fornire informazioni sufficienti.
 
@@ -495,7 +481,7 @@ La domanda editoriale da applicare a ogni paragrafo è:
 - Non si cambia la dimensione dei caratteri né il CSS: si accorcia solo il testo.
 - Esempio. NO: «Stati Uniti, John Bolton condannato a sei mesi di carcere e a una multa di 2,25 milioni di dollari per aver conservato informazioni classificate. In aula ammette: «Ho sbagliato». Trump lo attacca: «Uno sporco individuo»». SÌ: «Bolton condannato a sei mesi di carcere per aver conservato documenti classificati».
 
-## INTRO BREVI — «IL FATTO» E «DA SAPERE PER CAPIRE» (Mario, 05/12/2026, regola permanente; prevale sulla sezione 8 «max 60 parole» e su ogni limite più lungo)
+## INTRO BREVI — «IL FATTO» E «DA SAPERE PER CAPIRE» (Mario, 05/12/2026, regola permanente; già riportata nella sezione 8)
 - Sono un'introduzione, non una notizia: devono occupare poco spazio.
 - **«Il fatto»** (`.duel-fact` del Confronto e di Dall'estero): 1-2 frasi, MASSIMO 30 parole. Solo chi, cosa, dove. Niente citazioni, reazioni o «lo stesso giorno…»: vanno nelle prospettive sotto.
 - **«Da sapere per capire»** (`.context-box` di ogni sezione): MASSIMO 2 frasi e 30 parole. Solo ciò che serve davvero (una definizione o un precedente), niente che sia già nell'articolo.
@@ -686,7 +672,7 @@ Privilegiare notizie che abbiano un impatto concreto o un peso politico/sociale 
 
 ---
 
-# 20. DISAGIO CITTÀ
+# 20. CRONACA DALLE CITTÀ (ex «Cronaca dalle città», id `#disagio`)
 Copre:
 
 - criminalità;
@@ -1024,7 +1010,7 @@ Regola permanente (Mario, 3/9/2026): questa sezione contiene SOLO ED ESCLUSIVAME
 
 Selezionare esattamente 5 voci: le 5 cose più importanti che accadono nel mondo in quella giornata specifica (possono includere, quando pertinenti quel giorno: eventi politici, decisioni prese o annunciate, dati economici pubblicati, appuntamenti internazionali, eventi tecnologici, scadenze normative che scadono proprio oggi). Non è un calendario di cose future: se un fatto non sta accadendo OGGI, non va in agenda, anche se è rilevante e imminente (va eventualmente nel corpo dell'articolo della sezione pertinente, non qui).
 
-Non forzare a 5 se davvero non ci sono 5 fatti mondiali abbastanza rilevanti nella giornata: meglio 3-4 voci solide che riempire con notizie minori (stessa logica anti-filler della sezione 10).
+Le voci sono SEMPRE ESATTAMENTE 5 (Mario, 06/12/2026): la parte 2 ne mette 5; se ne mancano, la parte 3 le completa la mattina con fatti di oggi verificati. Mai eventi inventati o non verificati: se proprio non si trovano 5 fatti certi, si mettono quelli verificati e lo si scrive nel report.
 
 FORMATO OBBLIGATORIO (Mario, 19/10/2026, "da oggi in poi sempre"): per ogni avvenimento il titolo (luogo · ora, es. «Pechino · 04:00», «Teheran · oggi») sta su una riga SOPRA, e sotto c'è il testo, MOLTO BREVE: una sola frase corta (circa 10-15 parole) con una sola fonte tra parentesi. Niente testi lunghi, niente seconde frasi. Esempio:
 
@@ -1110,7 +1096,7 @@ Prima della pubblicazione verificare:
 
 ### Agenda
 - "Cosa succede oggi" contiene solo fatti della data di pubblicazione odierna, a livello mondiale, non scadenze future né eventi passati;
-- al massimo 5 voci, senza filler per raggiungere quel numero.
+- esattamente 5 voci, tutte verificate (Mario, 06/12/2026).
 
 ---
 
@@ -1168,7 +1154,7 @@ REGOLA AGGIORNATA E VINCOLANTE (Mario, 20/9/2026, sostituisce l'ordine precedent
 
 Ordine obbligatorio:
 
-1. **Da sapere per capire** — breve contesto indispensabile per comprendere la notizia (vedi sezione 8: massimo 2-3 frasi e 60 parole).
+1. **Da sapere per capire** — breve contesto indispensabile per comprendere la notizia (vedi sezione 8: massimo 2 frasi e 30 parole).
 2. **Il fatto** — apertura immediata con **3-4 frasi** chiare e informative, circa 60-80 parole (sempre visibile; regola del 20/10/2026).
 3. **Approfondimento** — contenuto completo, dati, reazioni, contesto e confronto tra fonti (nascosto di default in `.body-extra`, compare quando l'articolo viene espanso).
 4. **Fonte/i** — in fondo al contenuto, sempre visibile.
@@ -1189,16 +1175,16 @@ La struttura HTML/CSS/JS deve essere uniforme in tutte le sezioni, così l'utent
 # 41. SEZIONI FISSE EXTRA (fuori indice) — MAI TOCCARE SENZA CHIEDERE
 Oltre all'indice standard della sezione 5, il sito pubblicato include altre sezioni/dashboard fisse che Mario ha aggiunto nel tempo direttamente nelle edizioni, e che NON fanno parte dell'indice/della lista di sezioni da riscrivere ogni giorno:
 
-- Sezione "Approfondimenti fissi" (sidebar, id `approfondimenti`) — link fissi (Geopolitica, Conflitti nel mondo, Guerre, Dazi, Sanzioni, Glossario) e box "Termine del giorno"/statistiche;
+- Sezione "Approfondimenti fissi" (sidebar, id `approfondimenti`) — link fissi (Geopolitica, Conflitti nel mondo, Guerre, Dazi, Sanzioni, Glossario) e box "Termine del giorno"/statistiche. Petrolio Basilicata NON va in questo elenco (Mario, 06/12/2026): sta solo nelle card Dashboard sotto l'indice;
 - Box "Spazio partner" (classe `partner-box`, sotto la card "I fatti della settimana"), pagina `spazioPartner/comeFunziona.html` e pagine sponsor `spazioPartner/bitetti/`, `lucana/`, `testigrosso/` — MAI TOCCARE, vedi sezione 51;
-- Dashboard "Sicurezza Pubblica" (id `sicurezza-pubblica`);
-- Dashboard "Petrolio Basilicata" (id `petrolio-basilicata`), con la sotto-lista "Le ultime notizie" — REGOLA ASSOLUTA E PERMANENTE (ribadita 20/9/2026): tutte le notizie di questa sotto-lista devono SEMPRE essere affiancate in orizzontale, per sempre, su ogni dispositivo, senza alcuna eccezione futura.
+- Dashboard "Sicurezza Pubblica" (id `sicurezza-pubblica`), con la foto fissa in cima (sezione 67);
+- Pagina "Petrolio Basilicata" (`petrolioBasilicata/petrolio.html`, dal 06/12/2026 non è più una sezione in fondo all'index): numeri, cartina, cronologia, grafici, processi e la sotto-lista "Le ultime notizie" — REGOLA ASSOLUTA E PERMANENTE (ribadita 20/9/2026): tutte le notizie di questa sotto-lista devono SEMPRE essere affiancate in orizzontale, su ogni dispositivo. La pagina si aggiorna SOLO quando lo chiede Mario: nessuna parte (1, 2, 3) la tocca.
 
 Regola vincolante e assoluta (Mario, 16/9/2026, ribadita più volte): queste sezioni, e la dashboard "Dati Immigrazione" dell'indice standard, vanno copiate IDENTICHE da un'edizione all'altra — layout, HTML e CSS non vanno mai rigenerati, riscritti o "corretti" di propria iniziativa, nemmeno per sistemare un bug di stile evidente. Se emerge un problema (es. un layout che sembra rotto), or se Mario segnala che qualcosa in una di queste sezioni non va, si spiega la diagnosi e si PROPONE la correzione, ma si chiede sempre conferma esplicita prima di modificare il codice di queste sezioni. Aggiornare solo i dati/testo/date al loro interno quando esplicitamente richiesto.
 
 ## Regola permanente — mappa cliccabile "Petrolio Basilicata"
 
-La mappa della dashboard **Petrolio Basilicata** deve essere una vera mappa geografica del **Sud Italia**, con Basilicata correttamente rappresentata nel contesto di Campania, Molise, Puglia e Calabria. Non usare sagome inventate, approssimative o cartine decorative che deformano i confini.
+La mappa della pagina **Petrolio Basilicata** (`petrolioBasilicata/petrolio.html`) deve essere una vera mappa geografica del **Sud Italia**, con Basilicata correttamente rappresentata nel contesto di Campania, Molise, Puglia e Calabria. Non usare sagome inventate, approssimative o cartine decorative che deformano i confini.
 
 La mappa deve essere **cliccabile e realmente funzionante con la stessa logica/interazione della mappa della pagina "Immigrazione in Europa"**: stesso principio di mappa SVG/territoriale interattiva, area geografica cliccabile, zoom/focus, pulsante di ritorno alla mappa intera e punti/marker cliccabili collegati alle relative informazioni.
 
@@ -1223,12 +1209,15 @@ La "regola universale di layout" della sezione 6 (1 articolo pieno, 2 impilati, 
 # 42. PROCEDURA OPERATIVA QUOTIDIANA E CONSEGNA
 Regola vincolante (Mario, 9/10/2026, sostituisce la procedura del 16/9/2026), ogni mattina:
 
-1. Creare l'edizione del giorno nel nuovo `index.html` (contenuti e date aggiornate, stesso layout/template di sempre).
-2. Aggiornare gli approfondimenti: `SuperPotenze`, `sanzioni`, `immigrazioneEuropa`, `guerre`, `glossario` (nuovi termini comparsi nell'edizione, conteggi aggiornati), `dazi`, `conflittiMondo` — stessa struttura/codice, cambiano solo testi, dati e date.
-3. Pubblicare: il push su GitHub lo fa Claude (consenso esplicito e permanente di Mario), solo per `index.html` e le 7 cartelle sopra. Cloudflare pubblica il sito da solo dopo il push. Prima del push: `git fetch` + rebase; mai `push --force`.
-4. Mandare a Mario un mini report di quello che è stato fatto.
+Il lavoro è diviso in tre attività programmate (aggiornato al 6/12/2026):
 
-OGNI LUNEDÌ (Mario, 19/10/2026; AGGIORNATO 23/11/2026): «I fatti della settimana» NON li fa più la parte 2: li fa per sempre la parte 3 (archivio del mattino). La parte 3 aggiorna «I fatti della settimana» (`settimana/fatti.html`, regole nella sezione 50, settimana da lunedì a domenica precedenti) e le date della card nell'index (`week-card-dates`). In quel giorno `settimana/fatti.html` rientra tra i file da pubblicare insieme a `index.html` e alle 7 cartelle.
+1. PARTE 1 (03:00): Primo piano, Confronto, Italia, Cronaca dalle città, Europa, Mondo, Immigrazione Italia, date e `sitemap.xml` (lastmod). Pubblica solo `index.html` e `sitemap.xml`.
+2. PARTE 2 (04:03): Dall'estero, Finanza, Benessere, Tecnologia, IA, ticker, market bar, citazioni, «Cosa succede oggi» (5 voci), badge e fonti, termine del giorno, video. Pubblica solo `index.html`. NON tocca gli approfondimenti fissi.
+3. PARTE 3 (05:41): archivio dell'edizione di ieri, controlli (prima pagina integra, sezioni rimaste dal giorno prima, agenda a 5 voci, canonical/robots, nomi del giornale nel JSON-LD, foto esistenti), aggiornamento OGNI MATTINA dei 7 approfondimenti fissi (`SuperPotenze`, `conflittiMondo`, `guerre`, `dazi`, `sanzioni`, `immigrazioneEuropa`, `glossario`: solo testi, dati e date quando c'è una novità; nel glossario 0-5 termini nuovi al giorno), il lunedì «I fatti della settimana», e il report a Mario con le 5 notizie principali.
+
+Il push su GitHub lo fa Claude (consenso esplicito e permanente di Mario). Cloudflare pubblica il sito da solo dopo il push. Prima del push: `git fetch` + rebase; mai `push --force`.
+
+OGNI LUNEDÌ (Mario, 19/10/2026; AGGIORNATO 23/11/2026): «I fatti della settimana» NON li fa più la parte 2: li fa per sempre la parte 3 (archivio del mattino). La parte 3 aggiorna «I fatti della settimana» (`settimana/fatti.html`, regole nella sezione 50, settimana da lunedì a domenica precedenti) e le date della card nell'index (`week-card-dates`). In quel giorno `settimana/fatti.html` rientra tra i file che la parte 3 pubblica.
 
 ARCHIVIO DELLE EDIZIONI — RIATTIVATO (Mario, 17/11/2026, sostituisce il divieto del 9/10/2026; serve per portare visite da Google):
 - Ogni giorno alle 05:41 l'attività programmata «Il_Contribuente-archivio» (separata dalle parti 1 e 2) lancia dalla cartella del repo: `python3 strumenti/archivia.py`. Le parti 1 e 2 non toccano l'archivio.
@@ -1401,14 +1390,14 @@ La sezione **“Mappa delle notizie”** NON deve essere una semplice raccolta d
 La mappa deve essere **alimentata dagli articoli effettivamente presenti nell’edizione del giorno** nelle seguenti tre sezioni dell’indice:
 
 - **Italia**;
-- **Disagio città**;
+- **Cronaca dalle città**;
 - **Europa**.
 
 Queste tre voci dell’indice e la Mappa delle notizie devono quindi utilizzare gli stessi articoli dell’edizione corrente.
 
 ## Funzionamento obbligatorio
 
-Per ogni articolo pubblicato nelle sezioni **Italia**, **Disagio città** ed **Europa**:
+Per ogni articolo pubblicato nelle sezioni **Italia**, **Cronaca dalle città** ed **Europa**:
 
 1. identificare la località geografica principale della notizia;
 2. collegare l’articolo a tale località nella Mappa delle notizie;
@@ -1418,16 +1407,16 @@ Per ogni articolo pubblicato nelle sezioni **Italia**, **Disagio città** ed **E
 
 Esempio vincolante:
 
-- se nella sezione **Disagio città** è presente un articolo relativo a un omicidio avvenuto a **Catania**, la Mappa delle notizie deve mostrare **Catania** e quel punto deve essere collegato a quello specifico articolo;
+- se nella sezione **Cronaca dalle città** è presente un articolo relativo a un omicidio avvenuto a **Catania**, la Mappa delle notizie deve mostrare **Catania** e quel punto deve essere collegato a quello specifico articolo;
 - se nella sezione **Italia** sono presenti articoli relativi a **Roma**, **Milano** e **Napoli**, le rispettive località devono comparire nella mappa e devono essere associate agli articoli corretti;
 - lo stesso principio vale per la sezione **Europa**, con città e località europee pertinenti alle notizie pubblicate.
 
-## Collegamento con i filtri Italia / Disagio città / Europa
+## Collegamento con i filtri Italia / Cronaca dalle città / Europa
 
-I controlli **Italia**, **Disagio città** ed **Europa** presenti nella sezione Mappa delle notizie devono funzionare come filtri degli articoli geolocalizzati:
+I controlli **Italia**, **Cronaca dalle città** ed **Europa** presenti nella sezione Mappa delle notizie devono funzionare come filtri degli articoli geolocalizzati:
 
 - clic su **Italia** → mostra i marker/località derivati dagli articoli della sezione Italia;
-- clic su **Disagio città** → mostra i marker/località derivati dagli articoli della sezione Disagio città;
+- clic su **Cronaca dalle città** → mostra i marker/località derivati dagli articoli della sezione Cronaca dalle città;
 - clic su **Europa** → mostra i marker/località derivati dagli articoli della sezione Europa.
 
 Il filtro NON deve limitarsi a portare il lettore alla sezione HTML corrispondente.
@@ -1436,7 +1425,7 @@ Il filtro NON deve limitarsi a portare il lettore alla sezione HTML corrisponden
 
 È vietato lasciare nella Mappa delle notizie località, marker, titoli o collegamenti appartenenti a edizioni precedenti quando i relativi articoli non sono presenti nell’edizione corrente.
 
-A ogni nuova rassegna la mappa deve essere rigenerata/aggiornata utilizzando esclusivamente gli articoli effettivamente pubblicati quel giorno nelle sezioni Italia, Disagio città ed Europa.
+A ogni nuova rassegna la mappa deve essere rigenerata/aggiornata utilizzando esclusivamente gli articoli effettivamente pubblicati quel giorno nelle sezioni Italia, Cronaca dalle città ed Europa.
 
 La Mappa delle notizie è quindi una **rappresentazione geografica dinamica degli articoli dell’edizione corrente**, non un elemento editoriale indipendente.
 
@@ -1469,10 +1458,10 @@ Il template resta la fonte di verità per l’aspetto e il comportamento grafico
 Prima di generare l’HTML definitivo verificare che:
 
 1. tutti gli articoli di **Italia** che possiedono una località identificabile siano presenti nella mappa;
-2. tutti gli articoli di **Disagio città** che possiedono una località identificabile siano presenti nella mappa;
+2. tutti gli articoli di **Cronaca dalle città** che possiedono una località identificabile siano presenti nella mappa;
 3. tutti gli articoli di **Europa** che possiedono una località identificabile siano presenti nella mappa;
 4. ogni marker punti all’articolo corretto;
-5. i filtri Italia / Disagio città / Europa mostrino gli articoli della categoria corretta;
+5. i filtri Italia / Cronaca dalle città / Europa mostrino gli articoli della categoria corretta;
 6. non siano rimasti marker o articoli di edizioni precedenti;
 7. eventuali località con più articoli non causino la perdita di nessuna notizia;
 8. i collegamenti continuino a funzionare anche dopo l’uso di `Continua a leggere / Mostra meno` e della navigazione interna della pagina.
@@ -1482,15 +1471,15 @@ Questa verifica fa parte del controllo finale obbligatorio dell’edizione quoti
 
 ## FILTRI ESCLUSIVI DELLA MAPPA DELLE NOTIZIE — REGOLA VINCOLANTE
 
-I tre controlli **Italia**, **Disagio città** ed **Europa** della sezione **Mappa delle notizie** sono filtri **mutuamente esclusivi**.
+I tre controlli **Italia**, **Cronaca dalle città** ed **Europa** della sezione **Mappa delle notizie** sono filtri **mutuamente esclusivi**.
 
 Quando il lettore seleziona una voce, la mappa deve mostrare **esclusivamente** i marker e gli articoli appartenenti a quella stessa sezione dell’indice:
 
 - **Italia** → mostra SOLO località, marker e articoli presenti nella sezione `#italia`;
-- **Disagio città** → mostra SOLO località, marker e articoli presenti nella sezione `#disagio`;
+- **Cronaca dalle città** → mostra SOLO località, marker e articoli presenti nella sezione `#disagio`;
 - **Europa** → mostra SOLO località, marker e articoli presenti nella sezione `#europa`.
 
-È vietato mescolare nella stessa visualizzazione marker o articoli provenienti dalle altre due categorie. Per esempio, mentre è attivo **Italia**, nessuna notizia appartenente a **Disagio città** o **Europa** deve essere visibile nel pannello della mappa, nei marker, nelle etichette o nell’elenco degli articoli.
+È vietato mescolare nella stessa visualizzazione marker o articoli provenienti dalle altre due categorie. Per esempio, mentre è attivo **Italia**, nessuna notizia appartenente a **Cronaca dalle città** o **Europa** deve essere visibile nel pannello della mappa, nei marker, nelle etichette o nell’elenco degli articoli.
 
 Il filtro deve agire sui dati reali dell’edizione corrente e non su elenchi statici. A ogni apertura della Mappa delle notizie il codice deve rileggere gli articoli correnti della categoria selezionata, usando gli attributi geografici dell’articolo e il suo ID.
 
@@ -1500,9 +1489,9 @@ Se più articoli della categoria attiva appartengono alla stessa località, il m
 
 Prima della pubblicazione testare separatamente i tre pulsanti:
 
-1. clic su **Italia**: zero articoli di Disagio città ed Europa;
-2. clic su **Disagio città**: zero articoli di Italia ed Europa;
-3. clic su **Europa**: zero articoli di Italia e Disagio città;
+1. clic su **Italia**: zero articoli di Cronaca dalle città ed Europa;
+2. clic su **Cronaca dalle città**: zero articoli di Italia ed Europa;
+3. clic su **Europa**: zero articoli di Italia e Cronaca dalle città;
 4. ogni marker deve aprire esclusivamente articoli della categoria selezionata;
 5. cambiando filtro, marker, etichette, località, titolo e lista articoli della visualizzazione precedente devono essere rimossi e sostituiti con quelli del nuovo filtro;
 6. chiudendo e riaprendo la mappa su una categoria diversa non devono restare dati della categoria precedentemente selezionata.
@@ -1551,7 +1540,7 @@ Esempio: se l'articolo parla di **Giugliano**, il marker deve essere Giugliano e
 I filtri sono mutuamente esclusivi:
 
 - `Italia` legge esclusivamente gli articoli dentro `#italia`;
-- `Disagio città` legge esclusivamente gli articoli dentro `#disagio`;
+- `Cronaca dalle città` legge esclusivamente gli articoli dentro `#disagio`;
 - `Europa` legge esclusivamente gli articoli dentro `#europa`.
 
 A ogni cambio filtro il codice deve:
@@ -1572,7 +1561,7 @@ Quando cambia una notizia, durante la costruzione dell'edizione devono essere ag
 
 ### Test obbligatorio prima della pubblicazione
 
-Per TUTTI gli articoli di Italia, Disagio città ed Europa verificare automaticamente:
+Per TUTTI gli articoli di Italia, Cronaca dalle città ed Europa verificare automaticamente:
 
 1. presenza di ID univoco;
 2. presenza di `data-geo-name`, `data-geo-lat`, `data-geo-lng`;
@@ -1614,11 +1603,11 @@ Aggiornare obbligatoriamente:
 
 - tutte le notizie di tutte le sezioni;
 - titoli, sottotitoli, testi, fonti e link;
-- le 3 notizie principali di apertura;
+- Primo piano;
 - sezione **Confronto** e le sue 3 prospettive;
 - Dall’estero;
 - Italia;
-- Disagio città;
+- Cronaca dalle città;
 - Europa;
 - Mondo;
 - Finanza;
@@ -1626,7 +1615,6 @@ Aggiornare obbligatoriamente:
 - Tecnologia;
 - IA;
 - Immigrazione Italia;
-- Immigrazione Europa;
 - Agenda;
 - Citazione del giorno;
 - KPI e dati di mercato;
@@ -1800,13 +1788,13 @@ Le attività notturne (parte 1 e parte 2) partono dall'index pubblicato: box e C
 
 ---
 
-# 52. REPORT MATTUTINO — 3 NOTIZIE PRINCIPALI
-Regola permanente (Mario, 14/10/2026): il mini report mattutino a Mario deve aprirsi SEMPRE con le 3 principali notizie del giorno (una riga ciascuna), poi il resto del report.
+# 52. REPORT MATTUTINO — 5 NOTIZIE PRINCIPALI
+Regola permanente (Mario, 14/10/2026; aggiornata il 17/11/2026): il report mattutino della parte 3 si apre SEMPRE con le 5 principali notizie del giorno (titolo in grassetto e 1-2 frasi semplici ciascuna), poi le righe di controllo (archivio, prima pagina, sezioni vecchie e agenda, canonical e robots, nomi del giornale, foto, approfondimenti fissi; il lunedì «I fatti della settimana»).
 
 
 
 ## 53. Immigrazione in Europa (Mario, 24/10/2026)
-- Il link a `immigrazioneEuropa/immigrazione.html` NON sta più negli "Approfondimenti fissi" della sidebar: è una card `.toc-dashboard-card` (tag «Dashboard», etichetta «Immigrazione in Europa») sotto l'indice, subito DOPO «Dati Immigrazione». Ordine fisso: Dati Immigrazione, Immigrazione in Europa, Sicurezza Pubblica, Petrolio Basilicata.
+- Il link a `immigrazioneEuropa/immigrazione.html` NON sta più negli "Approfondimenti fissi" della sidebar: è una card `.toc-dashboard-card` (tag «Dashboard», etichetta «Immigrazione in Europa») sotto l'indice, subito DOPO «Dati Immigrazione». Ordine fisso: Dati Immigrazione, Immigrazione in Europa, Sicurezza Pubblica, Petrolio Basilicata (quest'ultima dal 06/12/2026 porta alla pagina `petrolioBasilicata/petrolio.html`). La pagina Immigrazione in Europa la aggiorna ogni mattina la parte 3.
 - Nella pagina `immigrazione.html`, sotto il titolo, il riepilogo NON è più un paragrafo unico. Struttura fissa `.im-brief`: 4 card cifre (sbarchi Italia, rimpatri, ingressi Ue, morti e dispersi), poi i blocchi «Italia», «Le rotte verso l'Europa» (tabella), «Meno arrivi, non meno vittime», «Gli ultimi fatti» (una riga per fatto con data a sinistra). Frasi brevi. Ogni giorno si aggiornano solo numeri, date e testi; la struttura e il CSS non si toccano.
 
 ## 54. Ultime news e immagini grandi (Mario, 25/10/2026)
@@ -1820,7 +1808,7 @@ Regola permanente (Mario, 14/10/2026): il mini report mattutino a Mario deve apr
 ## 56. Ultime news eliminata — Spazio partner sotto il Confronto (Mario, 26/10/2026)
 - REGOLA PERMANENTE: la sezione «Ultime news» (`#ultime-news`, riquadro rosso «Scioperi e mobilitazioni») è ELIMINATA per sempre dall'index, insieme alla sua voce nell'indice e alle voci «ULTIME NEWS» nel ticker. NON va mai ricreata, a meno che Mario non la chieda esplicitamente. Le regole precedenti su Ultime news (sezioni 9, 54 e memoria del 17/10 e 25/10) sono superate. Il blocco CSS `<style id="immagini-grandi">` resta identico (il selettore `#ultime-news` non fa danni).
 - Subito SOTTO la sezione Confronto (prima di «Dall'estero») c'è un box `<div class="partner-box partner-box-confronto">` con l'intestazione «Spazio partner · una vetrina gratuita per farsi conoscere», la frase «Separati dalle notizie, non influenzano la redazione», i pulsanti «Come funziona →» (`spazioPartner/comeFunziona.html`) e «Candidati →» (`spazioPartner/comeFunziona.html#candidati`), e 3 spazi vuoti `.partner-card.partner-empty` (oro, blu, verde) con scritto solo «Spazio partner», collegati a `spazioPartner/comeFunziona.html#candidati`. Usa il CSS esistente `<style id="spazio-partner">`. Va copiato IDENTICO ogni giorno; quando arriva uno sponsor si sostituisce il contenuto di uno spazio. Il box dei 3 sponsor sotto «I fatti della settimana» resta com'è.
-- AGGIUNTA (Mario, 26/10/2026): un SECONDO box identico, `<div class="partner-box partner-box-disagio">` (stessa intestazione, stessi pulsanti, 3 spazi vuoti oro/blu/verde collegati a `spazioPartner/comeFunziona.html#candidati`), sta subito SOPRA la sezione «Disagio città» (tra Italia e Disagio città). Va copiato IDENTICO ogni giorno. In totale gli spazi partner sono 9: 3 occupati dagli sponsor (sotto «I fatti della settimana») e 6 liberi (3 sotto il Confronto, 3 sopra Disagio città).
+- AGGIUNTA (Mario, 26/10/2026): un SECONDO box identico, `<div class="partner-box partner-box-disagio">` (stessa intestazione, stessi pulsanti, 3 spazi vuoti oro/blu/verde collegati a `spazioPartner/comeFunziona.html#candidati`), sta subito SOPRA la sezione «Cronaca dalle città» (tra Italia e Cronaca dalle città). Va copiato IDENTICO ogni giorno. In totale gli spazi partner sono 9: 3 occupati dagli sponsor (sotto «I fatti della settimana») e 6 liberi (3 sotto il Confronto, 3 sopra Cronaca dalle città).
 
 ## 57. FOTO SOLO GRATUITE E LIBERE — REGOLA IMPERATIVA (Mario, 26/10/2026, "non voglio rischiare nulla")
 Regola vincolante, permanente e IMPERATIVA dal 27/10/2026, con priorità su ogni altra regola sulle immagini, in TUTTO il sito (index.html, Confronto, approfondimenti, «I fatti della settimana», ogni pagina):
@@ -1833,10 +1821,10 @@ Regola vincolante, permanente e IMPERATIVA dal 27/10/2026, con priorità su ogni
 
 ## 58. RASSEGNA LEGGERA — RISPARMIO DEL LIMITE SETTIMANALE (Mario, 27/10/2026)
 Mario ha raggiunto il 78% del limite settimanale: le due attività notturne restano, ma più leggere. Questa sezione prevale sulle sezioni 11 (numero di articoli) e 42 (approfondimenti ogni giorno) e sulla regola «stesso numero di articoli del giorno prima».
-- Numero di articoli dal 28/10/2026: Italia, Disagio città, Europa, Mondo, Finanza, Benessere, Tecnologia → 3 articoli ciascuna; Dall'estero, IA, Immigrazione Italia → 2; Confronto sempre 3 voci. Il CSS gestisce da solo il layout a 3 e a 2.
+- Numero di articoli: vedi sezione 11 (aggiornata al 6/12/2026). Il CSS gestisce da solo il layout a 3 e a 2.
 - Niente subagenti: ogni attività lavora da sola, in sequenza.
-- Tetto di ricerche: circa 80 WebSearch per attività (non 200).
-- Approfondimenti fissi (SuperPotenze, sanzioni, immigrazioneEuropa, guerre, glossario, dazi, conflittiMondo): si aggiornano SOLO il lunedì (parte 2). Gli altri giorni non si toccano.
+- Tetto di ricerche: al massimo 40 WebSearch per la parte 1 e 40 per la parte 2 (istruzioni delle attività, «versione super leggera» del 14/11/2026).
+- Approfondimenti fissi (SuperPotenze, sanzioni, immigrazioneEuropa, guerre, glossario, dazi, conflittiMondo): li aggiorna OGNI MATTINA SOLO la parte 3 (Mario, 06/12/2026). La parte 2 non li tocca, nemmeno il lunedì.
 - Lettura economica: di SKILL.md leggere le sezioni utili al lavoro (7-15, 29-37, 47, 54-58), non tutto il file; di index.html estrarre solo le sezioni da rifare con script, senza leggerlo per intero.
 - Controllo finale: uno screenshot desktop e uno mobile della pagina, non uno per sezione.
 
@@ -1864,8 +1852,8 @@ Sezione fissa dell'index, approvata da Mario il 10/11/2026. Posizione: subito do
 - Controllo: Google Analytics → Report → Tempo reale (conta solo chi clicca «Accetta»; le visite totali restano in Cloudflare Web Analytics).
 
 ## 61. EDITORIALE (Mario, 10/11/2026)
-- ECCEZIONE (Mario, 02/12/2026): l'editoriale del 2 dicembre 2026 «La Grande Israele si costruisce alla luce del sole…» (sezione `#editoriale`, firma M.B., immagine `assets/editoriali/2026-12-02-grande-israele.jpg`, voce «Editoriale» nell'indice) RESTA ONLINE per i 3 giorni successivi: le parti 1 e 2 del 3, 4 e 5 dicembre 2026 lo copiano IDENTICO (testo, immagine, fonti, firma) nella stessa posizione, prima del Primo piano. Va tolto solo nell'edizione di domenica 6 dicembre 2026.
-- Un editoriale della redazione (sezione `#editoriale`, prima del Confronto) vale SOLO per il giorno in cui è pubblicato. Nell'edizione del giorno dopo va eliminato insieme alla sua voce nel ticker, ai suoi badge e al conteggio delle fonti, a meno che Mario non ne scriva uno nuovo per quel giorno.
+- ECCEZIONE (Mario, 02/12/2026): l'editoriale del 2 dicembre 2026 «La Grande Israele si costruisce alla luce del sole…» (sezione `#editoriale`, firma M.B., immagine `assets/editoriali/2026-12-02-grande-israele.jpg`, voce «Editoriale» nell'indice) è restato online dal 2 al 5 dicembre 2026 ed è stato tolto il 6 dicembre 2026 (eccezione conclusa).
+- Un editoriale della redazione (sezione `#editoriale`, prima del Confronto) vale SOLO per il giorno in cui è pubblicato. Nell'edizione del giorno dopo va eliminato insieme alla sua voce nell'indice e nel ticker, ai suoi badge e al conteggio delle fonti, a meno che Mario non ne scriva uno nuovo per quel giorno. Lo stesso vale per un «Approfondimento» aggiunto a mano in `#editoriale`. Se resta, lo toglie la parte 3 la mattina (Mario, 06/12/2026).
 
 ## 62. VIDEO E CONFRONTO — REGOLE DELL'11/11/2026 (Mario)
 ### Video in evidenza (#video-evidenza) — modifica alla sezione 59
@@ -1882,10 +1870,10 @@ Sezione fissa dell'index, approvata da Mario il 10/11/2026. Posizione: subito do
 - Card fissa nell'indice (`.toc-dashboards`), subito dopo «Video in evidenza»: `<a class="toc-dashboard-card" href="#video-disagio"><span class="toc-dashboard-tag">Video</span><span class="toc-dashboard-label">Video Disagio città</span></a>`. Copiarla identica ogni giorno.
 
 ### Confronto — ricerca approfondita
-- Parte 1: almeno 8 ricerche dedicate al Confronto, fatte per prime, su agenzie italiane (Ansa, Adnkronos, Agi, Avvenire, Quotidiano Nazionale, Il Post) e straniere delle parti in causa (es. Tass, Interfax, Meduza, Kyiv Independent, Ukrainska Pravda, Reuters, Ap).
+- Parte 1: 5 ricerche dedicate al Confronto (aggiornato: istruzioni della parte 1), fatte per prime, su agenzie italiane (Ansa, Adnkronos, Agi, Avvenire, Quotidiano Nazionale, Il Post) e straniere delle parti in causa (es. Tass, Interfax, Meduza, Kyiv Independent, Ukrainska Pravda, Reuters, Ap).
 - Usare per prime le notizie uscite dopo mezzanotte; riportare numeri e frasi testuali dei protagonisti, non formule generiche. Includere tutti gli attori principali (le parti, i mediatori, Europa e Italia se coinvolte) e le indiscrezioni dei grandi giornali con le eventuali smentite.
 - Prima di pubblicare: un'ultima ricerca sugli sviluppi delle ultime ore.
-- Parte 2: 2-3 ricerche di controllo sul tema del Confronto; se mancano fatti importanti li aggiunge ai testi e alle fonti, senza cambiare struttura, immagini o numero di voci.
+- Parte 2: 1 ricerca di controllo sul tema del Confronto (aggiornato: istruzioni della parte 2); se mancano fatti importanti li aggiunge ai testi e alle fonti, senza cambiare struttura, immagini o numero di voci.
 - AGGIUNTA (Mario, 11/11/2026): in «Video Disagio città» inserire ogni giorno, se si trovano, 1 o 2 video di cronaca di **Antenna Sud** (www.antennasud.com, tv locale pugliese; canale YouTube «Antenna Sud - canale 14», titoli nel formato «GG MESE AAAA - CITTÀ, FATTO»). Cercarli con WebSearch (es. «site:youtube.com "Antenna Sud"» + accoltellato/aggressione/rapina/arresti, oppure «site:antennasud.com» + cronaca per trovare i fatti del giorno e poi il video su YouTube). Stesse regole degli altri riquadri: ultime 12-24 ore, ID solo da URL YouTube usciti dalle ricerche, «Fonte: Antenna Sud · YouTube». Se non se ne trovano di recenti, i 4 riquadri si riempiono con altri video.
 - AGGIORNAMENTO (Mario, 11/11/2026, sostituisce la riga precedente su Antenna Sud): in «Video Disagio città» il 4° riquadro (l'ultimo) è RISERVATO ogni giorno ad Antenna Sud, 1 solo video. Ordine di ricerca: (1) un reel/video recente di cronaca dal profilo Instagram di Antenna Sud (@antenna_sud), cercato con WebSearch «site:instagram.com antenna_sud» + parole di cronaca; si mette SOLO il link al post (mai scaricare né ricaricare il video): href="https://www.instagram.com/reel/CODICE/" (o /p/CODICE/), nel .ve-thumb niente <img> ma solo il tasto ▶, fonte «Fonte: Antenna Sud · Instagram»; (2) se non si trova, un video di cronaca recente del canale YouTube «Antenna Sud - canale 14» («Fonte: Antenna Sud · YouTube»); (3) se non si trova nemmeno quello, il video in evidenza del Tg Interregionale dalla pagina https://www.antennasud.com/edizioni-tg/ (WebFetch), titolo «Puglia e Basilicata, il Tg di Antenna Sud…». Gli altri 3 riquadri restano video di disagio da altre città italiane.
 - AGGIORNAMENTO (Mario, 11/11/2026, sostituisce le righe precedenti su Antenna Sud): il riquadro Antenna Sud usa SOLO YouTube, niente Instagram. Prima un video di cronaca recente del canale «Antenna Sud - canale 14»; se non c'è, il video in evidenza del Tg Interregionale dalla pagina https://www.antennasud.com/edizioni-tg/ (diverso da quello del giorno prima). «Fonte: Antenna Sud · YouTube».
@@ -1899,7 +1887,7 @@ Sezione fissa dell'index, approvata da Mario il 10/11/2026. Posizione: subito do
 ## 64. PRIMO PIANO (Mario, 11/11/2026)
 - Sezione `<div class="section" id="primo-piano">` (etichetta `<span class="section-tag tag-migra">Primo piano</span>`), SUBITO PRIMA del Confronto, con voce «Primo piano» come prima voce dell'indice e voce «PRIMO PIANO · …» come prima del ticker. Un solo articolo lungo (class="article lead", id="primo-piano-1") con «Da sapere per capire». È un approfondimento sui fatti con le diverse voci, non un'opinione.
 - Lo scrive Mario (o Claude su sua richiesta) durante il giorno. Come l'editoriale (sezione 61), vale SOLO per il giorno in cui è pubblicato: nell'edizione notturna successiva la parte 1 elimina la sezione #primo-piano, la sua voce dell'indice e la sua voce nel ticker (badge e conteggio fonti li ricalcola la parte 2), a meno che Mario non ne abbia chiesto uno nuovo per quel giorno.
-- AGGIORNAMENTO (Mario, 11/11/2026, sostituisce il secondo punto qui sopra): il Primo piano è una SEZIONE FISSA. Ogni notte la parte 1 la rifà con la notizia più importante del giorno (diversa dal Confronto e dal Primo piano del giorno prima): un articolo di 400-500 parole, almeno 5 fonti di testate diverse, posizioni delle parti con frasi testuali, confronto con l'Italia quando c'entra. La parte 2 la mette come prima voce del ticker e la conta in badge e fonti.
+- AGGIORNAMENTO (Mario, 11/11/2026, sostituisce il secondo punto qui sopra): il Primo piano è una SEZIONE FISSA. Ogni notte la parte 1 la rifà con la notizia più importante del giorno (diversa dal Confronto e dal Primo piano del giorno prima): un articolo di 250-320 parole (aggiornato: istruzioni della parte 1), almeno 3 fonti di testate diverse, posizioni delle parti con frasi testuali, confronto con l'Italia quando c'entra. La parte 2 la mette come prima voce del ticker e la conta in badge e fonti.
 
 ## 65. IMMAGINI SEMPRE INERENTI ALLA NOTIZIA (Mario, 11/11/2026, "sempre e ripeto sempre")
 - Ogni foto deve mostrare il fatto, le persone, il luogo o l'oggetto di cui parla l'articolo. Mai foto generiche o scollegate (es. viste dallo spazio, panorami notturni) quando la notizia riguarda persone o fatti precisi. Restano valide le regole sulle licenze libere (sezioni 9 e 57): se una foto pertinente non ha licenza verificabile, cercarne un'altra pertinente.
@@ -1927,9 +1915,9 @@ Sezione fissa dell'index, approvata da Mario il 10/11/2026. Posizione: subito do
 - Le due versioni devono essere davvero OPPOSTE: si prende la posizione più netta di ciascuna parte (es. destra israeliana più dura contro Hamas), sempre con nomi, ruoli e frasi testuali attribuite, fonti diverse per ciascuna versione. Niente giudizi della redazione: i fatti restano attribuiti.
 - Il resto di «Dall'estero» (la seconda notizia) resta un articolo normale in <div class="articles">.
 
-## 67. REGOLE DEL 6 DICEMBRE 2026 (Mario) — prevalgono sulle sezioni precedenti in caso di conflitto
-- APPROFONDIMENTI FISSI — SOLO LA PARTE 3, OGNI MATTINA (sostituisce la sezione 58, punto «si aggiornano SOLO il lunedì (parte 2)»): SuperPotenze (`SuperPotenze/superPower.html`), Conflitti nel mondo (`conflittiMondo/conflitto.html`), Guerre (`guerre/`), Dazi (`dazi/dazi1.html`), Sanzioni (`sanzioni/sanzioni1.html`), Immigrazione in Europa (`immigrazioneEuropa/immigrazione.html`) e Cosa significa (`glossario/glossario.html`) li controlla e aggiorna ogni mattina SOLO la parte 3 (attività delle 05:41): solo testi, dati, cifre e date quando c'è una novità vera; nel glossario da 0 a 5 termini nuovi al giorno. La parte 2 non li tocca più, nemmeno il lunedì. Layout, CSS, struttura, canonical, robots e Analytics restano identici.
-- PETROLIO BASILICATA HA UNA PAGINA PROPRIA (sostituisce le parti delle sezioni 6, 22, 53 e seguenti che la collocano in fondo all'index): la dashboard è stata spostata, con contenuti identici (numeri, cartina, cronologia, grafici, processi, articoli), in `petrolioBasilicata/petrolio.html`. Nell'index e in template.html non c'è più la sezione `#petrolio-basilicata`: resta SOLO la card «Dashboard · Petrolio Basilicata» sotto l'indice, che porta alla nuova pagina. NON va aggiunta all'elenco «Approfondimenti fissi» della sidebar (sarebbe doppia). La pagina NON si aggiorna in automatico: nessuna parte (1, 2, 3) la tocca; si aggiorna solo quando lo chiede Mario. È nella sitemap (anche in `PAGINE_FISSE` di `strumenti/archivia.py`).
-- SICUREZZA PUBBLICA — FOTO FISSA (eccezione alla sezione 54 per questa dashboard): in cima a `#sicurezza-pubblica`, subito sotto la section-head, c'è una foto fissa, sempre la stessa: `Carabinieri_Alfa_Romeo_Giulietta.jpg` (Guillaume Vachey, CC0 — Wikimedia Commons), con il blocco `<style id="sicurezza-foto">` e il credito «Foto: …» sotto. Ha le stesse dimensioni delle foto degli articoli (420px di altezza su computer, 230px su telefono). Non si toglie e non si cambia.
-- «COSA SUCCEDE OGGI» — ESATTAMENTE 5 VOCI (sostituisce «max 4»): solo fatti di oggi, verificati. La compila la parte 2; la parte 3 completa le voci mancanti.
+## 67. REGOLE DEL 6 DICEMBRE 2026 (Mario) — riepilogo (le sezioni precedenti sono state allineate)
+- APPROFONDIMENTI FISSI — SOLO LA PARTE 3, OGNI MATTINA: SuperPotenze (`SuperPotenze/superPower.html`), Conflitti nel mondo (`conflittiMondo/conflitto.html`), Guerre (`guerre/`), Dazi (`dazi/dazi1.html`), Sanzioni (`sanzioni/sanzioni1.html`), Immigrazione in Europa (`immigrazioneEuropa/immigrazione.html`) e Cosa significa (`glossario/glossario.html`) li controlla e aggiorna ogni mattina SOLO la parte 3 (attività delle 05:41): solo testi, dati, cifre e date quando c'è una novità vera; nel glossario da 0 a 5 termini nuovi al giorno. La parte 2 non li tocca più, nemmeno il lunedì. Layout, CSS, struttura, canonical, robots e Analytics restano identici.
+- PETROLIO BASILICATA HA UNA PAGINA PROPRIA: la dashboard è stata spostata, con contenuti identici (numeri, cartina, cronologia, grafici, processi, articoli), in `petrolioBasilicata/petrolio.html`. Nell'index e in template.html non c'è più la sezione `#petrolio-basilicata`: resta SOLO la card «Dashboard · Petrolio Basilicata» sotto l'indice, che porta alla nuova pagina. NON va aggiunta all'elenco «Approfondimenti fissi» della sidebar (sarebbe doppia). La pagina NON si aggiorna in automatico: nessuna parte (1, 2, 3) la tocca; si aggiorna solo quando lo chiede Mario. È nella sitemap (anche in `PAGINE_FISSE` di `strumenti/archivia.py`).
+- SICUREZZA PUBBLICA — FOTO FISSA: in cima a `#sicurezza-pubblica`, subito sotto la section-head, c'è una foto fissa, sempre la stessa: `Carabinieri_Alfa_Romeo_Giulietta.jpg` (Guillaume Vachey, CC0 — Wikimedia Commons), con il blocco `<style id="sicurezza-foto">` e il credito «Foto: …» sotto. Ha le stesse dimensioni delle foto degli articoli (420px di altezza su computer, 230px su telefono). Non si toglie e non si cambia.
+- «COSA SUCCEDE OGGI» — ESATTAMENTE 5 VOCI: solo fatti di oggi, verificati. La compila la parte 2; la parte 3 completa le voci mancanti.
 - NIENTE SEZIONI DEL GIORNO PRIMA: un approfondimento o editoriale aggiunto a mano (`#editoriale`) vale solo per il suo giorno. Ogni mattina la parte 3 toglie dall'index le sezioni di notizie rimaste dall'edizione precedente (stesso titolo o «Edizione» di ieri), con la loro voce nell'indice.
