@@ -379,7 +379,8 @@ Il giornale deve essere pieno ma leggero da produrre (regola «Rassegna leggera�
 
 - Primo piano → 1 articolo lungo (parte 1);
 - Confronto → sempre 3 voci (parte 1);
-- Italia, Cronaca dalle città, Europa, Mondo → 3 articoli ciascuna (parte 1);
+- Italia ed Europa → 1 notizia con due versioni opposte + 2 articoli normali ciascuna (parte 1, dal 7/12/2026, sezione 68);
+- Cronaca dalle città, Mondo → 3 articoli ciascuna (parte 1);
 - Immigrazione Italia → 2 articoli (parte 1);
 - Dall'estero → 1 notizia con due versioni opposte + 1 articolo normale (parte 2);
 - Finanza, Benessere, Tecnologia → 3 articoli ciascuna (parte 2);
@@ -1923,3 +1924,12 @@ Sezione fissa dell'index, approvata da Mario il 10/11/2026. Posizione: subito do
 - NIENTE SEZIONI DEL GIORNO PRIMA: un approfondimento o editoriale aggiunto a mano (`#editoriale`) vale solo per il suo giorno. Ogni mattina la parte 3 toglie dall'index le sezioni di notizie rimaste dall'edizione precedente (stesso titolo o «Edizione» di ieri), con la loro voce nell'indice.
 - FOTO LEGGIBILI DA GOOGLE (Mario, 06/12/2026): ogni mattina la parte 3 converte le foto con `strumenti/foto_dirette.py` (sezione 9). Così Google vede le immagini degli articoli (Google Immagini, Discover); se l'indirizzo diretto non carica, il browser usa da solo quello vecchio e il lettore vede sempre la foto.
 - PETROLIO BASILICATA — FOTO FISSA, MAI TOCCARE (Mario, 06/12/2026): in cima alla pagina `petrolioBasilicata/petrolio.html`, subito sotto la section-head di `#petrolio-basilicata`, c'è una foto fissa: `OIL_INDUSTRIAL_SITE_-_NARA_-_542513.jpg` (U.S. National Archives, Documerica, Pubblico dominio — Wikimedia Commons), immagine illustrativa, con indirizzo diretto upload.wikimedia.org e riserva `onerror`, blocco `<style id="petrolio-foto">` e credito sotto. Stesse dimensioni delle foto degli articoli (420px computer, 230px telefono). NON va MAI tolta, cambiata o spostata da nessuno (parti 1, 2, 3 o aggiornamenti manuali della pagina).
+
+## 68. ITALIA ED EUROPA — PRIMA NOTIZIA SEMPRE CON DUE VERSIONI OPPOSTE (Mario, 07/12/2026)
+- La PRIMA notizia della sezione `#italia` e la PRIMA notizia della sezione `#europa` sono SEMPRE raccontate con due punti di vista esattamente opposti, come «Dall'estero». Le altre 2 notizie di ogni sezione restano articoli normali. Le fa la parte 1.
+- Struttura identica a `#estero`: sotto section-head e context-box, prima di `<div class="articles">`, un `<div class="duel">` con `<div class="duel-fact">` «Il fatto · Due versioni» (max 30 parole), poi `<div class="duel-grid">` con `<div class="duel-side left">` (VERSIONE A) e `<div class="duel-side right">` (VERSIONE B), ognuna con foto, `<span class="duel-tag">`, `<div class="duel-headline">` con la tesi (max 15 parole), `<p class="body">`, `<div class="body-extra">`, blocco .source con fonti e foto, «Continua a leggere»; in fondo un `<div class="duel-fact">` «In poche parole» (una frase, max 25 parole). Poi `<div class="articles">` con i 2 articoli normali (il primo `class="article lead"`). Il CSS non cambia: le classi duel esistono già. Il titolo `<h2 class="section-title">` è quello della notizia a due versioni.
+- Italia: una notizia dove le parti si scontrano davvero (manovra, giustizia, sanità, lavoro, sicurezza, immigrazione, riforme). Di norma VERSIONE A = governo e maggioranza, VERSIONE B = opposizione; se serve, le due parti in causa (es. governo e sindacati, governo e magistratura).
+- Europa: una notizia europea con due posizioni opposte (es. Commissione e un governo, due Paesi membri, favorevoli e contrari a una misura). Etichette duel-tag con i nomi delle parti.
+- Per ogni versione: la posizione più netta di quella parte, con nomi, ruoli tra parentesi, frasi testuali e fonti di testate diverse. Stesso spazio alle due versioni, nessun giudizio della redazione.
+- Tema diverso dal Primo piano, dal Confronto e tra Italia ed Europa. Al massimo 3 ricerche per ciascuna delle due notizie; il tetto della parte 1 è salito da 40 a 46 ricerche (Mario, 07/12/2026).
+- Se non ci sono notizie fresche (massimo 12 ore) per i 2 articoli normali, meglio meno articoli che una notizia vecchia.
