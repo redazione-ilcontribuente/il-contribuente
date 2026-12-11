@@ -1794,6 +1794,8 @@ Le attività notturne (parte 1 e parte 2) partono dall'index pubblicato: box e C
 ## QUARTO SPONSOR — ILARIA COLLINS (Mario, 11/12/2026) — MAI TOCCARE
 - Il box sponsor sotto «I fatti della settimana» ha ora 4 card: Autotrasporti Bitetti, La Lucana Infissi, Michele Testigrosso Barber, Ilaria Collins (in quest'ordine). La card di Ilaria Collins porta a `spazioPartner/ilariacollins/`.
 - Responsive con il blocco `<style id="spazio-partner-4">`, subito dopo `<style id="spazio-partner">`: 4 card affiancate su computer, 2 per riga sotto i 1100 px (tablet), 1 per riga sotto i 640 px (telefono). Vale solo per la griglia con 4 card: i due box vuoti (Confronto e Cronaca dalle città) restano a 3 spazi.
+- Loghi delle 4 card (Mario, 11/12/2026): tutti uguali, quadrati 72 px su computer e tablet, 62 px su telefono (regole in `spazio-partner-4`). Il logo di Ilaria Collins ha la stessa misura degli altri, né più grande né più piccolo.
+- Pagina di Ilaria Collins: sezioni 01 L’idea regalo, 02 Lo studio, 03 Il metodo, 04 Chi siamo (da ilariacollins.it/#chi-siamo), poi Contatti.
 - Card, CSS `spazio-partner-4` e pagina `spazioPartner/ilariacollins/` (index.html, logo.png, golden-reveal.jpg) si copiano IDENTICI in ogni edizione, mai modificati o rimossi. Vale per tutte le attività notturne (parte 1, 2 e 3).
 - NESSUNA SCADENZA: gli sponsor non hanno più la scadenza dei 30 giorni. Li toglie solo Mario, quando decide lui. Mai rimuovere uno sponsor di propria iniziativa.
 
