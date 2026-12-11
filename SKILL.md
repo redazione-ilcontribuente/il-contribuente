@@ -1177,7 +1177,7 @@ La struttura HTML/CSS/JS deve essere uniforme in tutte le sezioni, così l'utent
 Oltre all'indice standard della sezione 5, il sito pubblicato include altre sezioni/dashboard fisse che Mario ha aggiunto nel tempo direttamente nelle edizioni, e che NON fanno parte dell'indice/della lista di sezioni da riscrivere ogni giorno:
 
 - Sezione "Approfondimenti fissi" (sidebar, id `approfondimenti`) — link fissi (Geopolitica, Conflitti nel mondo, Guerre, Dazi, Sanzioni, Glossario) e box "Termine del giorno"/statistiche. Petrolio Basilicata NON va in questo elenco (Mario, 06/12/2026): sta solo nelle card Dashboard sotto l'indice;
-- Box "Spazio partner" (classe `partner-box`, sotto la card "I fatti della settimana"), pagina `spazioPartner/comeFunziona.html` e pagine sponsor `spazioPartner/bitetti/`, `lucana/`, `testigrosso/` — MAI TOCCARE, vedi sezione 51;
+- Box "Spazio partner" (classe `partner-box`, sotto la card "I fatti della settimana", 4 card sponsor), CSS `<style id="spazio-partner">` e `<style id="spazio-partner-4">`, pagina `spazioPartner/comeFunziona.html` e pagine sponsor `spazioPartner/bitetti/`, `lucana/`, `testigrosso/`, `ilariacollins/` — MAI TOCCARE, vedi sezione 51;
 - Dashboard "Sicurezza Pubblica" (id `sicurezza-pubblica`), con la foto fissa in cima (sezione 67);
 - Pagina "Petrolio Basilicata" (`petrolioBasilicata/petrolio.html`, dal 06/12/2026 non è più una sezione in fondo all'index): numeri, cartina, cronologia, grafici, processi e la sotto-lista "Le ultime notizie" — REGOLA ASSOLUTA E PERMANENTE (ribadita 20/9/2026): tutte le notizie di questa sotto-lista devono SEMPRE essere affiancate in orizzontale, su ogni dispositivo. La pagina si aggiorna SOLO quando lo chiede Mario: nessuna parte (1, 2, 3) la tocca.
 
@@ -1779,6 +1779,7 @@ Una vetrina gratuita per chi vuole farsi conoscere: aziende, partite Iva, profes
   - **Autotrasporti Bitetti** → `spazioPartner/bitetti/` (oro);
   - **La Lucana Infissi** → `spazioPartner/lucana/` (blu);
   - **Michele Testigrosso Barber** → `spazioPartner/testigrosso/` (verde; immagine principale: locandina «Cento»).
+  - **Ilaria Collins** → `spazioPartner/ilariacollins/` (vino; studio di produzione pubblicitaria, spot con l'IA; immagine principale: fotogramma «Golden Reveal»). Aggiunta l'11/12/2026 come QUARTA card nello stesso box, dopo Testigrosso.
 - Ogni sponsor ha la sua cartella con `index.html`, logo e foto. Nelle pagine sponsor NON c'è la riga «Annuncio gratuito · separato dalle notizie» (tolta su richiesta di Mario).
 
 ## REGOLA ASSOLUTA (Mario, 20/10/2026) — MAI TOCCARE
@@ -1788,6 +1789,13 @@ Dal 21/10/2026 il box «Spazio partner» dell'index (card dei 3 sponsor + CSS `<
 Le attività notturne (parte 1 e parte 2) partono dall'index pubblicato: box e CSS «Spazio partner» vanno copiati IDENTICI ogni giorno, mai rimossi o modificati.
 
 ---
+
+
+## QUARTO SPONSOR — ILARIA COLLINS (Mario, 11/12/2026) — MAI TOCCARE
+- Il box sponsor sotto «I fatti della settimana» ha ora 4 card: Autotrasporti Bitetti, La Lucana Infissi, Michele Testigrosso Barber, Ilaria Collins (in quest'ordine). La card di Ilaria Collins porta a `spazioPartner/ilariacollins/`.
+- Responsive con il blocco `<style id="spazio-partner-4">`, subito dopo `<style id="spazio-partner">`: 4 card affiancate su computer, 2 per riga sotto i 1100 px (tablet), 1 per riga sotto i 640 px (telefono). Vale solo per la griglia con 4 card: i due box vuoti (Confronto e Cronaca dalle città) restano a 3 spazi.
+- Card, CSS `spazio-partner-4` e pagina `spazioPartner/ilariacollins/` (index.html, logo.png, golden-reveal.jpg) si copiano IDENTICI in ogni edizione, mai modificati o rimossi. Vale per tutte le attività notturne (parte 1, 2 e 3).
+- NESSUNA SCADENZA: gli sponsor non hanno più la scadenza dei 30 giorni. Li toglie solo Mario, quando decide lui. Mai rimuovere uno sponsor di propria iniziativa.
 
 # 52. REPORT MATTUTINO — 5 NOTIZIE PRINCIPALI
 Regola permanente (Mario, 14/10/2026; aggiornata il 17/11/2026): il report mattutino della parte 3 si apre SEMPRE con le 5 principali notizie del giorno (titolo in grassetto e 1-2 frasi semplici ciascuna), poi le righe di controllo (archivio, prima pagina, sezioni vecchie e agenda, canonical e robots, nomi del giornale, foto, approfondimenti fissi; il lunedì «I fatti della settimana»).
