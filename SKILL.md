@@ -1214,14 +1214,14 @@ Il lavoro è diviso in tre attività programmate (aggiornato al 6/12/2026):
 
 1. PARTE 1 (03:00): Primo piano, Confronto, Italia, Cronaca dalle città, Europa, Mondo, Immigrazione Italia, date e `sitemap.xml` (lastmod). Pubblica solo `index.html` e `sitemap.xml`.
 2. PARTE 2 (04:03): Dall'estero, Finanza, Benessere, Tecnologia, IA, ticker, market bar, citazioni, «Cosa succede oggi» (5 voci), badge e fonti, termine del giorno, video. Pubblica solo `index.html`. NON tocca gli approfondimenti fissi.
-3. PARTE 3 (05:41): archivio dell'edizione di ieri, controlli (prima pagina integra, sezioni rimaste dal giorno prima, agenda a 5 voci, canonical/robots, nomi del giornale nel JSON-LD, foto esistenti), aggiornamento OGNI MATTINA dei 7 approfondimenti fissi (`SuperPotenze`, `conflittiMondo`, `guerre`, `dazi`, `sanzioni`, `immigrazioneEuropa`, `glossario`: solo testi, dati e date quando c'è una novità; nel glossario 0-5 termini nuovi al giorno), il lunedì «I fatti della settimana», e il report a Mario con le 5 notizie principali.
+3. PARTE 3 (04:30, dall'11/12/2026; aspetta la parte 2): archivio dell'edizione di ieri, controlli (prima pagina integra, sezioni rimaste dal giorno prima, agenda a 5 voci, canonical/robots, nomi del giornale nel JSON-LD, foto esistenti), aggiornamento OGNI MATTINA dei 7 approfondimenti fissi (`SuperPotenze`, `conflittiMondo`, `guerre`, `dazi`, `sanzioni`, `immigrazioneEuropa`, `glossario`: solo testi, dati e date quando c'è una novità; nel glossario 0-5 termini nuovi al giorno), il lunedì «I fatti della settimana», e il report a Mario con le 5 notizie principali.
 
 Il push su GitHub lo fa Claude (consenso esplicito e permanente di Mario). Cloudflare pubblica il sito da solo dopo il push. Prima del push: `git fetch` + rebase; mai `push --force`.
 
 OGNI LUNEDÌ (Mario, 19/10/2026; AGGIORNATO 23/11/2026): «I fatti della settimana» NON li fa più la parte 2: li fa per sempre la parte 3 (archivio del mattino). La parte 3 aggiorna «I fatti della settimana» (`settimana/fatti.html`, regole nella sezione 50, settimana da lunedì a domenica precedenti) e le date della card nell'index (`week-card-dates`). In quel giorno `settimana/fatti.html` rientra tra i file che la parte 3 pubblica.
 
 ARCHIVIO DELLE EDIZIONI — RIATTIVATO (Mario, 17/11/2026, sostituisce il divieto del 9/10/2026; serve per portare visite da Google):
-- Ogni giorno alle 05:41 l'attività programmata «Il_Contribuente-archivio» (separata dalle parti 1 e 2) lancia dalla cartella del repo: `python3 strumenti/archivia.py`. Le parti 1 e 2 non toccano l'archivio.
+- Ogni giorno alle 04:30 l'attività programmata «Il_Contribuente-parte_3» (separata dalle parti 1 e 2) lancia dalla cartella del repo: `python3 strumenti/archivia.py`. Le parti 1 e 2 non toccano l'archivio.
 - Lo script archivia l'EDIZIONE DEL GIORNO PRIMA (Mario, 17/11/2026: quella di oggi è già in prima pagina e non va nell'archivio), presa dalla cronologia git nella sua ultima versione pubblicata, in `rassegne/AAAA-MM-GG.html` (stesso layout; cambiano solo link relativi, titolo, descrizione, canonical, og:url e una barra in cima «Torna all'edizione di oggi · Tutte le edizioni»). Tiene online solo le ultime 30 edizioni, riscrive l'elenco di `archivio.html` e la `sitemap.xml`.
 - L'attività dell'archivio pubblica `rassegne/`, `archivio.html` e `sitemap.xml`.
 - Non usare `webapp/`, `pubblica.sh` o `npm run build`. I vecchi file di ottobre in `rassegne/` (senza marcatore) non si toccano.
@@ -1783,7 +1783,7 @@ Una vetrina gratuita per chi vuole farsi conoscere: aziende, partite Iva, profes
 - Ogni sponsor ha la sua cartella con `index.html`, logo e foto. Nelle pagine sponsor NON c'è la riga «Annuncio gratuito · separato dalle notizie» (tolta su richiesta di Mario).
 
 ## REGOLA ASSOLUTA (Mario, 20/10/2026) — MAI TOCCARE
-Dal 21/10/2026 il box «Spazio partner» dell'index (card dei 3 sponsor + CSS `<style id="spazio-partner">`) e le pagine `spazioPartner/bitetti/`, `spazioPartner/lucana/`, `spazioPartner/testigrosso/` NON vanno MAI toccati, modificati o rimossi. Si copiano IDENTICI in ogni edizione. Li toglierà Mario stesso (circa un mese dopo la pubblicazione).
+Dal 21/10/2026 il box «Spazio partner» dell'index (card degli sponsor, dall'11/12/2026 sono 4 con Ilaria Collins, + CSS `<style id="spazio-partner">` e `<style id="spazio-partner-4">`) e le pagine `spazioPartner/bitetti/`, `spazioPartner/lucana/`, `spazioPartner/testigrosso/`, `spazioPartner/ilariacollins/` NON vanno MAI toccati, modificati o rimossi. Si copiano IDENTICI in ogni edizione. Li toglie solo Mario, quando decide lui (nessuna scadenza automatica). In tutto l'index ci sono 10 `.partner-card` (4 sponsor + 3 + 3 spazi vuoti).
 
 ## Rassegna quotidiana
 Le attività notturne (parte 1 e parte 2) partono dall'index pubblicato: box e CSS «Spazio partner» vanno copiati IDENTICI ogni giorno, mai rimossi o modificati.
