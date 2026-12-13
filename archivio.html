@@ -190,137 +190,99 @@
 <link href="/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/>
 <link href="/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<style id="archivio-mesi">
+  /* Archivio per mesi (Mario, 13/12/2026): una card per mese, si apre al clic. Non modificare. */
+  .hint{font-size:14px;color:var(--ink-soft);margin:0 0 16px;}
+  .months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+  .month{background:var(--card);border:1px solid var(--rule);border-radius:10px;box-shadow:var(--shadow-sm);overflow:hidden;}
+  .month[open]{grid-column:1 / -1;box-shadow:var(--shadow-md);}
+  .month summary{list-style:none;cursor:pointer;padding:20px 22px;display:flex;flex-direction:column;gap:6px;position:relative;border-top:5px solid var(--red);}
+  .month.c1 summary{border-top-color:var(--gold);} .month.c2 summary{border-top-color:var(--navy);}
+  .month summary::-webkit-details-marker{display:none;}
+  .month summary:focus-visible{outline:2px solid var(--navy);outline-offset:-2px;}
+  .m-name{font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:28px;line-height:1;}
+  .m-year{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;color:var(--ink-soft);text-transform:uppercase;}
+  .m-count{font-size:14px;color:var(--ink-soft);}
+  .m-open{position:absolute;right:20px;top:22px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--red);}
+  .m-open::after{content:"Apri \25BC";} .month[open] .m-open{color:var(--ink-soft);} .month[open] .m-open::after{content:"Chiudi \25B2";}
+  .m-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;padding:4px 22px 22px;}
+  .m-list a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;background:#fff;color:var(--ink);text-decoration:none;font-size:15px;}
+  .m-list a:hover{border-color:var(--red);}
+  .m-list .d{font-family:Georgia,'Times New Roman',serif;}
+  .m-list .l{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--red);white-space:nowrap;}
+  @media (max-width:640px){.months{grid-template-columns:1fr;}.m-list{grid-template-columns:1fr;}}
+</style>
 </head>
 <body>
 <div class="masthead">
 <div class="masthead-top">Archivio edizioni</div>
 <h1 class="masthead-title">Il <em>Contribuente</em></h1>
-<div class="masthead-sub">Tutte le rassegne stampa pubblicate, in ordine cronologico.</div>
+<div class="masthead-sub">Tutte le rassegne stampa pubblicate, mese per mese.</div>
 <a class="back-link" href="index.html">← Torna all'edizione di oggi</a>
 </div>
 <div class="wrap">
-<div class="list">
-<a class="entry" href="rassegne/2026-12-12.html">
-<span class="entry-date">12 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-11.html">
-<span class="entry-date">11 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-10.html">
-<span class="entry-date">10 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-09.html">
-<span class="entry-date">9 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-08.html">
-<span class="entry-date">8 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-07.html">
-<span class="entry-date">7 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-06.html">
-<span class="entry-date">6 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-05.html">
-<span class="entry-date">5 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-04.html">
-<span class="entry-date">4 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-03.html">
-<span class="entry-date">3 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-02.html">
-<span class="entry-date">2 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-12-01.html">
-<span class="entry-date">1 Dicembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-30.html">
-<span class="entry-date">30 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-29.html">
-<span class="entry-date">29 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-28.html">
-<span class="entry-date">28 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-27.html">
-<span class="entry-date">27 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-26.html">
-<span class="entry-date">26 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-25.html">
-<span class="entry-date">25 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-24.html">
-<span class="entry-date">24 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-23.html">
-<span class="entry-date">23 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-22.html">
-<span class="entry-date">22 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-21.html">
-<span class="entry-date">21 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-20.html">
-<span class="entry-date">20 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-19.html">
-<span class="entry-date">19 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-18.html">
-<span class="entry-date">18 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-17.html">
-<span class="entry-date">17 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-16.html">
-<span class="entry-date">16 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-15.html">
-<span class="entry-date">15 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-14.html">
-<span class="entry-date">14 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
-<a class="entry" href="rassegne/2026-11-13.html">
-<span class="entry-date">13 Novembre 2026</span>
-<span class="entry-arrow">Leggi →</span>
-</a>
+<!-- archivio-mesi: inizio -->
+<p class="hint">Le edizioni sono divise per mese: clicca su un mese per vedere tutti i quotidiani.</p>
+<div class="months">
+<details class="month c0" open><summary><span class="m-year">2026</span><span class="m-name">Dicembre</span><span class="m-count">12 edizioni · dall'1 al 12 dicembre</span><span class="m-open" aria-hidden="true"></span></summary>
+<div class="m-list">
+<a href="rassegne/2026-12-12.html"><span class="d">Sabato 12 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-11.html"><span class="d">Venerdì 11 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-10.html"><span class="d">Giovedì 10 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-09.html"><span class="d">Mercoledì 9 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-08.html"><span class="d">Martedì 8 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-07.html"><span class="d">Lunedì 7 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-06.html"><span class="d">Domenica 6 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-05.html"><span class="d">Sabato 5 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-04.html"><span class="d">Venerdì 4 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-03.html"><span class="d">Giovedì 3 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-02.html"><span class="d">Mercoledì 2 dicembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-12-01.html"><span class="d">Martedì 1 dicembre</span><span class="l">Leggi →</span></a>
+</div></details>
+<details class="month c2"><summary><span class="m-year">2026</span><span class="m-name">Novembre</span><span class="m-count">30 edizioni · dall'1 al 30 novembre</span><span class="m-open" aria-hidden="true"></span></summary>
+<div class="m-list">
+<a href="rassegne/2026-11-30.html"><span class="d">Lunedì 30 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-29.html"><span class="d">Domenica 29 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-28.html"><span class="d">Sabato 28 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-27.html"><span class="d">Venerdì 27 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-26.html"><span class="d">Giovedì 26 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-25.html"><span class="d">Mercoledì 25 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-24.html"><span class="d">Martedì 24 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-23.html"><span class="d">Lunedì 23 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-22.html"><span class="d">Domenica 22 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-21.html"><span class="d">Sabato 21 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-20.html"><span class="d">Venerdì 20 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-19.html"><span class="d">Giovedì 19 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-18.html"><span class="d">Mercoledì 18 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-17.html"><span class="d">Martedì 17 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-16.html"><span class="d">Lunedì 16 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-15.html"><span class="d">Domenica 15 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-14.html"><span class="d">Sabato 14 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-13.html"><span class="d">Venerdì 13 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-12.html"><span class="d">Giovedì 12 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-11.html"><span class="d">Mercoledì 11 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-10.html"><span class="d">Martedì 10 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-09.html"><span class="d">Lunedì 9 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-08.html"><span class="d">Domenica 8 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-07.html"><span class="d">Sabato 7 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-06.html"><span class="d">Venerdì 6 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-05.html"><span class="d">Giovedì 5 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-04.html"><span class="d">Mercoledì 4 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-03.html"><span class="d">Martedì 3 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-02.html"><span class="d">Lunedì 2 novembre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-11-01.html"><span class="d">Domenica 1 novembre</span><span class="l">Leggi →</span></a>
+</div></details>
+<details class="month c1"><summary><span class="m-year">2026</span><span class="m-name">Ottobre</span><span class="m-count">6 edizioni · dal 25 al 31 ottobre</span><span class="m-open" aria-hidden="true"></span></summary>
+<div class="m-list">
+<a href="rassegne/2026-10-31.html"><span class="d">Sabato 31 ottobre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-10-29.html"><span class="d">Giovedì 29 ottobre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-10-28.html"><span class="d">Mercoledì 28 ottobre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-10-27.html"><span class="d">Martedì 27 ottobre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-10-26.html"><span class="d">Lunedì 26 ottobre</span><span class="l">Leggi →</span></a>
+<a href="rassegne/2026-10-25.html"><span class="d">Domenica 25 ottobre</span><span class="l">Leggi →</span></a>
+</div></details>
 </div>
+<!-- archivio-mesi: fine -->
 </div>
 </body>
 </html>

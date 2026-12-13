@@ -10,14 +10,17 @@ l'edizione di oggi e' gia' in prima pagina, quindi non va nell'archivio.
 Fa tre cose:
 1. copia l'edizione del giorno prima in rassegne/AAAA-MM-GG.html (link sistemati, titolo,
    descrizione e indirizzo propri per Google);
-2. tiene online solo le ultime N edizioni create da questo script
-   (i vecchi file senza il marcatore non vengono mai toccati);
-3. riscrive l'elenco di archivio.html e la sitemap.xml.
+2. tiene online TUTTE le edizioni dal 25 ottobre 2026 (DATA_INIZIO) in poi: non ne
+   cancella piu' nessuna (Mario, 13/12/2026; prima erano le ultime 30). Dal 25/10/2026
+   le edizioni hanno solo foto libere: quelle precedenti non vanno nell'archivio;
+3. riscrive archivio.html con UNA CARD PER MESE (la piu' recente aperta, le altre si aprono
+   al clic con l'elenco dei quotidiani del mese) e la sitemap.xml. Il primo del mese la card
+   del mese nuovo nasce da sola con la prima edizione.
 Layout, CSS e struttura dell'edizione restano identici.
 """
 import html, os, re, sys
 
-N_EDIZIONI = 30          # quante edizioni tenere online (deciso da Mario, 17/11/2026)
+DATA_INIZIO = "2026-10-25"  # prima edizione dell'archivio: da qui solo foto libere (Mario, 13/12/2026)
 BASE = "https://ilcontribuente.com/"
 MARCATORE = "<!-- ic-archivio -->"
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
@@ -132,21 +135,87 @@ def edizioni(radice):
 
 
 def pota(radice, eds):
-    for d in eds[N_EDIZIONI:]:
-        os.remove(os.path.join(radice, "rassegne", f"{d}.html"))
-    return eds[:N_EDIZIONI]
+    """Dal 13/12/2026 non cancella piu' nulla: tiene tutte le edizioni da DATA_INIZIO."""
+    return [d for d in eds if d >= DATA_INIZIO]
+
+
+GIORNI = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
+INIZIO_MESI, FINE_MESI = "<!-- archivio-mesi: inizio -->", "<!-- archivio-mesi: fine -->"
+CSS_MESI = """<style id="archivio-mesi">
+  /* Archivio per mesi (Mario, 13/12/2026): una card per mese, si apre al clic. Non modificare. */
+  .hint{font-size:14px;color:var(--ink-soft);margin:0 0 16px;}
+  .months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+  .month{background:var(--card);border:1px solid var(--rule);border-radius:10px;box-shadow:var(--shadow-sm);overflow:hidden;}
+  .month[open]{grid-column:1 / -1;box-shadow:var(--shadow-md);}
+  .month summary{list-style:none;cursor:pointer;padding:20px 22px;display:flex;flex-direction:column;gap:6px;position:relative;border-top:5px solid var(--red);}
+  .month.c1 summary{border-top-color:var(--gold);} .month.c2 summary{border-top-color:var(--navy);}
+  .month summary::-webkit-details-marker{display:none;}
+  .month summary:focus-visible{outline:2px solid var(--navy);outline-offset:-2px;}
+  .m-name{font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:28px;line-height:1;}
+  .m-year{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;color:var(--ink-soft);text-transform:uppercase;}
+  .m-count{font-size:14px;color:var(--ink-soft);}
+  .m-open{position:absolute;right:20px;top:22px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--red);}
+  .m-open::after{content:"Apri \\25BC";} .month[open] .m-open{color:var(--ink-soft);} .month[open] .m-open::after{content:"Chiudi \\25B2";}
+  .m-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;padding:4px 22px 22px;}
+  .m-list a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;background:#fff;color:var(--ink);text-decoration:none;font-size:15px;}
+  .m-list a:hover{border-color:var(--red);}
+  .m-list .d{font-family:Georgia,'Times New Roman',serif;}
+  .m-list .l{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--red);white-space:nowrap;}
+  @media (max-width:640px){.months{grid-template-columns:1fr;}.m-list{grid-template-columns:1fr;}}
+</style>"""
+
+
+def _dal(g):
+    return f"dall'{g}" if g in (1, 8, 11) else f"dal {g}"
+
+
+def html_mesi(eds):
+    import datetime
+    mesi = {}
+    for d in eds:  # eds e' gia' in ordine dal piu' recente
+        mesi.setdefault(d[:7], []).append(d)
+    out = [INIZIO_MESI,
+           '<p class="hint">Le edizioni sono divise per mese: clicca su un mese per vedere tutti i quotidiani.</p>',
+           '<div class="months">']
+    for k, (am, giorni) in enumerate(mesi.items()):
+        a, m = int(am[:4]), int(am[5:7])
+        nome = MESI[m - 1]
+        primo, ultimo = int(giorni[-1][8:]), int(giorni[0][8:])
+        n = len(giorni)
+        conteggio = f"{n} edizion{'e' if n == 1 else 'i'} · " + (
+            (f"l'{primo} {nome}" if primo in (1, 8, 11) else f"il {primo} {nome}") if primo == ultimo else f"{_dal(primo)} al {ultimo} {nome}")
+        voci = "".join(
+            f'<a href="rassegne/{d}.html"><span class="d">{GIORNI[datetime.date.fromisoformat(d).weekday()]} '
+            f'{int(d[8:])} {nome}</span><span class="l">Leggi →</span></a>\n' for d in giorni)
+        out.append(f'<details class="month c{m % 3}"{" open" if k == 0 else ""}><summary>'
+                   f'<span class="m-year">{a}</span><span class="m-name">{nome.capitalize()}</span>'
+                   f'<span class="m-count">{conteggio}</span><span class="m-open" aria-hidden="true"></span>'
+                   f'</summary>\n<div class="m-list">\n{voci}</div></details>')
+    out += ['</div>', FINE_MESI]
+    return "\n".join(out)
 
 
 def aggiorna_archivio(radice, eds):
     p = os.path.join(radice, "archivio.html")
     s = open(p, encoding="utf-8").read()
-    voci = "".join(
-        f'<a class="entry" href="rassegne/{d}.html">\n'
-        f'<span class="entry-date">{int(d[8:])} {MESI[int(d[5:7]) - 1].capitalize()} {d[:4]}</span>\n'
-        f'<span class="entry-arrow">Leggi →</span>\n</a>\n' for d in eds)
-    i = s.index('<div class="list">') + len('<div class="list">')
-    j = s.index("</div>", i)
-    s = s[:i] + "\n" + voci + s[j:]
+    blocco = html_mesi(eds)
+    if INIZIO_MESI in s:
+        i = s.index(INIZIO_MESI)
+        j = s.index(FINE_MESI, i) + len(FINE_MESI)
+        s = s[:i] + blocco + s[j:]
+    else:  # primo passaggio: sostituisce il vecchio elenco unico <div class="list">…</div>
+        i = s.index('<div class="list">')
+        depth, j = 0, i
+        for m in re.finditer(r"<div\b|</div>", s[i:]):
+            depth += -1 if m.group() == "</div>" else 1
+            if depth == 0:
+                j = i + m.end()
+                break
+        s = s[:i] + blocco + s[j:]
+    if 'id="archivio-mesi"' not in s:
+        s = s.replace("</head>", CSS_MESI + "\n</head>", 1)
+    s = s.replace("Tutte le rassegne stampa pubblicate, in ordine cronologico.",
+                  "Tutte le rassegne stampa pubblicate, mese per mese.")
     # SEO (Mario, 23/11/2026): archivio.html deve avere sempre canonical e robots
     if 'rel="canonical"' not in s:
         r = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
