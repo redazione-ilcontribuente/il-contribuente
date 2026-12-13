@@ -95,6 +95,28 @@ def edizione_precedente(radice):
     raise SystemExit("Edizione precedente non trovata nella cronologia git (clonare con piu' storia).")
 
 
+def jsonld_edizione(a, url):
+    """SEO (Mario, 13/12/2026): nei dati strutturati la CollectionPage dell'edizione archiviata
+    deve indicare l'indirizzo dell'edizione, non la prima pagina (come il canonical)."""
+    import json
+
+    def fix(m):
+        try:
+            j = json.loads(m.group(2))
+        except ValueError:
+            return m.group(0)
+        oggetti = j.get("@graph", [j]) if isinstance(j, dict) else j
+        cambiato = False
+        for o in oggetti:
+            if isinstance(o, dict) and o.get("@type") in ("CollectionPage", "WebPage"):
+                if o.get("url") != url:
+                    o["url"], o["@id"], cambiato = url, url + "#webpage", True
+        if not cambiato:
+            return m.group(0)
+        return m.group(1) + json.dumps(j, ensure_ascii=False, indent=2) + m.group(3)
+    return re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', fix, a, flags=re.S)
+
+
 def archivia(radice, s):
     d = re.search(r'data-edition="(\d{4}-\d{2}-\d{2})"', s).group(1)
     url = f"{BASE}rassegne/{d}.html"
@@ -110,6 +132,7 @@ def archivia(radice, s):
     a = re.sub(r'<meta content="[^"]*" property="og:url"/>', f'<meta content="{url}" property="og:url"/>', a, count=1)
     # SEO (Mario, 23/11/2026): un solo canonical, quello dell'edizione (togli quello della prima pagina)
     a = re.sub(r'<link\b[^>]*\brel="canonical"[^>]*>\s*', '', a)
+    a = jsonld_edizione(a, url)
     a = a.replace("<head>", f'<head>\n{MARCATORE}\n<link rel="canonical" href="{url}"/>', 1)
     barra = (f'<div id="ic-archivio-bar" style="background:#1b1e22;color:#efe9da;font-family:Inter,Arial,sans-serif;'
              f'font-size:18px;font-weight:600;line-height:1.5;padding:14px 16px;text-align:center;">'
