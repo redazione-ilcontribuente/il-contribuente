@@ -299,6 +299,7 @@ Regola vincolante e ASSOLUTA: OGNI articolo di OGNI sezione a formato articoli, 
 Regola vincolante e PRIORITARIA: NON RIPETERE MAI LA STESSA IMMAGINE NELLA STESSA EDIZIONE. Tutte le immagini devono essere diverse tra loro, senza duplicati, né identici file/URL né riuso dello stesso scatto con ritagli o varianti che lo rendano sostanzialmente la stessa immagine. Se una prima ricerca non produce un'immagine pertinente e non ancora usata, continuare la ricerca fino a reperirne una adatta. Non lasciare articoli senza immagine e non riutilizzare immagini già assegnate ad altre card.
 
 REGOLA VINCOLANTE E PERMANENTE — IMMAGINI TUTTE NUOVE OGNI GIORNO (Mario, 26/11/2026, sostituisce la regola precedente sulla varietà delle immagini nel tempo):
+- FOTO VIETATA (Mario, 15/12/2026: «la vedo da settimane»): `A_NASA_computer_server_farm_-a.jpg` (la sala server della Nasa) non va MAI più usata, in nessuna sezione. Per Tecnologia e IA la foto mostra il protagonista della notizia (azienda, persona, prodotto, sede, Borsa dove è quotata) e non può essere una usata nelle ultime 7 edizioni.
 - A ogni nuova edizione vanno cambiate le immagini di TUTTI gli articoli, nessuno escluso: Primo piano, le 3 prospettive del Confronto, Dall'estero, Italia, Cronaca dalle città, Europa, Mondo, Finanza, Benessere, Tecnologia, IA, Immigrazione Italia.
 - Nessuna foto (stesso file di Wikimedia Commons) già usata nelle edizioni dei 7 giorni precedenti.
 - Anche quando la persona, il luogo o l'istituzione è lo stesso (es. Zelensky, Meloni, la Borsa di Milano), usare uno scatto diverso.
@@ -375,12 +376,12 @@ REGOLA VINCOLANTE E PERMANENTE (Mario, 20/9/2026): le sezioni NON mostrano più 
 ---
 
 # 11. NUMERO DI ARTICOLI
-Il giornale deve essere pieno ma leggero da produrre (regola «Rassegna leggera», sezione 58). Numero di articoli per sezione, aggiornato al 6/12/2026:
+Il giornale deve essere pieno ma leggero da produrre (regola «Rassegna leggera», sezione 58). Numero di articoli per sezione, aggiornato al 15/12/2026:
 
 - Primo piano → 1 articolo lungo (parte 1);
 - Confronto → sempre 3 voci (parte 1);
-- Italia ed Europa → 1 notizia con due versioni opposte + 2 articoli normali ciascuna (parte 1, dal 7/12/2026, sezione 68);
-- Cronaca dalle città, Mondo → 3 articoli ciascuna (parte 1);
+- Italia, Europa e Mondo → 1 notizia con due versioni opposte + 2 articoli normali ciascuna (parte 1; Italia ed Europa dal 7/12/2026, Mondo dal 15/12/2026, sezione 68);
+- Cronaca dalle città → 3 articoli (parte 1);
 - Immigrazione Italia → 2 articoli (parte 1);
 - Dall'estero → 1 notizia con due versioni opposte + 1 articolo normale (parte 2);
 - Finanza, Benessere, Tecnologia → 3 articoli ciascuna (parte 2);
@@ -729,6 +730,8 @@ Copre:
 - diplomazia;
 - sicurezza internazionale;
 - grandi eventi mondiali.
+
+STRUTTURA (Mario, 15/12/2026): come Europa. La prima notizia è raccontata con due versioni opposte, poi 2 articoli normali (sezione 68). La scrive la parte 1.
 
 Quando una notizia geopolitica presenta versioni molto diverse, può essere approfondita nella sezione Confronto e richiamata brevemente in Mondo.
 
@@ -1877,7 +1880,7 @@ Regola vincolante, permanente e IMPERATIVA dal 27/10/2026, con priorità su ogni
 Mario ha raggiunto il 78% del limite settimanale: le due attività notturne restano, ma più leggere. Questa sezione prevale sulle sezioni 11 (numero di articoli) e 42 (approfondimenti ogni giorno) e sulla regola «stesso numero di articoli del giorno prima».
 - Numero di articoli: vedi sezione 11 (aggiornata al 6/12/2026). Il CSS gestisce da solo il layout a 3 e a 2.
 - Niente subagenti: ogni attività lavora da sola, in sequenza.
-- Tetto di ricerche: al massimo 40 WebSearch per la parte 1 e 40 per la parte 2 (istruzioni delle attività, «versione super leggera» del 14/11/2026).
+- Tetto di ricerche: al massimo 49 WebSearch per la parte 1 (dal 15/12/2026) e 44 per la parte 2 (dal 09/12/2026), come nelle istruzioni delle attività.
 - Approfondimenti fissi (SuperPotenze, sanzioni, immigrazioneEuropa, guerre, glossario, dazi, conflittiMondo): li aggiorna OGNI MATTINA SOLO la parte 3 (Mario, 06/12/2026). La parte 2 non li tocca, nemmeno il lunedì.
 - Lettura economica: di SKILL.md leggere le sezioni utili al lavoro (7-15, 29-37, 47, 54-58), non tutto il file; di index.html estrarre solo le sezioni da rifare con script, senza leggerlo per intero.
 - Controllo finale: uno screenshot desktop e uno mobile della pagina, non uno per sezione.
@@ -1979,11 +1982,12 @@ Sezione fissa dell'index, approvata da Mario il 10/11/2026. Posizione: subito do
 - FOTO LEGGIBILI DA GOOGLE (Mario, 06/12/2026): ogni mattina la parte 3 converte le foto con `strumenti/foto_dirette.py` (sezione 9). Così Google vede le immagini degli articoli (Google Immagini, Discover); se l'indirizzo diretto non carica, il browser usa da solo quello vecchio e il lettore vede sempre la foto.
 - PETROLIO BASILICATA — FOTO FISSA, MAI TOCCARE (Mario, 06/12/2026): in cima alla pagina `petrolioBasilicata/petrolio.html`, subito sotto la section-head di `#petrolio-basilicata`, c'è una foto fissa: `OIL_INDUSTRIAL_SITE_-_NARA_-_542513.jpg` (U.S. National Archives, Documerica, Pubblico dominio — Wikimedia Commons), immagine illustrativa, con indirizzo diretto upload.wikimedia.org e riserva `onerror`, blocco `<style id="petrolio-foto">` e credito sotto. Stesse dimensioni delle foto degli articoli (420px computer, 230px telefono). NON va MAI tolta, cambiata o spostata da nessuno (parti 1, 2, 3 o aggiornamenti manuali della pagina).
 
-## 68. ITALIA ED EUROPA — PRIMA NOTIZIA SEMPRE CON DUE VERSIONI OPPOSTE (Mario, 07/12/2026)
-- La PRIMA notizia della sezione `#italia` e la PRIMA notizia della sezione `#europa` sono SEMPRE raccontate con due punti di vista esattamente opposti, come «Dall'estero». Le altre 2 notizie di ogni sezione restano articoli normali. Le fa la parte 1.
+## 68. ITALIA, EUROPA E MONDO — PRIMA NOTIZIA SEMPRE CON DUE VERSIONI OPPOSTE (Mario, 07/12/2026; Mondo aggiunto il 15/12/2026)
+- La PRIMA notizia delle sezioni `#italia`, `#europa` e `#mondo` è SEMPRE raccontata con due punti di vista esattamente opposti, come «Dall'estero». Le altre 2 notizie di ogni sezione restano articoli normali. Le fa la parte 1.
 - Struttura identica a `#estero`: sotto section-head e context-box, prima di `<div class="articles">`, un `<div class="duel">` con `<div class="duel-fact">` «Il fatto · Due versioni» (max 30 parole), poi `<div class="duel-grid">` con `<div class="duel-side left">` (VERSIONE A) e `<div class="duel-side right">` (VERSIONE B), ognuna con foto, `<span class="duel-tag">`, `<div class="duel-headline">` con la tesi (max 15 parole), `<p class="body">`, `<div class="body-extra">`, blocco .source con fonti e foto, «Continua a leggere»; in fondo un `<div class="duel-fact">` «In poche parole» (una frase, max 25 parole). Poi `<div class="articles">` con i 2 articoli normali (il primo `class="article lead"`). Il CSS non cambia: le classi duel esistono già. Il titolo `<h2 class="section-title">` è quello della notizia a due versioni.
 - Italia: una notizia dove le parti si scontrano davvero (manovra, giustizia, sanità, lavoro, sicurezza, immigrazione, riforme). Di norma VERSIONE A = governo e maggioranza, VERSIONE B = opposizione; se serve, le due parti in causa (es. governo e sindacati, governo e magistratura).
 - Europa: una notizia europea con due posizioni opposte (es. Commissione e un governo, due Paesi membri, favorevoli e contrari a una misura). Etichette duel-tag con i nomi delle parti.
+- Mondo (Mario, 15/12/2026): una notizia fuori dall'Europa con due parti che si contrappongono davvero (es. due governi, governo e opposizione, le due parti di un conflitto o di un negoziato). Etichette duel-tag con i nomi delle parti. I 2 articoli normali sono su altri due Paesi o temi, con id `mondo-2` e `mondo-3`. Diversa da «Dall'estero», che fa la parte 2. Mondo non va sulla Mappa delle notizie.
 - Per ogni versione: la posizione più netta di quella parte, con nomi, ruoli tra parentesi, frasi testuali e fonti di testate diverse. Stesso spazio alle due versioni, nessun giudizio della redazione.
-- Tema diverso dal Primo piano, dal Confronto e tra Italia ed Europa. Al massimo 3 ricerche per ciascuna delle due notizie; il tetto della parte 1 è salito da 40 a 46 ricerche (Mario, 07/12/2026).
+- Tema diverso dal Primo piano, dal Confronto e tra Italia, Europa e Mondo. Al massimo 3 ricerche per ciascuna delle tre notizie; il tetto della parte 1 è salito da 40 a 46 ricerche (Mario, 07/12/2026) e a 49 con Mondo (15/12/2026).
 - Se non ci sono notizie fresche (massimo 12 ore) per i 2 articoli normali, meglio meno articoli che una notizia vecchia.
