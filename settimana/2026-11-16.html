@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="it">
+<head>
+<!-- ic-settimana-archiviata -->
+<!-- Google tag: si attiva solo dopo il consenso (banner cookie) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function(){
+    var KEY='ic_consenso_cookie';
+    function getC(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
+    function setC(v){try{localStorage.setItem(KEY,v);}catch(e){}}
+    function loadGA(){
+      if(window.__icGA) return; window.__icGA=true;
+      var s=document.createElement('script'); s.async=true;
+      s.src='https://www.googletagmanager.com/gtag/js?id=G-M2CGSNEM9B';
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', 'G-M2CGSNEM9B');
+    }
+    function banner(){
+      if(document.getElementById('ic-cookie-banner')) return;
+      var b=document.createElement('div'); b.id='ic-cookie-banner';
+      b.setAttribute('role','dialog'); b.setAttribute('aria-label','Consenso ai cookie');
+      b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;max-width:640px;margin:0 auto;background:#1b1e22;color:#efe9da;border-radius:10px;padding:16px 18px;box-shadow:0 6px 24px rgba(0,0,0,.35);font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.5;';
+      b.innerHTML='<div style="margin-bottom:12px;">Usiamo Google Analytics per contare le visite in forma anonima e migliorare il sito. Questi cookie si attivano solo se accetti. Puoi cambiare idea quando vuoi dal link «Cookie» in fondo alla pagina.</div>'+
+        '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;">'+
+        '<button type="button" id="ic-cookie-no" style="cursor:pointer;padding:8px 16px;border-radius:6px;border:1px solid #c7bc9f;background:transparent;color:#efe9da;font:inherit;font-weight:600;">Rifiuta</button>'+
+        '<button type="button" id="ic-cookie-si" style="cursor:pointer;padding:8px 16px;border-radius:6px;border:1px solid #a97a1f;background:#a97a1f;color:#fff;font:inherit;font-weight:600;">Accetta</button></div>';
+      document.body.appendChild(b);
+      document.getElementById('ic-cookie-si').onclick=function(){setC('si');b.remove();loadGA();};
+      document.getElementById('ic-cookie-no').onclick=function(){setC('no');b.remove();};
+    }
+    function link(){
+      if(document.getElementById('ic-cookie-link')) return;
+      var a=document.createElement('a'); a.id='ic-cookie-link'; a.href='#'; a.textContent='Cookie';
+      a.style.cssText='display:block;text-align:center;margin:18px auto 24px;font-family:Inter,Arial,sans-serif;font-size:12px;color:#565c64;text-decoration:underline;';
+      a.onclick=function(e){e.preventDefault();banner();};
+      document.body.appendChild(a);
+    }
+    if(getC()==='si') loadGA();
+    document.addEventListener('DOMContentLoaded',function(){ if(!getC()) banner(); link(); });
+  })();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I fatti della settimana dal 16 al 22 novembre 2026 | Il Contribuente</title>
+<meta name="description" content="I fatti della settimana dal 16 al 22 novembre 2026: Ucraina e Russia, Europa, mondo, Israele.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#efe9da;
+    --paper2:#e4dcc7;
+    --ink:#1b1e22;
+    --ink-soft:#565c64;
+    --rule:#c7bc9f;
+    --red:#a3291f;
+    --red-deep:#7c1d16;
+    --navy:#1f3a5f;
+    --navy-deep:#122438;
+    --gold:#a97a1f;
+    --gold-deep:#7d5a13;
+    --green:#3d6b4f;
+    --green-deep:#264734;
+    --wine:#6b2438;
+    --wine-deep:#481725;
+    --card:#fdfcf7;
+    --shadow-sm:0 1px 3px rgba(27,30,34,.12);
+    --shadow-md:0 4px 16px rgba(27,30,34,.14);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{ max-width:900px; margin:0 auto; padding:0 6vw 80px 6vw; }
+  .topnav{ max-width:900px; margin:0 auto; padding:22px 6vw 0 6vw; }
+  .topnav a{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    text-decoration:none;
+    border-bottom:1px solid var(--rule);
+    padding-bottom:2px;
+  }
+  .topnav a:hover{ color:var(--ink); border-bottom-color:var(--ink); }
+  .masthead{ padding:30px 6vw 34px 6vw; border-bottom:3px solid var(--ink); max-width:900px; margin:0 auto; }
+  .dossier-kicker{
+    display:inline-block;
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#fff;
+    background:linear-gradient(160deg,#8a3350,var(--wine-deep));
+    padding:5px 12px;
+    border-radius:4px;
+    margin-bottom:16px;
+  }
+  h1.title{
+    font-family:'Fraunces',serif;
+    font-weight:900;
+    font-size:clamp(32px,5vw,50px);
+    line-height:1.08;
+    margin:0 0 14px 0;
+    color:var(--ink);
+  }
+  .subtitle{ font-family:'Inter',sans-serif; font-size:17px; color:var(--ink-soft); max-width:640px; margin:0; }
+  .brand-line{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin-top:20px;
+  }
+  .brand-line em{ font-style:normal; color:var(--ink); font-weight:700; }
+  .intro{ margin:36px 0 8px 0; font-size:17.5px; color:var(--ink); }
+  .intro strong{ color:var(--wine); }
+  .updated-note{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--ink-soft); margin:6px 0 32px 0; }
+  .explainer-box{
+    background:linear-gradient(160deg, #f3e6c4, #ecdcb2);
+    border-left:5px solid var(--gold);
+    border-radius:10px;
+    padding:22px 26px;
+    margin:0 0 48px 0;
+    box-shadow:var(--shadow-sm);
+  }
+  .explainer-box h2{ font-family:'Fraunces',serif; font-weight:800; font-size:21px; margin:0 0 12px 0; }
+  .explainer-box p{ font-size:15.5px; margin:0 0 10px 0; }
+  .explainer-box p:last-child{ margin-bottom:0; }
+  .explainer-box strong{ color:var(--gold-deep); }
+  .country-head{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    margin:56px 0 20px 0;
+    padding-bottom:12px;
+    border-bottom:3px solid var(--ink);
+  }
+  .country-tag{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    letter-spacing:.1em;
+    padding:5px 11px;
+    border-radius:4px;
+    color:#fff;
+    text-transform:uppercase;
+  }
+  .country-head h2{ font-family:'Fraunces',serif; font-weight:800; font-size:clamp(24px,3vw,32px); margin:0; }
+  .timeline{ position:relative; margin:28px 0; padding-left:28px; border-left:3px solid var(--gold); }
+  .era{ position:relative; margin-bottom:32px; }
+  .era::before{
+    content:'';
+    position:absolute; left:-35px; top:4px;
+    width:14px; height:14px; border-radius:50%;
+    background:var(--gold); border:3px solid var(--paper); box-shadow:0 0 0 2px var(--gold);
+  }
+  .era.current::before{ background:var(--red-deep); box-shadow:0 0 0 2px var(--red-deep); }
+  .era-years{
+    font-family:'JetBrains Mono',monospace; font-size:12.5px; letter-spacing:.08em;
+    text-transform:uppercase; color:var(--gold-deep); font-weight:700; margin-bottom:6px;
+  }
+  .era.current .era-years{ color:var(--red-deep); }
+  .era-title{ font-family:'Fraunces',serif; font-weight:800; font-size:21px; margin:0 0 8px 0; color:var(--ink); }
+  .era-body{ font-size:15.5px; color:var(--ink); }
+  .era-body p{ margin:0 0 10px 0; }
+  .era-numbers{
+    background:var(--card); border-left:4px solid var(--gold); border-radius:6px;
+    padding:14px 18px; margin:12px 0; box-shadow:var(--shadow-sm);
+  }
+  .era.current .era-numbers{ border-left-color:var(--red-deep); }
+  .era-numbers-label{
+    font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--ink-soft); margin-bottom:6px;
+  }
+  .era-numbers p{ margin:0; font-size:14.5px; }
+  .era-numbers strong{ color:var(--ink); }
+  .era-source{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--ink-soft); margin-top:8px; }
+  .note-box{
+    background:linear-gradient(160deg, #eef3f8, #e3ebf3);
+    border-left:4px solid var(--navy);
+    border-radius:8px; padding:16px 20px; margin:20px 0; font-size:14.5px;
+  }
+  .note-box .label{
+    font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--navy); font-weight:700; margin-bottom:8px;
+  }
+  .cumulative-box{
+    background:linear-gradient(160deg,#8a3350,var(--wine-deep));
+    color:#fff; border-radius:10px; padding:26px 30px; margin:52px 0; box-shadow:var(--shadow-md);
+  }
+  .cumulative-box .k{
+    font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.1em;
+    text-transform:uppercase; color:#e8c9d3; margin-bottom:10px;
+  }
+  .cumulative-box p{ margin:0 0 10px 0; font-size:16px; }
+  .cumulative-box p:last-child{ margin-bottom:0; }
+  .cumulative-box strong{ color:#fff; }
+  .sources-box{ margin:44px 0 0 0; padding-top:24px; border-top:1px solid var(--rule); }
+  .sources-box h3{
+    font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--ink-soft); margin:0 0 12px 0;
+  }
+  .sources-box ul{ margin:0; padding-left:18px; font-size:13.5px; color:var(--ink-soft); }
+  .sources-box li{ margin-bottom:5px; }
+  footer{ max-width:900px; margin:60px auto 0 auto; padding:28px 6vw 40px 6vw; border-top:3px solid var(--ink); }
+  .footer-back{
+    display:inline-block; margin-bottom:22px; font-family:'JetBrains Mono',monospace;
+    font-size:12.5px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft);
+    text-decoration:none; border-bottom:1px solid var(--rule); padding-bottom:2px;
+  }
+  .footer-legal p{ font-size:12px; color:var(--ink-soft); line-height:1.6; margin:0 0 8px 0; }
+  .footer-legal p:last-child{ margin-bottom:0; }
+  @media (max-width:640px){
+    .timeline{ padding-left:20px; }
+    .era::before{ left:-27px; width:11px; height:11px; }
+    .country-head{ flex-direction:column; align-items:flex-start; gap:8px; }
+  }
+
+  .wrap > .week-block:first-child{ margin-top:30px; }
+  .week-figure{ margin:0 0 18px 0; }
+  .week-figure img{ width:100%; height:300px; object-fit:cover; display:block; border-radius:8px; background:var(--paper2); }
+  .week-figure figcaption{ font-family:'Inter',sans-serif; font-size:12.5px; color:var(--ink-soft); margin-top:6px; line-height:1.45; }
+  .week-figure figcaption a{ color:var(--ink-soft); }
+  @media(max-width:640px){ .week-figure img{ height:200px; } }
+  .week-block{ background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:26px 28px; margin:0 0 26px 0; box-shadow:var(--shadow-sm); }
+  .week-block h2{ font-family:'Fraunces',serif; font-weight:900; font-size:28px; margin:0 0 14px 0; color:var(--ink); }
+  .week-block p{ font-family:Georgia,'Times New Roman',serif; font-size:18px; line-height:1.7; margin:0 0 14px 0; }
+  .week-block .in-short{ border-top:1px solid var(--rule); padding-top:14px; margin-top:6px; margin-bottom:0; }
+  .week-block .in-short strong{ font-family:'JetBrains Mono',monospace; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--red-deep); display:block; margin-bottom:4px; }
+  .week-dates{ font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold-deep); margin-top:10px; }
+  @media(max-width:640px){ .week-block{ padding:20px 18px; } .week-block h2{ font-size:23px; } .week-block p{ font-size:17px; } }
+</style>
+<!-- SEO: canonical e robots, non rimuovere (Mario, 23/11/2026) -->
+<link rel="canonical" href="https://ilcontribuente.com/settimana/2026-11-16.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<!-- Anteprima social e descrizione, non rimuovere (Mario, 23/11/2026) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Il Contribuente">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="I fatti della settimana dal 16 al 22 novembre 2026 | Il Contribuente">
+<meta property="og:description" content="I fatti della settimana dal 16 al 22 novembre 2026: Ucraina e Russia, Europa, mondo, Israele.">
+<meta property="og:url" content="https://ilcontribuente.com/settimana/2026-11-16.html">
+<meta property="og:image" content="https://ilcontribuente.com/og_image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="I fatti della settimana dal 16 al 22 novembre 2026 | Il Contribuente">
+<meta name="twitter:description" content="I fatti della settimana dal 16 al 22 novembre 2026: Ucraina e Russia, Europa, mondo, Israele.">
+<meta name="twitter:image" content="https://ilcontribuente.com/og_image.png">
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<style id="archivio-settimane">
+  /* Archivio de «I fatti della settimana» (Mario, 15/12/2026). Non modificare. */
+  .wa-jump{display:inline-block;margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.06em;color:var(--red-deep);text-decoration:none;border:1px solid var(--red-deep);border-radius:999px;padding:8px 16px;}
+  .week-archive{margin:44px 0 0;padding-top:30px;border-top:3px solid var(--ink);scroll-margin-top:10px;}
+  .wa-kicker{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);font-weight:700;}
+  .week-archive h2{font-family:'Fraunces',serif;font-weight:900;font-size:30px;line-height:1.15;margin:6px 0;color:var(--ink);}
+  .wa-hint{font-size:15px;color:var(--ink-soft);margin:0 0 20px;}
+  .wa-month{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--red-deep);border-radius:10px;box-shadow:var(--shadow-sm);margin:0 0 16px;overflow:hidden;}
+  .wa-month.c1{border-top-color:var(--navy);} .wa-month.c2{border-top-color:var(--gold);}
+  .wa-month summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:14px;padding:18px 22px;}
+  .wa-month summary::-webkit-details-marker{display:none;}
+  .wa-month summary:focus-visible{outline:2px solid var(--navy);outline-offset:-2px;}
+  .wa-name{font-family:'Fraunces',serif;font-weight:900;font-size:24px;} .wa-name small{font-family:'JetBrains Mono',monospace;font-weight:400;font-size:12px;color:var(--ink-soft);}
+  .wa-count{font-size:14px;color:var(--ink-soft);}
+  .wa-open{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--red-deep);white-space:nowrap;}
+  .wa-open::after{content:"Apri \25BC";} .wa-month[open] .wa-open::after{content:"Chiudi \25B2";}
+  .wa-list{padding:0 22px 8px;}
+  .wa-list a{display:grid;grid-template-columns:190px 1fr auto;gap:18px;align-items:baseline;padding:15px 0;border-top:1px solid var(--rule);text-decoration:none;color:var(--ink);}
+  .wa-list a:hover .wa-d{color:var(--red-deep);}
+  .wa-d{font-family:'Fraunces',serif;font-weight:700;font-size:17px;}
+  .wa-t{font-family:Georgia,'Times New Roman',serif;font-size:15.5px;line-height:1.5;color:var(--ink-soft);}
+  .wa-l{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--red-deep);white-space:nowrap;}
+  @media (max-width:640px){.wa-list a{grid-template-columns:1fr auto;gap:5px 12px;}.wa-t{grid-column:1/-1;grid-row:2;}.wa-month summary{padding:16px 18px;flex-wrap:wrap;}.wa-list{padding:0 18px 6px;}.week-archive h2{font-size:25px;}}
+</style>
+</head>
+<body>
+
+<div class="topnav">
+  <a href="../index.html">&larr; Il Contribuente</a>
+</div>
+
+<div class="masthead">
+  <span class="dossier-kicker">Archivio</span>
+  <h1 class="title">I fatti della settimana</h1>
+  <p class="subtitle">Cosa è successo nel mondo in sette giorni, per chi non ha avuto tempo di seguire tutto.</p>
+  <div class="week-dates">Da lunedì 16 a domenica 22 novembre 2026</div>
+  <div class="brand-line">A cura della redazione di <em>Il Contribuente</em></div><a class="wa-jump" href="fatti.html#settimane">← Tutte le settimane</a>
+</div>
+
+<div class="wrap">
+<section class="week-block">
+    <h2>Ucraina e Russia</h2>
+    <figure class="week-figure"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/View_of_Kerch_from_the_Crimean_bridge.jpg/1280px-View_of_Kerch_from_the_Crimean_bridge.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Kerch_from_the_Crimean_bridge.jpg?width=1280'" alt="La vista dal ponte di Crimea, che collega la Russia alla penisola annessa nel 2014" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>La vista dal ponte di Crimea, che collega la Russia alla penisola annessa nel 2014. Foto: <a href="https://commons.wikimedia.org/wiki/File:View_of_Kerch_from_the_Crimean_bridge.jpg" rel="noopener noreferrer" target="_blank">Bestalex, CC BY-SA 4.0</a></figcaption></figure>
+    <p>La settimana si è aperta con un avvertimento di Mosca all'Europa: senza un accordo, la Russia è pronta a ricorrere alla forza. Poco dopo l'Ucraina ha colpito con un attacco di droni il ponte che collega la Russia alla Crimea. Mosca sostiene di aver abbattuto oltre 1.300 droni in una sola notte, un numero mai raggiunto prima, e parla di danni lievi. Kiev non ha rivendicato l'azione, ma il presidente Volodymyr Zelensky afferma che più della metà delle raffinerie russe è ferma. Un secondo attacco, nei giorni successivi, ha bloccato il traffico ferroviario sul ponte.</p>
+    <p>Intanto in Cina si è svolto il primo vertice a tre tra Donald Trump, Xi Jinping e Vladimir Putin. I tre leader hanno firmato una dichiarazione in quattro punti su Nazioni Unite, energia, immunità dei capi di Stato e armi nucleari. Il testo non nomina l'Ucraina. Kiev non era presente e teme che il suo futuro venga deciso da altri. Nelle stesse ore Zelensky si trovava a Berlino con i Paesi che lo sostengono e con gli inviati della Casa Bianca.</p>
+    <p>La risposta di Mosca all'attacco contro il ponte è arrivata in una sola notte: più di cento missili e circa 400 droni. A Kiev ci sono stati almeno sei morti e tre ponti sono stati colpiti. Due missili sono caduti in Polonia, Paese membro della Nato. Il primo ministro polacco Donald Tusk ha dichiarato che «non sembra un incidente». Trump ha invece parlato di «un paio di piccoli missili».</p>
+    <p>A fine settimana la tensione si è estesa al Nord Europa. Un attacco con droni ha incendiato, in acque finlandesi, una nave da carico legata al ministero della Difesa russo. Secondo il governo di Helsinki «probabilmente è stata l'Ucraina», ma Kiev non ha rivendicato. La Danimarca ha espulso l'addetto militare dell'ambasciata russa, accusato di aver pianificato l'omicidio di un rapper ucraino.</p>
+    <p class="in-short"><strong>In poche parole</strong>Le grandi potenze discutono di pace senza l'Ucraina. Sul terreno, invece, il conflitto si allarga: dalla Crimea alla Polonia, fino al Nord Europa.</p>
+  </section>
+
+<section class="week-block">
+    <h2>L'Europa</h2>
+    <figure class="week-figure"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Le_Berlaymont_(50722159253).jpg/1280px-Le_Berlaymont_(50722159253).jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Le_Berlaymont_(50722159253).jpg?width=1280'" alt="La facciata del palazzo Berlaymont a Bruxelles, sede della Commissione europea" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>La facciata del palazzo Berlaymont a Bruxelles, sede della Commissione europea. Foto: <a href="https://commons.wikimedia.org/wiki/File:Le_Berlaymont_(50722159253).jpg" rel="noopener noreferrer" target="_blank">piotrilowiecki, CC BY-SA 2.0</a></figcaption></figure>
+    <p>Sul fronte dei conti pubblici, Bruxelles ha promosso l'Italia, ma solo in parte. Il deficit di quest'anno è stimato sotto la soglia del 3% e il Paese potrebbe uscire in primavera dalla procedura per deficit eccessivo. Restano però due punti deboli, il debito e la crescita, e per il 2027 la Commissione prevede un nuovo superamento della soglia. L'agenzia di rating S&P ha confermato il proprio giudizio sull'Italia, con prospettive positive. La Commissione ha inoltre dato il via libera, senza condizioni, alla scalata di UniCredit sulla tedesca Commerzbank: la più grande operazione bancaria europea dalla crisi del 2008.</p>
+    <p>Sul piano internazionale, Unione europea e Regno Unito hanno firmato un'intesa per rilanciare i rapporti dopo la Brexit, con capitoli su commercio e mobilità dei giovani. Bruxelles ha proposto un nuovo prestito da 45 miliardi di euro all'Ucraina per il 2027, ha istituito un ufficio europeo dedicato alle sanzioni e ha adottato nuove misure contro la disinformazione russa. È stato inoltre firmato l'accordo commerciale con l'Indonesia.</p>
+    <p>Nelle piazze, intanto, cresce la protesta contro il costo della vita. In Italia la Cgil ha proclamato uno sciopero generale contro la manovra: secondo il segretario Maurizio Landini hanno partecipato un milione di persone in cento piazze. In Francia si è svolto il sesto sabato consecutivo di manifestazioni, con cortei anche a Lisbona e Madrid. In Spagna il presidente del governo Pedro Sánchez e il leader dei Popolari Alberto Núñez Feijóo si sono confrontati in televisione in vista del voto di fine mese. In Serbia si è insediato il nuovo Parlamento: il movimento nato dalle proteste studentesche ha la maggioranza e può governare da solo.</p>
+    <p class="in-short"><strong>In poche parole</strong>L'Italia sistema i conti e l'Europa ricuce con Londra. Ma in molte piazze cresce la rabbia per il costo della vita.</p>
+  </section>
+
+<section class="week-block">
+    <h2>Il mondo</h2>
+    <figure class="week-figure"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/President_Donald_Trump_greets_Chinese_President_Xi_Jinping_before_a_bilateral_meeting_at_the_Gimhae_International_Airport_terminal_(54890669668).jpg/1280px-President_Donald_Trump_greets_Chinese_President_Xi_Jinping_before_a_bilateral_meeting_at_the_Gimhae_International_Airport_terminal_(54890669668).jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/President_Donald_Trump_greets_Chinese_President_Xi_Jinping_before_a_bilateral_meeting_at_the_Gimhae_International_Airport_terminal_(54890669668).jpg?width=1280'" alt="Donald Trump saluta Xi Jinping prima di un incontro in Corea del Sud, l'anno scorso" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Donald Trump saluta Xi Jinping prima di un incontro in Corea del Sud, l'anno scorso. Foto: <a href="https://commons.wikimedia.org/wiki/File:President_Donald_Trump_greets_Chinese_President_Xi_Jinping_before_a_bilateral_meeting_at_the_Gimhae_International_Airport_terminal_(54890669668).jpg" rel="noopener noreferrer" target="_blank">Casa Bianca (Daniel Torok), Pubblico dominio</a></figcaption></figure>
+    <p>Il primo vertice a tre tra Stati Uniti, Cina e Russia si è chiuso con una dichiarazione comune su Nazioni Unite, energia e armi nucleari, senza svolte annunciate.</p>
+    <p>Nel Golfo, intanto, si è aggravato lo scontro tra Washington e Teheran. Dopo un attacco iraniano contro un radar americano in Bahrein, gli Stati Uniti hanno colpito un'isola iraniana. L'Iran ha risposto con droni e missili contro le basi americane della regione. Nello Stretto di Hormuz, da cui transita circa un quinto del petrolio mondiale, diverse petroliere sono state colpite e Washington ha inviato una terza portaerei. Trump afferma di volere con l'Iran «un accordo vero, non finto». Nello Yemen i ribelli Houthi hanno preso il controllo dello stretto che dà accesso al Mar Rosso.</p>
+    <p>La conferenza delle Nazioni Unite sul clima, in Turchia, si è chiusa senza accordo dopo quasi due giorni di trattative supplementari: non accadeva dal 2009. Il testo finale non citava petrolio, gas e carbone ed è stato respinto da Unione europea, Regno Unito e piccoli Stati insulari.</p>
+    <p>Sui mercati la settimana si è chiusa con un venerdì di forti perdite. Il Nasdaq, l'indice dei titoli tecnologici americani, ha ceduto oltre il 5% e ha azzerato i guadagni dell'anno; Piazza Affari ha perso il 2,5%. A pesare sono i timori di una bolla legata all'intelligenza artificiale, proprio nella settimana in cui la società Anthropic ha realizzato la più grande quotazione in Borsa della storia.</p>
+    <p class="in-short"><strong>In poche parole</strong>Le tre grandi potenze si sono parlate, ma senza svolte. Intorno all'Iran la tensione sale, e sui mercati cresce la paura per l'intelligenza artificiale.</p>
+  </section>
+
+<section class="week-block">
+    <h2>Israele</h2>
+    <figure class="week-figure"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/A_Palestinian_refugee_carries_his_injured_grandchildren_from_the_Israeli_bombing_of_Nuseirat_Camp,_Gaza_Strip.jpg/1280px-A_Palestinian_refugee_carries_his_injured_grandchildren_from_the_Israeli_bombing_of_Nuseirat_Camp,_Gaza_Strip.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/A_Palestinian_refugee_carries_his_injured_grandchildren_from_the_Israeli_bombing_of_Nuseirat_Camp,_Gaza_Strip.jpg?width=1280'" alt="Un uomo porta in braccio i nipoti feriti in un campo profughi nel centro di Gaza, nel 2023" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Un uomo porta in braccio i nipoti feriti in un campo profughi nel centro di Gaza, nel 2023. Foto: <a href="https://commons.wikimedia.org/wiki/File:A_Palestinian_refugee_carries_his_injured_grandchildren_from_the_Israeli_bombing_of_Nuseirat_Camp,_Gaza_Strip.jpg" rel="noopener noreferrer" target="_blank">Ashraf Amra / UNRWA, CC BY-SA 4.0</a></figcaption></figure>
+    <p>Israele occupa territori che non sono suoi: la Corte internazionale di giustizia dell'Onu ha giudicato illegale l'occupazione dei territori palestinesi. Netanyahu è ricercato dalla Corte penale internazionale per crimini di guerra e crimini contro l'umanità. Una commissione d'inchiesta dell'Onu ha concluso che a Gaza è in corso un genocidio. Israele respinge tutte queste accuse.</p>
+    <p>A Gaza i carri armati israeliani hanno superato la linea fissata dalla tregua e sono entrati nel centro della Striscia. È la prima operazione di terra di questa portata dall'inizio del cessate il fuoco, più di un anno fa. Secondo fonti locali ci sono stati tre morti e oltre 5.200 sfollati, con famiglie costrette a smontare le tende per allontanarsi dall'avanzata. Hamas parla di «flagrante violazione» della tregua. Israele sostiene di voler distruggere un tunnel e ribadisce che non si ritirerà finché Hamas non sarà disarmato.</p>
+    <p>Con l'arrivo dell'inverno, la Germania ha chiesto a Israele di consentire l'ingresso di molti più aiuti umanitari. Secondo le Nazioni Unite, oltre due milioni di persone a Gaza hanno bisogno di assistenza e centinaia di migliaia vivono ancora in tende e rifugi di fortuna. Il Regno Unito ha sanzionato otto imprese coinvolte nell'espansione delle colonie israeliane in Cisgiordania, considerate illegali dal diritto internazionale.</p>
+    <p>In Italia il Parlamento ha approvato in via definitiva la legge contro l'antisemitismo. Il testo adotta una definizione internazionale che include anche esempi riferiti allo Stato di Israele. Le opposizioni e Amnesty International temono che possa limitare la critica alla politica israeliana; Israele e le comunità ebraiche hanno espresso soddisfazione.</p>
+    <p class="in-short"><strong>In poche parole</strong>La tregua a Gaza è sempre più fragile: i carri armati avanzano, e l'inverno arriva su centinaia di migliaia di persone che vivono in tenda.</p>
+  </section>
+
+</div>
+
+<footer>
+  <a href="../index.html" class="footer-back">&larr; Torna a Il Contribuente</a>
+  <div class="footer-legal">
+    <p>Pubblicazione indipendente e personale, priva di finalità commerciali. Non sono presenti pubblicità, abbonamenti, sponsorizzazioni o finanziamenti di alcun tipo, pubblici o privati.</p>
+    <p>Le fotografie di questa pagina sono di pubblico dominio o con licenza libera (Creative Commons), provengono da Wikimedia Commons e riportano autore e licenza sotto ogni immagine. Su richiesta del titolare, ogni immagine viene rimossa entro 24 ore.</p>
+    <p>Questa pagina è un riassunto settimanale scritto dalla redazione sulla base delle notizie pubblicate ogni giorno nella rassegna, dove sono citate le fonti originali.</p>
+    <p>Eventuali richieste di rettifica o rimozione di contenuti possono essere inoltrate a <a href="mailto:redazione.ilcontribuente@protonmail.com" style="color:var(--ink-soft);">redazione.ilcontribuente@protonmail.com</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

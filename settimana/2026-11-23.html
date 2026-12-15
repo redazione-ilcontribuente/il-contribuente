@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="it">
+<head>
+<!-- ic-settimana-archiviata -->
+<!-- Google tag: si attiva solo dopo il consenso (banner cookie) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function(){
+    var KEY='ic_consenso_cookie';
+    function getC(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
+    function setC(v){try{localStorage.setItem(KEY,v);}catch(e){}}
+    function loadGA(){
+      if(window.__icGA) return; window.__icGA=true;
+      var s=document.createElement('script'); s.async=true;
+      s.src='https://www.googletagmanager.com/gtag/js?id=G-M2CGSNEM9B';
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', 'G-M2CGSNEM9B');
+    }
+    function banner(){
+      if(document.getElementById('ic-cookie-banner')) return;
+      var b=document.createElement('div'); b.id='ic-cookie-banner';
+      b.setAttribute('role','dialog'); b.setAttribute('aria-label','Consenso ai cookie');
+      b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;max-width:640px;margin:0 auto;background:#1b1e22;color:#efe9da;border-radius:10px;padding:16px 18px;box-shadow:0 6px 24px rgba(0,0,0,.35);font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.5;';
+      b.innerHTML='<div style="margin-bottom:12px;">Usiamo Google Analytics per contare le visite in forma anonima e migliorare il sito. Questi cookie si attivano solo se accetti. Puoi cambiare idea quando vuoi dal link «Cookie» in fondo alla pagina.</div>'+
+        '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;">'+
+        '<button type="button" id="ic-cookie-no" style="cursor:pointer;padding:8px 16px;border-radius:6px;border:1px solid #c7bc9f;background:transparent;color:#efe9da;font:inherit;font-weight:600;">Rifiuta</button>'+
+        '<button type="button" id="ic-cookie-si" style="cursor:pointer;padding:8px 16px;border-radius:6px;border:1px solid #a97a1f;background:#a97a1f;color:#fff;font:inherit;font-weight:600;">Accetta</button></div>';
+      document.body.appendChild(b);
+      document.getElementById('ic-cookie-si').onclick=function(){setC('si');b.remove();loadGA();};
+      document.getElementById('ic-cookie-no').onclick=function(){setC('no');b.remove();};
+    }
+    function link(){
+      if(document.getElementById('ic-cookie-link')) return;
+      var a=document.createElement('a'); a.id='ic-cookie-link'; a.href='#'; a.textContent='Cookie';
+      a.style.cssText='display:block;text-align:center;margin:18px auto 24px;font-family:Inter,Arial,sans-serif;font-size:12px;color:#565c64;text-decoration:underline;';
+      a.onclick=function(e){e.preventDefault();banner();};
+      document.body.appendChild(a);
+    }
+    if(getC()==='si') loadGA();
+    document.addEventListener('DOMContentLoaded',function(){ if(!getC()) banner(); link(); });
+  })();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I fatti della settimana dal 23 al 29 novembre 2026 | Il Contribuente</title>
+<meta name="description" content="I fatti della settimana dal 23 al 29 novembre 2026: Ucraina e Russia, Europa, mondo, Israele.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#efe9da;
+    --paper2:#e4dcc7;
+    --ink:#1b1e22;
+    --ink-soft:#565c64;
+    --rule:#c7bc9f;
+    --red:#a3291f;
+    --red-deep:#7c1d16;
+    --navy:#1f3a5f;
+    --navy-deep:#122438;
+    --gold:#a97a1f;
+    --gold-deep:#7d5a13;
+    --green:#3d6b4f;
+    --green-deep:#264734;
+    --wine:#6b2438;
+    --wine-deep:#481725;
+    --card:#fdfcf7;
+    --shadow-sm:0 1px 3px rgba(27,30,34,.12);
+    --shadow-md:0 4px 16px rgba(27,30,34,.14);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{ max-width:900px; margin:0 auto; padding:0 6vw 80px 6vw; }
+  .topnav{ max-width:900px; margin:0 auto; padding:22px 6vw 0 6vw; }
+  .topnav a{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    text-decoration:none;
+    border-bottom:1px solid var(--rule);
+    padding-bottom:2px;
+  }
+  .topnav a:hover{ color:var(--ink); border-bottom-color:var(--ink); }
+  .masthead{ padding:30px 6vw 34px 6vw; border-bottom:3px solid var(--ink); max-width:900px; margin:0 auto; }
+  .dossier-kicker{
+    display:inline-block;
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#fff;
+    background:linear-gradient(160deg,#8a3350,var(--wine-deep));
+    padding:5px 12px;
+    border-radius:4px;
+    margin-bottom:16px;
+  }
+  h1.title{
+    font-family:'Fraunces',serif;
+    font-weight:900;
+    font-size:clamp(32px,5vw,50px);
+    line-height:1.08;
+    margin:0 0 14px 0;
+    color:var(--ink);
+  }
+  .subtitle{ font-family:'Inter',sans-serif; font-size:17px; color:var(--ink-soft); max-width:640px; margin:0; }
+  .brand-line{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin-top:20px;
+  }
+  .brand-line em{ font-style:normal; color:var(--ink); font-weight:700; }
+  .intro{ margin:36px 0 8px 0; font-size:17.5px; color:var(--ink); }
+  .intro strong{ color:var(--wine); }
+  .updated-note{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--ink-soft); margin:6px 0 32px 0; }
+  .explainer-box{
+    background:linear-gradient(160deg, #f3e6c4, #ecdcb2);
+    border-left:5px solid var(--gold);
+    border-radius:10px;
+    padding:22px 26px;
+    margin:0 0 48px 0;
+    box-shadow:var(--shadow-sm);
+  }
+  .explainer-box h2{ font-family:'Fraunces',serif; font-weight:800; font-size:21px; margin:0 0 12px 0; }
+  .explainer-box p{ font-size:15.5px; margin:0 0 10px 0; }
+  .explainer-box p:last-child{ margin-bottom:0; }
+  .explainer-box strong{ color:var(--gold-deep); }
+  .country-head{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    margin:56px 0 20px 0;
+    padding-bottom:12px;
+    border-bottom:3px solid var(--ink);
+  }
+  .country-tag{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    letter-spacing:.1em;
+    padding:5px 11px;
+    border-radius:4px;
+    color:#fff;
+    text-transform:uppercase;
+  }
+  .country-head h2{ font-family:'Fraunces',serif; font-weight:800; font-size:clamp(24px,3vw,32px); margin:0; }
+  .timeline{ position:relative; margin:28px 0; padding-left:28px; border-left:3px solid var(--gold); }
+  .era{ position:relative; margin-bottom:32px; }
+  .era::before{
+    content:'';
+    position:absolute; left:-35px; top:4px;
+    width:14px; height:14px; border-radius:50%;
+    background:var(--gold); border:3px solid var(--paper); box-shadow:0 0 0 2px var(--gold);
+  }
+  .era.current::before{ background:var(--red-deep); box-shadow:0 0 0 2px var(--red-deep); }
+  .era-years{
+    font-family:'JetBrains Mono',monospace; font-size:12.5px; letter-spacing:.08em;
+    text-transform:uppercase; color:var(--gold-deep); font-weight:700; margin-bottom:6px;
+  }
+  .era.current .era-years{ color:var(--red-deep); }
+  .era-title{ font-family:'Fraunces',serif; font-weight:800; font-size:21px; margin:0 0 8px 0; color:var(--ink); }
+  .era-body{ font-size:15.5px; color:var(--ink); }
+  .era-body p{ margin:0 0 10px 0; }
+  .era-numbers{
+    background:var(--card); border-left:4px solid var(--gold); border-radius:6px;
+    padding:14px 18px; margin:12px 0; box-shadow:var(--shadow-sm);
+  }
+  .era.current .era-numbers{ border-left-color:var(--red-deep); }
+  .era-numbers-label{
+    font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--ink-soft); margin-bottom:6px;
+  }
+  .era-numbers p{ margin:0; font-size:14.5px; }
+  .era-numbers strong{ color:var(--ink); }
+  .era-source{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--ink-soft); margin-top:8px; }
+  .note-box{
+    background:linear-gradient(160deg, #eef3f8, #e3ebf3);
+    border-left:4px solid var(--navy);
+    border-radius:8px; padding:16px 20px; margin:20px 0; font-size:14.5px;
+  }
+  .note-box .label{
+    font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--navy); font-weight:700; margin-bottom:8px;
+  }
+  .cumulative-box{
+    background:linear-gradient(160deg,#8a3350,var(--wine-deep));
+    color:#fff; border-radius:10px; padding:26px 30px; margin:52px 0; box-shadow:var(--shadow-md);
+  }
+  .cumulative-box .k{
+    font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.1em;
+    text-transform:uppercase; color:#e8c9d3; margin-bottom:10px;
+  }
+  .cumulative-box p{ margin:0 0 10px 0; font-size:16px; }
+  .cumulative-box p:last-child{ margin-bottom:0; }
+  .cumulative-box strong{ color:#fff; }
+  .sources-box{ margin:44px 0 0 0; padding-top:24px; border-top:1px solid var(--rule); }
+  .sources-box h3{
+    font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--ink-soft); margin:0 0 12px 0;
+  }
+  .sources-box ul{ margin:0; padding-left:18px; font-size:13.5px; color:var(--ink-soft); }
+  .sources-box li{ margin-bottom:5px; }
+  footer{ max-width:900px; margin:60px auto 0 auto; padding:28px 6vw 40px 6vw; border-top:3px solid var(--ink); }
+  .footer-back{
+    display:inline-block; margin-bottom:22px; font-family:'JetBrains Mono',monospace;
+    font-size:12.5px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft);
+    text-decoration:none; border-bottom:1px solid var(--rule); padding-bottom:2px;
+  }
+  .footer-legal p{ font-size:12px; color:var(--ink-soft); line-height:1.6; margin:0 0 8px 0; }
+  .footer-legal p:last-child{ margin-bottom:0; }
+  @media (max-width:640px){
+    .timeline{ padding-left:20px; }
+    .era::before{ left:-27px; width:11px; height:11px; }
+    .country-head{ flex-direction:column; align-items:flex-start; gap:8px; }
+  }
+
+  .wrap > .week-block:first-child{ margin-top:30px; }
+  .week-figure{ margin:0 0 18px 0; }
+  .week-figure img{ width:100%; height:300px; object-fit:cover; display:block; border-radius:8px; background:var(--paper2); }
+  .week-figure figcaption{ font-family:'Inter',sans-serif; font-size:12.5px; color:var(--ink-soft); margin-top:6px; line-height:1.45; }
+  .week-figure figcaption a{ color:var(--ink-soft); }
+  @media(max-width:640px){ .week-figure img{ height:200px; } }
+  .week-block{ background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:26px 28px; margin:0 0 26px 0; box-shadow:var(--shadow-sm); }
+  .week-block h2{ font-family:'Fraunces',serif; font-weight:900; font-size:28px; margin:0 0 14px 0; color:var(--ink); }
+  .week-block p{ font-family:Georgia,'Times New Roman',serif; font-size:18px; line-height:1.7; margin:0 0 14px 0; }
+  .week-block .in-short{ border-top:1px solid var(--rule); padding-top:14px; margin-top:6px; margin-bottom:0; }
+  .week-block .in-short strong{ font-family:'JetBrains Mono',monospace; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--red-deep); display:block; margin-bottom:4px; }
+  .week-dates{ font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold-deep); margin-top:10px; }
+  @media(max-width:640px){ .week-block{ padding:20px 18px; } .week-block h2{ font-size:23px; } .week-block p{ font-size:17px; } }
+</style>
+<!-- SEO: canonical e robots, non rimuovere (Mario, 23/11/2026) -->
+<link rel="canonical" href="https://ilcontribuente.com/settimana/2026-11-23.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<!-- Anteprima social e descrizione, non rimuovere (Mario, 23/11/2026) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Il Contribuente">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="I fatti della settimana dal 23 al 29 novembre 2026 | Il Contribuente">
+<meta property="og:description" content="I fatti della settimana dal 23 al 29 novembre 2026: Ucraina e Russia, Europa, mondo, Israele.">
+<meta property="og:url" content="https://ilcontribuente.com/settimana/2026-11-23.html">
+<meta property="og:image" content="https://ilcontribuente.com/og_image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="I fatti della settimana dal 23 al 29 novembre 2026 | Il Contribuente">
+<meta name="twitter:description" content="I fatti della settimana dal 23 al 29 novembre 2026: Ucraina e Russia, Europa, mondo, Israele.">
+<meta name="twitter:image" content="https://ilcontribuente.com/og_image.png">
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<style id="archivio-settimane">
+  /* Archivio de «I fatti della settimana» (Mario, 15/12/2026). Non modificare. */
+  .wa-jump{display:inline-block;margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.06em;color:var(--red-deep);text-decoration:none;border:1px solid var(--red-deep);border-radius:999px;padding:8px 16px;}
+  .week-archive{margin:44px 0 0;padding-top:30px;border-top:3px solid var(--ink);scroll-margin-top:10px;}
+  .wa-kicker{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);font-weight:700;}
+  .week-archive h2{font-family:'Fraunces',serif;font-weight:900;font-size:30px;line-height:1.15;margin:6px 0;color:var(--ink);}
+  .wa-hint{font-size:15px;color:var(--ink-soft);margin:0 0 20px;}
+  .wa-month{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--red-deep);border-radius:10px;box-shadow:var(--shadow-sm);margin:0 0 16px;overflow:hidden;}
+  .wa-month.c1{border-top-color:var(--navy);} .wa-month.c2{border-top-color:var(--gold);}
+  .wa-month summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:14px;padding:18px 22px;}
+  .wa-month summary::-webkit-details-marker{display:none;}
+  .wa-month summary:focus-visible{outline:2px solid var(--navy);outline-offset:-2px;}
+  .wa-name{font-family:'Fraunces',serif;font-weight:900;font-size:24px;} .wa-name small{font-family:'JetBrains Mono',monospace;font-weight:400;font-size:12px;color:var(--ink-soft);}
+  .wa-count{font-size:14px;color:var(--ink-soft);}
+  .wa-open{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--red-deep);white-space:nowrap;}
+  .wa-open::after{content:"Apri \25BC";} .wa-month[open] .wa-open::after{content:"Chiudi \25B2";}
+  .wa-list{padding:0 22px 8px;}
+  .wa-list a{display:grid;grid-template-columns:190px 1fr auto;gap:18px;align-items:baseline;padding:15px 0;border-top:1px solid var(--rule);text-decoration:none;color:var(--ink);}
+  .wa-list a:hover .wa-d{color:var(--red-deep);}
+  .wa-d{font-family:'Fraunces',serif;font-weight:700;font-size:17px;}
+  .wa-t{font-family:Georgia,'Times New Roman',serif;font-size:15.5px;line-height:1.5;color:var(--ink-soft);}
+  .wa-l{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--red-deep);white-space:nowrap;}
+  @media (max-width:640px){.wa-list a{grid-template-columns:1fr auto;gap:5px 12px;}.wa-t{grid-column:1/-1;grid-row:2;}.wa-month summary{padding:16px 18px;flex-wrap:wrap;}.wa-list{padding:0 18px 6px;}.week-archive h2{font-size:25px;}}
+</style>
+</head>
+<body>
+
+<div class="topnav">
+  <a href="../index.html">&larr; Il Contribuente</a>
+</div>
+
+<div class="masthead">
+  <span class="dossier-kicker">Archivio</span>
+  <h1 class="title">I fatti della settimana</h1>
+  <p class="subtitle">Cosa è successo nel mondo in sette giorni, per chi non ha avuto tempo di seguire tutto.</p>
+  <div class="week-dates">Da lunedì 23 a domenica 29 novembre 2026</div>
+  <div class="brand-line">A cura della redazione di <em>Il Contribuente</em></div><a class="wa-jump" href="fatti.html#settimane">← Tutte le settimane</a>
+</div>
+
+<div class="wrap">
+<section class="week-block">
+    <h2>Ucraina e Russia</h2>
+    <figure class="week-figure"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russian_Navy_Corvette_Merkury.jpg/1280px-Russian_Navy_Corvette_Merkury.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Russian_Navy_Corvette_Merkury.jpg?width=1280'" alt="La corvetta russa Merkury durante le prove in mare" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>La corvetta russa Merkury, affondata dai droni navali ucraini nel porto libico di Bengasi, in una foto delle prove in mare. Foto: <a href="https://commons.wikimedia.org/wiki/File:Russian_Navy_Corvette_Merkury.jpg" rel="noopener noreferrer" target="_blank">Ministero della Difesa russo (mil.ru), CC BY 4.0</a></figcaption></figure>
+    <p>La settimana si è aperta con le conseguenze dell'attacco nel porto libico di Bengasi, dove la corvetta russa Merkury si è capovolta ed è affondata dopo essere stata colpita da droni. Dopo un primo silenzio, il presidente Volodymyr Zelensky ha rivendicato l'operazione, definendola «esemplare»: secondo Kiev, sette droni navali hanno affondato la nave e distrutto un elicottero. È la prima volta che l'Ucraina rivendica un'azione militare in Nord Africa. Il Cremlino ha dichiarato di «prendere atto» della rivendicazione, senza confermare perdite, e ha avvertito Kiev di «conseguenze dolorose». Il governo libico di Tripoli, riconosciuto dalle Nazioni Unite, ha parlato di «una dichiarazione di guerra alla Libia».</p>
+    <p>L'attacco ha avuto ripercussioni anche in Italia. Il ministro degli Esteri Antonio Tajani ha chiesto di «evitare una guerra nel Mediterraneo» e, da Bruxelles, la presidente del Consiglio Giorgia Meloni ha avvertito che il conflitto non deve allargarsi al nostro mare. Mosca, dal canto suo, accusa Kiev di voler estendere la guerra al Mediterraneo e al Baltico. A fine settimana, in una telefonata con Meloni, il governo ucraino ha ammesso di non aver avvisato i partner; la presidente del Consiglio ha ribadito che il sostegno all'Ucraina non può mettere a rischio la sicurezza dell'Italia.</p>
+    <p>Intanto si è aperto un nuovo fronte di tensione sul Baltico. L'Estonia, Paese membro della Nato e dell'Unione europea, ha annunciato la chiusura per sei mesi dei valichi stradali con la Russia, accusando Mosca di sabotaggi contro la propria industria della difesa. Il ministero degli Esteri russo sostiene che Tallinn sia «sull'orlo di scatenare una guerra aperta», mentre il portavoce del Cremlino Dmitrij Peskov definisce le accuse «del tutto infondate». Il segretario generale della Nato Mark Rutte afferma che l'Alleanza dispone di «opzioni di risposta». Nelle stesse ore alcuni media tedeschi hanno riferito che la Russia potrebbe lanciare entro fine anno un satellite con una testata nucleare: il Cremlino respinge le accuse e non c'è alcuna conferma indipendente.</p>
+    <p>Sul piano diplomatico la distanza resta ampia. In un'intervista alla Bbc, Zelensky ha criticato il presidente americano Donald Trump per aver chiamato Vladimir Putin «amico mio», paragonando la frase a chi avesse detto lo stesso di Hitler; Trump ha replicato di volere comunque un accordo, mentre il Cremlino sostiene che Kiev non vuole la pace. A fine settimana Mosca ha dichiarato di aver abbattuto 1.246 droni ucraini in una sola notte, 462 dei quali diretti verso la capitale, e Kiev ha rivendicato un attacco contro un reparto russo specializzato in droni. Zelensky chiede un vertice a quattro con Stati Uniti, Europa e Russia prima di Natale; il Cremlino non ha indicato date.</p>
+    <p class="in-short"><strong>In poche parole</strong>La guerra si sposta sul mare, dal Mediterraneo al Baltico, e tocca da vicino anche l'Italia, mentre il negoziato resta fermo.</p>
+  </section>
+
+<section class="week-block">
+    <h2>L'Europa</h2>
+    <figure class="week-figure"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Ursula_von_der_Leyen,_Mark_Carney,_Volodymyr_Zelensky_at_the_European_Political_Community_in_Yerevan_-_2026.jpg/1280px-Ursula_von_der_Leyen,_Mark_Carney,_Volodymyr_Zelensky_at_the_European_Political_Community_in_Yerevan_-_2026.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Ursula_von_der_Leyen,_Mark_Carney,_Volodymyr_Zelensky_at_the_European_Political_Community_in_Yerevan_-_2026.jpg?width=1280'" alt="La presidente della Commissione europea Ursula von der Leyen e il presidente ucraino Volodymyr Zelensky a un vertice europeo" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>La presidente della Commissione europea Ursula von der Leyen e il presidente ucraino Volodymyr Zelensky a un vertice europeo, quest'anno. Foto: <a href="https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen,_Mark_Carney,_Volodymyr_Zelensky_at_the_European_Political_Community_in_Yerevan_-_2026.jpg" rel="noopener noreferrer" target="_blank">Unione europea, CC BY 4.0</a></figcaption></figure>
+    <p>Sul fronte dei conti pubblici europei, il vertice straordinario dei capi di Stato e di governo a Bruxelles si è chiuso senza accordo sul bilancio dell'Unione per il periodo 2028-2034. Il presidente del Consiglio europeo António Costa ha proposto un testo da 1.582 miliardi di euro, circa 180 in meno rispetto alla proposta della Commissione, ma i Paesi cosiddetti «frugali», che chiedono tagli più profondi, lo hanno respinto. Per l'Italia il contributo salirebbe di oltre 5 miliardi l'anno: la presidente del Consiglio Giorgia Meloni ha dichiarato di non voler firmare «per dare di più e ricevere di meno» e che si è «anni luce da una soluzione». Il presidente francese Emmanuel Macron ha indicato dicembre come ultima scadenza, mentre il cancelliere tedesco Friedrich Merz chiede altri tagli.</p>
+    <p>Sul tavolo c'era anche il nuovo prestito da 45 miliardi di euro all'Ucraina per il prossimo anno, sostenuto da 24 Stati ma frenato da Ungheria, Repubblica Ceca e Slovacchia: per approvarlo serve l'unanimità. Poco prima la presidente della Commissione Ursula von der Leyen aveva presentato il ventiduesimo pacchetto di sanzioni contro la Russia. La proposta esclude altre 60 banche da Swift, il sistema che collega le banche per i pagamenti internazionali, inserisce nella lista oltre 70 navi della cosiddetta flotta ombra, le petroliere con cui Mosca vende greggio aggirando le restrizioni, e prevede lo stop agli atleti con bandiera russa.</p>
+    <p>Nelle stesse giornate Bruxelles ha ospitato il vertice con i sei Paesi dei Balcani occidentali: Costa ha affermato che l'adesione all'Unione «non è un'illusione», ricordando che è stata avviata la stesura del trattato di adesione del Montenegro. La Polonia prepara una zona di divieto di volo al confine con l'Ucraina e chiede alla Nato di valutare l'abbattimento dei missili russi. In Albania la festa dell'indipendenza si è trasformata in scontri nel centro di Tirana: migliaia di persone hanno chiesto le dimissioni del primo ministro Edi Rama e il ministero della Salute conta 35 feriti, tra cui agenti e giornalisti. A fine settimana la Spagna è tornata alle urne per elezioni anticipate, con il Partito popolare di Alberto Núñez Feijóo in testa nei sondaggi e Vox, la destra radicale, considerato decisivo per la maggioranza.</p>
+    <p class="in-short"><strong>In poche parole</strong>L'Europa non trova l'intesa sul proprio bilancio e si divide sugli aiuti a Kiev, mentre ai suoi confini crescono le tensioni, dal Baltico all'Albania.</p>
+  </section>
+
+<section class="week-block">
+    <h2>Il mondo</h2>
+    <figure class="week-figure"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/USNS_Leroy_Grumman_(T-AO_195)_transits_the_Strait_of_Hormuz_6470743.jpg/1280px-USNS_Leroy_Grumman_(T-AO_195)_transits_the_Strait_of_Hormuz_6470743.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/USNS_Leroy_Grumman_(T-AO_195)_transits_the_Strait_of_Hormuz_6470743.jpg?width=1280'" alt="Una nave della Marina degli Stati Uniti attraversa lo Stretto di Hormuz" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Una nave della Marina degli Stati Uniti attraversa lo Stretto di Hormuz. Foto: <a href="https://commons.wikimedia.org/wiki/File:USNS_Leroy_Grumman_(T-AO_195)_transits_the_Strait_of_Hormuz_6470743.jpg" rel="noopener noreferrer" target="_blank">U.S. Navy, Pubblico dominio</a></figcaption></figure>
+    <p>Nel Golfo lo scontro tra Stati Uniti e Iran attorno allo Stretto di Hormuz, da cui transita circa un quinto del petrolio mondiale, non si è attenuato. La settimana si è aperta con l'avvertimento di Teheran, che promette di usare «tutti i mezzi disponibili» contro il blocco navale americano: il portavoce del ministero degli Esteri iraniano Esmaeil Baghaei lo ha definito «un atto di aggressione militare». Il presidente Donald Trump aveva minacciato di mandare «in fondo al mare» le navi iraniane che tentano di forzarlo e ha affermato che gli attacchi contro l'Iran potrebbero riprendere dopo Capodanno, perché Washington vuole «un vero accordo, non un falso accordo». Più volte, nel corso della settimana, i Guardiani della rivoluzione iraniani, i Pasdaran, hanno sostenuto che alcune petroliere avevano urtato le loro mine, senza alcuna conferma indipendente.</p>
+    <p>Intanto in Egitto un'autocisterna carica di prodotti petroliferi è esplosa sulla tangenziale del Cairo nell'ora di punta, causando almeno 31 morti secondo un bilancio provvisorio; la procura indaga sulle cause. All'Aja la Corte internazionale di giustizia, il tribunale delle Nazioni Unite, ha condannato il Myanmar per genocidio contro la minoranza rohingya: è la prima volta che uno Stato viene riconosciuto responsabile di questo crimine. Nella Repubblica democratica del Congo l'Organizzazione mondiale della sanità denuncia combattimenti attorno a un ospedale che ostacolano la risposta all'epidemia di ebola, che ha superato i 12.000 casi.</p>
+    <p>Sul piano commerciale, l'ufficio del Rappresentante per il Commercio degli Stati Uniti ha proposto nuovi dazi fino al 20% su 14 partner, accusati di produrre più di quanto il mercato possa assorbire: all'Unione europea toccherebbe il 15%. Bruxelles e Pechino respingono l'accusa e la misura non entrerebbe in vigore prima di gennaio. Negli Stati Uniti una giuria federale ha inoltre giudicato colpevole il gruppo cinese Huawei di frode bancaria e furto di segreti industriali; l'azienda annuncia ricorso. A fine settimana, a Taiwan, le elezioni locali hanno confermato il Kuomintang, il partito di opposizione più aperto al dialogo con Pechino, alla guida della capitale, mentre il Partito progressista democratico del presidente Lai Ching-te ha guadagnato terreno nel resto dell'isola.</p>
+    <p class="in-short"><strong>In poche parole</strong>Intorno a Hormuz la tensione tra Washington e Teheran resta alta, mentre gli Stati Uniti aprono un nuovo fronte commerciale con i propri partner.</p>
+  </section>
+
+<section class="week-block">
+    <h2>Israele</h2>
+    <figure class="week-figure"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg/1280px-Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg?width=1280'" alt="Edifici distrutti a Gaza City" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Edifici distrutti a Gaza City, nel 2023. Foto: <a href="https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg" rel="noopener noreferrer" target="_blank">Wafa (APAimages), CC BY-SA 3.0</a></figcaption></figure>
+    <p>Israele occupa territori che non sono suoi: la Corte internazionale di giustizia dell'Onu ha giudicato illegale l'occupazione dei territori palestinesi. Netanyahu è ricercato dalla Corte penale internazionale per crimini di guerra e crimini contro l'umanità. Una commissione d'inchiesta dell'Onu ha concluso che a Gaza è in corso un genocidio. Israele respinge tutte queste accuse.</p>
+    <p>A Gaza, nonostante la tregua mediata dagli Stati Uniti in vigore da oltre un anno, gli attacchi continuano. All'inizio della settimana un raid aereo israeliano su Gaza City ha ucciso Naim Abu Nahal, capo dell'apparato di sicurezza interna di Hamas, nominato da pochi mesi dopo la cattura del suo predecessore. Il primo ministro Benjamin Netanyahu e il ministro della Difesa Israel Katz hanno confermato l'operazione, che secondo l'esercito rappresenta «un duro colpo» per l'organizzazione; Hamas parla di «un crimine di guerra». Secondo il ministero della Sanità di Gaza, controllato da Hamas, dall'inizio della tregua sono morte almeno 1.679 persone.</p>
+    <p>Sul fronte regionale, secondo l'emittente pubblica israeliana Kan, Netanyahu preme perché Washington torni a colpire l'Iran «il prima possibile».</p>
+    <p>Sul piano interno, dopo le elezioni di ottobre nessuno schieramento dispone della maggioranza di 61 seggi su 120 alla Knesset, il Parlamento israeliano. Il presidente Isaac Herzog ha affidato l'incarico di formare il governo al leader dell'opposizione Gadi Eisenkot, indicato da 67 deputati, che però non ha ancora i voti necessari per ottenere la fiducia. A fine settimana Netanyahu gli ha proposto un governo di unità con la guida a rotazione, offrendogli di essere il primo a guidarlo; Eisenkot ha risposto chiedendo al Likud, il partito di Netanyahu, trattative «vere e accelerate».</p>
+    <p class="in-short"><strong>In poche parole</strong>A Gaza la tregua non ferma le uccisioni, mentre in Israele la partita per il nuovo governo resta aperta.</p>
+  </section>
+
+</div>
+
+<footer>
+  <a href="../index.html" class="footer-back">&larr; Torna a Il Contribuente</a>
+  <div class="footer-legal">
+    <p>Pubblicazione indipendente e personale, priva di finalità commerciali. Non sono presenti pubblicità, abbonamenti, sponsorizzazioni o finanziamenti di alcun tipo, pubblici o privati.</p>
+    <p>Le fotografie di questa pagina sono di pubblico dominio o con licenza libera (Creative Commons), provengono da Wikimedia Commons e riportano autore e licenza sotto ogni immagine. Su richiesta del titolare, ogni immagine viene rimossa entro 24 ore.</p>
+    <p>Questa pagina è un riassunto settimanale scritto dalla redazione sulla base delle notizie pubblicate ogni giorno nella rassegna, dove sono citate le fonti originali.</p>
+    <p>Eventuali richieste di rettifica o rimozione di contenuti possono essere inoltrate a <a href="mailto:redazione.ilcontribuente@protonmail.com" style="color:var(--ink-soft);">redazione.ilcontribuente@protonmail.com</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

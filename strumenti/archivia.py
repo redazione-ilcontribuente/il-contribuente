@@ -18,7 +18,9 @@ Fa tre cose:
    del mese nuovo nasce da sola con la prima edizione.
 Layout, CSS e struttura dell'edizione restano identici.
 """
-import html, os, re, sys
+import datetime, html, os, re, sys
+
+sys.dont_write_bytecode = True
 
 DATA_INIZIO = "2026-10-25"  # prima edizione dell'archivio: da qui solo foto libere (Mario, 13/12/2026)
 BASE = "https://ilcontribuente.com/"
@@ -252,9 +254,14 @@ def aggiorna_archivio(radice, eds):
 def aggiorna_sitemap(radice, eds, oggi):
     righe = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    voci = PAGINE_FISSE + [(f"rassegne/{d}.html", "never", "0.6") for d in eds]
+    cart = os.path.join(radice, "settimana")  # settimane archiviate (Mario, 15/12/2026)
+    sett = sorted((f for f in os.listdir(cart) if re.match(r"\d{4}-\d{2}-\d{2}\.html$", f)), reverse=True)
+    voci = PAGINE_FISSE + [(f"settimana/{f}", "never", "0.6") for f in sett] \
+        + [(f"rassegne/{d}.html", "never", "0.6") for d in eds]
     for p, f, pr in voci:
         lm = p[9:19] if p.startswith("rassegne/") else oggi
+        if re.match(r"settimana/\d", p):  # pubblicata il lunedi' dopo
+            lm = (datetime.date.fromisoformat(p[10:20]) + datetime.timedelta(days=7)).isoformat()
         righe += ["  <url>", f"    <loc>{BASE}{p}</loc>", f"    <lastmod>{lm}</lastmod>",
                   f"    <changefreq>{f}</changefreq>", f"    <priority>{pr}</priority>", "  </url>"]
     righe.append("</urlset>")
@@ -268,5 +275,10 @@ if __name__ == "__main__":
     oggi = __import__("datetime").date.today().isoformat()
     eds = pota(radice, edizioni(radice))
     aggiorna_archivio(radice, eds)
+    try:  # riserva: se il lunedi' l'archivio delle settimane e' saltato, lo rimette in pari
+        import archivia_settimane
+        archivia_settimane.esegui(radice)
+    except (Exception, SystemExit) as e:
+        print(f"AVVISO: archivio delle settimane non aggiornato ({e})")
     aggiorna_sitemap(radice, eds, oggi)
     print(f"Archiviata {fatta}. Edizioni online ({len(eds)}): {', '.join(eds)}")

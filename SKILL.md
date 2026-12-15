@@ -1787,6 +1787,14 @@ Ogni blocco: titolo, una foto, 1-5 paragrafi brevi, e in fondo la riga **«In po
 
 ---
 
+## Archivio delle settimane (Mario, 15/12/2026, regola permanente)
+- In fondo a `settimana/fatti.html` c'è «Le settimane precedenti»: elenco diviso per mese, con date, una frase presa da «In poche parole» e «Leggi →». Sotto il titolo c'è il pulsante «Settimane precedenti ↓».
+- Ogni settimana passata ha la sua pagina `settimana/AAAA-MM-GG.html` (data del lunedì), con i 4 blocchi e le foto di allora. L'archivio parte dal 5 ottobre 2026 e non si cancella mai nessuna settimana.
+- Lo fa SOLO lo script `python3 strumenti/archivia_settimane.py`. Ogni lunedì la parte 3 scrive la settimana nuova e poi lo lancia: la settimana vecchia entra da sola nell'elenco. `strumenti/archivia.py` lo rilancia ogni mattina come riserva.
+- Non modificare a mano l'elenco (tra i commenti `<!-- archivio-settimane: inizio -->` e `<!-- archivio-settimane: fine -->`), il blocco `<style id="archivio-settimane">`, il pulsante e le pagine archiviate.
+
+---
+
 # 51. SPAZIO PARTNER — VETRINA GRATUITA (BOX NELL'INDEX + PAGINA «COME FUNZIONA»)
 Regola vincolante e permanente (Mario, 14/10/2026).
 
