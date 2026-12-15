@@ -21,14 +21,16 @@
       if(document.getElementById('ic-cookie-banner')) return;
       var b=document.createElement('div'); b.id='ic-cookie-banner';
       b.setAttribute('role','dialog'); b.setAttribute('aria-label','Consenso ai cookie');
-      b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;max-width:640px;margin:0 auto;background:#1b1e22;color:#efe9da;border-radius:10px;padding:16px 18px;box-shadow:0 6px 24px rgba(0,0,0,.35);font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.5;';
-      b.innerHTML='<div style="margin-bottom:12px;">Usiamo Google Analytics per contare le visite in forma anonima e migliorare il sito. Questi cookie si attivano solo se accetti. Puoi cambiare idea quando vuoi dal link «Cookie» in fondo alla pagina.</div>'+
-        '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;">'+
-        '<button type="button" id="ic-cookie-no" style="cursor:pointer;padding:8px 16px;border-radius:6px;border:1px solid #c7bc9f;background:transparent;color:#efe9da;font:inherit;font-weight:600;">Rifiuta</button>'+
-        '<button type="button" id="ic-cookie-si" style="cursor:pointer;padding:8px 16px;border-radius:6px;border:1px solid #a97a1f;background:#a97a1f;color:#fff;font:inherit;font-weight:600;">Accetta</button></div>';
+      b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2147483000;box-sizing:border-box;max-width:640px;max-height:80vh;max-height:80dvh;margin:0 auto;display:flex;flex-direction:column;background:#1b1e22;color:#efe9da;border-radius:10px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.35);font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.45;-webkit-text-size-adjust:100%;text-size-adjust:100%;';
+      b.innerHTML='<div style="display:flex;gap:10px;align-items:flex-start;flex:0 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;margin-bottom:12px;">'+
+        '<div style="flex:1 1 auto;min-width:0;">Usiamo Google Analytics per contare le visite in forma anonima. I cookie si attivano solo se accetti. Puoi cambiare idea dal link «Cookie» in fondo alla pagina.</div>'+
+        '<button type="button" id="ic-cookie-x" aria-label="Chiudi senza accettare" style="cursor:pointer;flex:0 0 auto;width:40px;height:40px;margin:-6px -8px 0 0;padding:0;border:0;background:transparent;color:#efe9da;font:400 24px/40px Arial,sans-serif;text-align:center;touch-action:manipulation;">&times;</button></div>'+
+        '<div style="display:flex;gap:10px;flex:0 0 auto;">'+
+        '<button type="button" id="ic-cookie-no" style="cursor:pointer;flex:1 1 0;min-width:0;min-height:44px;padding:8px 10px;border-radius:6px;border:1px solid #c7bc9f;background:transparent;color:#efe9da;font:inherit;font-weight:600;touch-action:manipulation;">Rifiuta</button>'+
+        '<button type="button" id="ic-cookie-si" style="cursor:pointer;flex:1 1 0;min-width:0;min-height:44px;padding:8px 10px;border-radius:6px;border:1px solid #a97a1f;background:#a97a1f;color:#fff;font:inherit;font-weight:600;touch-action:manipulation;">Accetta</button></div>';
       document.body.appendChild(b);
       document.getElementById('ic-cookie-si').onclick=function(){setC('si');b.remove();loadGA();};
-      document.getElementById('ic-cookie-no').onclick=function(){setC('no');b.remove();};
+      document.getElementById('ic-cookie-x').onclick=document.getElementById('ic-cookie-no').onclick=function(){setC('no');b.remove();};
     }
     function link(){
       if(document.getElementById('ic-cookie-link')) return;
@@ -141,7 +143,7 @@ a{color:#1f3a5f}
   <section class="card">
     <div class="kicker">Contatti</div>
     <h2>Contatta la redazione</h2>
-    <p>Email: <a href="mailto:redazione.ilcontribuente@protonmail.com"><strong>redazione.ilcontribuente@protonmail.com</strong></a></p>
+    <p>Email: <a style="overflow-wrap:anywhere" href="mailto:redazione.ilcontribuente@protonmail.com"><strong>redazione.ilcontribuente@protonmail.com</strong></a></p>
     <p>Instagram: <a href="https://www.instagram.com/ilcontribuente.redazioneit" rel="noopener" target="_blank">@ilcontribuente.redazioneit</a></p>
     <a class="back" href="/">← Torna alla rassegna stampa</a>
   </section>
