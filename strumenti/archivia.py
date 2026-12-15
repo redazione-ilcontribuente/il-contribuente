@@ -48,6 +48,7 @@ PAGINE_FISSE = [
     ("spazioPartner/bitetti/", "monthly", "0.4"),
     ("spazioPartner/lucana/", "monthly", "0.4"),
     ("spazioPartner/testigrosso/", "monthly", "0.4"),
+    ("spazioPartner/ilariacollins/", "monthly", "0.4"),
 ]
 
 
