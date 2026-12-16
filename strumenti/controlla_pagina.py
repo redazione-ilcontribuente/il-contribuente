@@ -17,10 +17,15 @@ Controlla:
    griglia a 2 colonne resta un grande spazio bianco accanto (29/11/2026).
    Dal 29/11/2026 il CSS .duel-side.third{grid-column:1 / -1;} la mette
    comunque a piena larghezza: la pagina è ROTTA se quella regola manca.
+5. Testata di index.html (Mario, 16/12/2026): data e numero dell'edizione
+   devono corrispondere a data-edition. Si correggono con strumenti/testata.py.
 """
+import os
 import re
 import sys
 from html.parser import HTMLParser
+
+from testata import in_ordine
 
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link',
         'meta', 'source', 'track', 'wbr', 'param'}
@@ -91,6 +96,8 @@ def controlla(path):
     note = re.findall(r'Edizione [^<]{0,60}?Orari italiani; eventi soggetti a cambiamenti', s)
     if path.endswith('index.html') and len(note) > 1:
         errs.append(f'{len(note)} note «Edizione … Orari italiani»: deve essercene una sola -> ' + ' | '.join(note))
+    if os.path.normpath(path) == 'index.html' and not in_ordine(s):
+        errs.append('testata: data o numero dell\'edizione sbagliati -> lancia: python3 strumenti/testata.py')
     return errs
 
 
