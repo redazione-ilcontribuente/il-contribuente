@@ -1259,6 +1259,8 @@ Per ogni edizione de **Il Contribuente**, la ricerca delle notizie deve utilizza
 
 ## Elenco permanente delle fonti da utilizzare
 
+**Regola fissa (Mario, 22/12/2026): ogni edizione deve contenere almeno una notizia presa da [L'Indipendente](https://www.lindipendente.online/), con il link all'articolo nel blocco «Fonti» della card. Scegliere un fatto recente (delle ultime 24-48 ore), confermarlo quando possibile con una seconda fonte dell'elenco e attribuire a L'Indipendente le sue affermazioni. Non riprendere fatti già dati in edizioni precedenti.**
+
 - [ANSA](https://www.ansa.it)
 - [LaPresse](https://www.lapresse.it)
 - [Corriere della Sera](https://www.corriere.it)
@@ -1268,6 +1270,7 @@ Per ogni edizione de **Il Contribuente**, la ricerca delle notizie deve utilizza
 - [Open](https://www.open.online)
 - [Il Post](https://www.ilpost.it)
 - [Il Fatto Quotidiano](https://www.ilfattoquotidiano.it)
+- [L'Indipendente](https://www.lindipendente.online)
 - [Il Giornale](https://www.ilgiornale.it)
 - [La Nazione](https://www.lanazione.it)
 - [Il Mattino](https://www.ilmattino.it)
