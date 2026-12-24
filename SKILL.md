@@ -1004,6 +1004,10 @@ Regola vincolante (Mario, 2/9/2026 e 31/8/2026): le card della market bar sono S
 
 CARD «PALESTINESI UCCISI» — LINK FISSO (Mario, 24/12/2026, regola permanente): la card è un link alla pagina «Palestina e Israele» degli approfondimenti: `<a class="market-card market-card-palestinesi" href="guerre/pi.html" …>` (https://ilcontribuente.com/guerre/pi.html). Struttura, classi, stile e link restano identici ogni giorno; cambiano solo valore, variazione e fonte.
 
+CARD «BITCOIN» — LINK FISSO (Mario, 24/12/2026, regola permanente): la card Bitcoin è un link a CoinMarketCap: `<a class="market-card market-card-bitcoin" href="https://coinmarketcap.com/it/currencies/bitcoin/" target="_blank" rel="noopener noreferrer" …>`. Il prezzo si prende da CoinMarketCap (fonte nella card: «CoinMarketCap · GG/MM/AAAA, ora»). Tag, classi e link restano identici ogni giorno; cambiano solo valore, variazione e fonte.
+
+CORNICI DELLE CARD CLICCABILI (Mario, 24/12/2026, regola permanente): le card cliccabili si riconoscono dalla cornice. Bitcoin ha la cornice dorata; «Conflitti nel mondo» e «Palestinesi uccisi» hanno la cornice rossa con ombra accesa. Lo fa il blocco `<style id="market-card-link">` in `<head>` di index.html e template.html (classi `market-card-bitcoin`, `market-card-conflitti`, `market-card-palestinesi`): va copiato IDENTICO ogni giorno, mai tolto né modificato.
+
 CARD «CONFLITTI NEL MONDO» (Mario, 24/12/2026, regola permanente):
 - È un link (`<a class="market-card market-card-conflitti" href="conflittiMondo/conflitto.html" …>`) alla pagina «Conflitti nel mondo»; struttura, classi e stile restano identici, cambiano solo i testi.
 - `.market-label`: «Conflitti nel mondo».
