@@ -1002,6 +1002,8 @@ Regola vincolante (Mario, 2/9/2026 e 31/8/2026): le card della market bar sono S
 - Conflitti nel mondo — SEMPRE presente, subito prima di «Palestinesi uccisi» (vedi sotto);
 - Palestinesi uccisi (dal 7 ottobre 2023, Gaza) — SEMPRE presente ogni giorno, non solo nei giorni in cui il Confronto tratta Gaza.
 
+CARD «PALESTINESI UCCISI» — LINK FISSO (Mario, 24/12/2026, regola permanente): la card è un link alla pagina «Palestina e Israele» degli approfondimenti: `<a class="market-card market-card-palestinesi" href="guerre/pi.html" …>` (https://ilcontribuente.com/guerre/pi.html). Struttura, classi, stile e link restano identici ogni giorno; cambiano solo valore, variazione e fonte.
+
 CARD «CONFLITTI NEL MONDO» (Mario, 24/12/2026, regola permanente):
 - È un link (`<a class="market-card market-card-conflitti" href="conflittiMondo/conflitto.html" …>`) alla pagina «Conflitti nel mondo»; struttura, classi e stile restano identici, cambiano solo i testi.
 - `.market-label`: «Conflitti nel mondo».
