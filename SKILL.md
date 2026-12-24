@@ -1039,6 +1039,13 @@ Il titolo sopra è ottenuto via CSS nell'index (`.agenda-item{display:flex; flex
 
 ---
 
+## 35-bis. ACCADDE OGGI E APERTURA COMPATTA (Mario, 24/12/2026, regola permanente)
+**Accadde oggi.** Subito sotto «Cosa succede oggi» e prima del Primo piano c'è il riquadro fisso `<div class="accadde-box" id="accadde-oggi">`: un fatto storico importante accaduto in questo stesso giorno (giorno e mese di oggi), collegato a una notizia dell'edizione. Struttura fissa, cambiano solo i testi:
+`<div class="accadde-box" id="accadde-oggi"><div class="accadde-head"><h3 class="accadde-title">Accadde oggi</h3><span class="accadde-date">G mese</span></div><div class="accadde-body"><div class="accadde-year">AAAA</div><p class="accadde-text">1-2 frasi semplici sul fatto</p></div><span class="accadde-link"><strong>Perché conta oggi:</strong> una frase che lo collega a una notizia di oggi. <a href="#id-della-sezione">Leggi il/la … →</a></span><span class="accadde-src">Fonti: <a href="…">Testata</a> · <a href="…">Testata</a></span></div>`
+- Lo scrive ogni mattina la parte 2 (1 ricerca): fatto certo, con giorno, mese e anno verificati su almeno una fonte affidabile (enciclopedie, agenzie, grandi testate, istituzioni), mai inventato. Il link punta alla sezione dell'edizione di oggi a cui è collegato (#primo-piano, #confronto, #italia, …). Niente foto.
+- La parte 3 controlla ogni mattina che ci sia e che la data sia quella di oggi; se manca o è vecchio lo rifà.
+**Apertura compatta.** Mappa delle notizie (una sola riga), citazioni del giorno (affiancate su computer e tablet), «Cosa succede oggi» (voci su due colonne su computer e tablet) e «Accadde oggi» sono resi compatti dal blocco `<style id="compatto-apertura">` in `<head>` di index.html e template.html, che contiene anche lo stile di «Accadde oggi». Va copiato IDENTICO ogni giorno, mai tolto né modificato: serve perché le notizie non finiscano troppo in basso.
+
 # 36. CITAZIONE DEL GIORNO
 Le citazioni devono essere:
 
