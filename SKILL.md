@@ -999,7 +999,16 @@ Regola vincolante (Mario, 2/9/2026 e 31/8/2026): le card della market bar sono S
 - gas;
 - oro;
 - bitcoin;
+- Conflitti nel mondo — SEMPRE presente, subito prima di «Palestinesi uccisi» (vedi sotto);
 - Palestinesi uccisi (dal 7 ottobre 2023, Gaza) — SEMPRE presente ogni giorno, non solo nei giorni in cui il Confronto tratta Gaza.
+
+CARD «CONFLITTI NEL MONDO» (Mario, 24/12/2026, regola permanente):
+- È un link (`<a class="market-card market-card-conflitti" href="conflittiMondo/conflitto.html" …>`) alla pagina «Conflitti nel mondo»; struttura, classi e stile restano identici, cambiano solo i testi.
+- `.market-label`: «Conflitti nel mondo».
+- `.market-value`: il numero dei conflitti attivi presenti nella pagina conflittiMondo/conflitto.html (quante voci ha l'oggetto `CONFLICTS`; il 24/12/2026 erano 29).
+- `.market-delta`: «conflitti attivi · N guerre maggiori», dove N è il numero di voci con `"category": "maggiore"` (il 24/12/2026 erano 7).
+- `.market-source`: frase breve sui morti, presa SOLO dai campi `deaths` della pagina (es. «Morti: decine di migliaia tra Ucraina, Gaza e Sudan · Vedi la mappa →»). MAI sommare i morti dei diversi conflitti in un numero unico: le fonti usano stime diverse e la somma sarebbe un dato inventato. Chiudere sempre con «Vedi la mappa →».
+- I numeri devono coincidere con la pagina conflittiMondo/conflitto.html: chi aggiorna quella pagina (parte 3, approfondimenti fissi) e aggiunge o toglie un conflitto o cambia la categoria «maggiore» aggiorna anche questa card nello stesso giorno; la parte 2 la ricopia ogni mattina con i numeri della pagina.
 
 NON aggiungere la card dello spread Btp-Bund: Mario non la vuole. Aggiungere una card nuova, diversa da queste, SOLO quando una notizia specifica del giorno la giustifica chiaramente (es. un evento eccezionale con un numero-chiave associato); altrimenti l'elenco non va toccato.
 
