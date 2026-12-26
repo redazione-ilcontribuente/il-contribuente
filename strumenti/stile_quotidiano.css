@@ -1,0 +1,269 @@
+/* NUOVO STILE QUOTIDIANO (Mario, 26/12/2026) — blocco fisso: copiarlo IDENTICO ogni giorno, mai toglierlo né modificarlo. Lo rimette strumenti/stile_quotidiano.py */
+/* --- testata --- */
+.masthead{padding:0 6vw 18px!important;text-align:center}
+.mh-bar{max-width:1260px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(239,233,218,.15);font:500 13px/1 'Inter',sans-serif}
+.mh-social{display:flex;align-items:center;gap:12px;color:#c7bc9f}
+.mh-social a{display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(239,233,218,.35);color:#efe9da}
+.mh-social a:hover{background:#a97a1f;border-color:#a97a1f}
+.mh-social svg{width:15px;height:15px}
+.mh-right{display:flex;gap:18px}
+.mh-right a{color:#efe9da;text-decoration:none;border-bottom:1px solid #a97a1f;padding-bottom:2px}
+.masthead-top{display:flex;justify-content:center;gap:26px;max-width:1260px;margin:14px auto 0!important;font-family:'Inter',sans-serif!important;letter-spacing:.08em;border:none!important}
+.masthead-title-row{justify-content:center!important}
+.masthead-title{font-size:clamp(52px,8vw,104px)!important;text-shadow:none!important;line-height:1!important}
+.masthead-brand-globe{display:none!important}
+.masthead > div[style*="height: 30px"]{display:none}
+.masthead-sub{max-width:760px;margin:6px auto 0!important;font-size:10px!important;line-height:1.55!important;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.masthead-badges,.badges-toggle-btn,.masthead .back-link{display:none!important}
+.mh-left{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.mh-left .market-notify-btn{height:28px!important;padding:0 12px!important;font-size:10.5px!important;width:auto!important;gap:6px!important}
+.mh-bar{align-items:flex-start!important}
+/* indice nascosto: c'e' gia' il menu sotto la testata (restano le card Video e Dashboard) */
+.toc-inner{display:none!important}
+/* card dei prezzi piccole che scorrono da sole, su ogni dispositivo */
+.mb-wrap{position:relative;max-width:100%}
+.mb-scroller{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:0 46px}
+.mb-scroller::-webkit-scrollbar{display:none}
+.mb-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:34px;height:34px;border-radius:50%;border:1px solid #d6ab4a;background:rgba(20,23,27,.92);color:#f4d27a;font:700 18px/1 'Inter',sans-serif;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45);transition:background .15s,transform .15s}
+.mb-arrow:hover,.mb-arrow:active{background:#a97a1f;color:#14171b;transform:translateY(-50%) scale(1.08)}
+.mb-prev{left:6px}.mb-next{right:6px}
+.market-bar-inner{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:10px!important;padding:10px 0!important;width:max-content!important;white-space:normal!important;perspective:none!important}
+
+
+.market-card{flex:0 0 168px!important;width:168px!important;max-width:none!important;min-width:0!important;padding:6px 8px 7px!important;gap:1px!important;border-radius:6px!important;transform:none!important}
+.market-label{font-size:9px!important;letter-spacing:.06em!important}
+.market-value{font-size:15px!important;line-height:1.15!important;white-space:nowrap}
+.market-delta{font-size:9.5px!important;line-height:1.25!important}
+.market-source{font-size:8px!important;line-height:1.2!important}
+@media (max-width:640px){.market-card{flex-basis:140px!important;width:140px!important}.market-value{font-size:13.5px!important;white-space:normal!important}.market-source{display:none!important}.mb-scroller{padding:0 40px}.mb-arrow{width:30px;height:30px;font-size:16px}}
+
+/* «I fatti della settimana» in una striscia sottile */
+.week-card{margin:10px auto 14px!important;padding:7px 16px!important;gap:16px!important;border-radius:999px!important;max-width:min(1260px,calc(100% - 24px))!important;flex-direction:row!important;flex-wrap:wrap;text-align:left!important;justify-content:center!important}
+.week-card-title{font-size:15px!important}
+.week-card-dates{font-size:10.5px!important}
+.week-card-desc{font-size:12px!important}
+.week-card-btn{height:26px!important;padding:0 12px!important;font-size:10.5px!important;width:auto!important}
+@media (max-width:640px){.week-card{gap:4px 10px!important;border-radius:12px!important;padding:8px 12px!important}.week-card-desc{display:none!important}.week-card-title{font-size:14px!important}}
+.market-bar{position:relative!important}
+.sez-nav{background:#efe9da;box-shadow:inset 0 -1px 0 #1b1e22,inset 0 -4px 0 #efe9da,inset 0 -5px 0 #1b1e22}
+.sez-nav-in{max-width:1260px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;padding:12px 16px 15px}
+.sez-nav a{font:500 14px/1.4 'Inter',sans-serif;color:#1b1e22;text-decoration:none}
+.sez-nav a:hover{color:#a3291f}
+/* menu: al passaggio del mouse o del dito la voce si ingrandisce e diventa rossa */
+.sez-nav a{display:inline-block;transition:transform .18s ease,color .18s ease;transform-origin:center bottom}
+.sez-nav a:hover,.sez-nav a:focus-visible,.sez-nav a:active,.sez-nav a.tocco{transform:scale(1.16);color:#a3291f!important}
+/* card degli sponsor: si sollevano al passaggio del mouse o del dito */
+.partner-card{transition:transform .2s ease,box-shadow .2s ease!important}
+.partner-card:hover,.partner-card:focus-visible,.partner-card:active,.partner-card.tocco{transform:translateY(-6px) scale(1.03)!important;box-shadow:0 10px 24px rgba(0,0,0,.35),0 0 0 1px rgba(214,171,74,.45)!important}
+@media (prefers-reduced-motion:reduce){.sez-nav a,.partner-card{transition:none!important}}
+/* «In poche parole»: riquadro con sfondo diverso in tutto il giornale */
+.ipp,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact.ipp-duel{clear:both;background:linear-gradient(160deg,#f7efd9,#ecdcb3)!important;border:none!important;border-left:4px solid #a97a1f!important;border-radius:6px;padding:12px 16px!important;margin:14px 0 12px!important;color:#1b1e22!important;box-shadow:0 1px 2px rgba(20,15,5,.06)}
+.ipp .ipp-label,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact.ipp-duel .duel-fact-label{display:block;font:700 10.5px/1 'Inter',sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:#7d5a13!important;margin-bottom:6px}
+.ipp p{margin:0!important;font:600 16px/1.45 Georgia,'Times New Roman',serif!important;color:#1b1e22!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact.ipp-duel .duel-fact-text{font-size:16px!important;color:#1b1e22!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead:not(.expanded) > .ipp{grid-column:1}
+/* ogni articolo nel suo riquadro: si vede dove comincia e dove finisce */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles{gap:22px 26px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel{background:rgba(253,252,247,.55)!important;border:1px solid #c7bc9f!important;border-top:3px solid #1b1e22!important;border-radius:4px!important;padding:18px 20px 14px!important;margin-bottom:22px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel{padding:16px 20px 6px!important}
+.main-col .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article{padding:18px 20px 14px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid{gap:0 28px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid > .duel-side.left{position:relative}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid > .duel-side.left::after{content:"";position:absolute;top:14px;bottom:8px;right:-14px;border-right:1px solid #c7bc9f}
+/* «Il fatto» un po' più piccolo */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact{padding:9px 14px!important;margin:2px 0 14px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact-label{font-size:10.5px!important;margin-bottom:4px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact-text{font-size:16px!important;line-height:1.4!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact.ipp-duel .duel-fact-text{font-size:15.5px!important}
+/* Spazio partner più piccolo */
+.partner-box{padding:10px 14px!important;margin-top:14px!important;margin-bottom:22px!important;border-radius:10px!important}
+.partner-head{gap:6px 14px!important;margin-bottom:8px!important;font-size:11px!important}
+.partner-head .partner-how{padding:3px 10px!important;font-size:10px!important}
+.partner-grid{gap:8px!important}
+.partner-card.partner-empty{min-height:0!important;height:42px!important;padding:0 10px!important}
+.partner-empty-label{font-size:14px!important}
+.partner-card:not(.partner-empty){padding:8px 12px!important;gap:10px!important}
+.partner-box .partner-logo{flex:0 0 46px!important;width:46px!important;height:46px!important}
+.partner-name{font-size:13.5px!important}
+.partner-desc{font-size:11.5px!important;line-height:1.35!important}
+.partner-cta{font-size:10px!important}
+.geo3d-index{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center;gap:8px!important;padding:12px 14px!important}
+.geo3d-index-head{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:14px!important;flex:0 0 auto!important}
+.geo3d-index-copy{flex:0 1 auto!important}
+.geo3d-index .toc-kicker{font-size:20px!important}
+.geo3d-index .geo3d-mini-globe{flex:0 0 76px!important;width:76px!important;height:76px!important}
+.geo3d-index-links{justify-content:center!important;flex:0 0 auto!important}
+@media (max-width:640px){.geo3d-index .geo3d-mini-globe{flex-basis:54px!important;width:54px!important;height:54px!important}.geo3d-index .toc-kicker{font-size:16px!important}.geo3d-index-links{flex-basis:auto!important}}
+/* Approfondimenti fissi: riquadro stile New York Times in cima alle notizie */
+.side-col .sidebar-block:first-child{display:none!important}
+.ap-box{border:1px solid #1b1e22;background:rgba(253,252,247,.6);margin:0 0 26px;padding:0 22px 6px}
+.ap-head{text-align:center;padding:14px 0 12px;border-bottom:1px solid #c7bc9f;font:400 16px/1.2 Georgia,serif;color:#1b1e22}
+.ap-head span{font-weight:700}
+.ap-head em{font-style:normal;color:#565c64;margin-left:6px}
+.ap-head em::before{content:"· "}
+.ap-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+.ap-box a{color:inherit;text-decoration:none}
+.ap-feat{display:block;padding:18px 22px 18px 0;border-right:1px solid #c7bc9f}
+.ap-kicker{font:700 10.5px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7c1d16;margin-bottom:10px}
+.ap-num{font:900 64px/1 'Fraunces',Georgia,serif;color:#a3291f}
+.ap-num-lab{font:600 12px/1.3 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#565c64;margin:4px 0 12px}
+.ap-feat h3{font:700 26px/1.15 Georgia,'Times New Roman',serif;margin:0 0 8px;color:#1b1e22}
+.ap-box p{font:400 15px/1.5 Georgia,serif;color:#3c4148;margin:0}
+.ap-go{display:inline-block;margin-top:9px;font:700 10.5px/1 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7d5a13;border-bottom:1px solid #a97a1f;padding-bottom:2px}
+.ap-list{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;padding-left:22px}
+.ap-item{display:block;padding:14px 0 12px;border-bottom:1px solid #c7bc9f;transition:transform .18s ease}
+.ap-item:nth-last-child(-n+2){border-bottom:none}
+.ap-item:last-child:nth-child(odd){grid-column:1 / -1}
+.ap-item h4{font:700 17px/1.25 Georgia,'Times New Roman',serif;margin:0 0 5px;color:#1b1e22}
+.ap-item p{font-size:13.5px!important;line-height:1.45!important}
+.ap-item:hover h4,.ap-feat:hover h3,.ap-item.tocco h4{color:#a3291f}
+@media (max-width:760px){
+ .ap-box{padding:0 14px 4px}
+ .ap-grid{grid-template-columns:1fr}
+ .ap-feat{border-right:none;border-bottom:1px solid #c7bc9f;padding:16px 0}
+ .ap-num{font-size:52px}
+ .ap-list{grid-template-columns:1fr;padding-left:0}
+ .ap-item:nth-last-child(-n+2){border-bottom:1px solid #c7bc9f}
+ .ap-item:last-child{border-bottom:none!important}
+}
+/* card Video e Dashboard: una striscia lunga tutta la riga, come il menu */
+.toc-dashboards .toc-dashboard-card.toc-dashboard-mobile-only{display:none!important}
+.toc{margin-bottom:22px!important}
+.toc-dashboards{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:0!important;width:100%!important;border-top:1px solid #1b1e22;border-bottom:1px solid #1b1e22;box-shadow:inset 0 -3px 0 #efe9da,inset 0 -4px 0 #1b1e22;margin:0!important;padding:0!important}
+.toc-dashboard-card{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:4px!important;width:auto!important;padding:9px 6px 11px!important;border:none!important;border-right:1px solid #c7bc9f!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;text-align:center;transition:transform .18s ease,background .18s ease}
+.toc-dashboard-card:last-child{border-right:none!important}
+.toc-dashboard-card:hover,.toc-dashboard-card.tocco{background:rgba(253,252,247,.8)!important;transform:none!important}
+.toc-dashboard-card:hover .toc-dashboard-label,.toc-dashboard-card.tocco .toc-dashboard-label{color:#a3291f}
+.toc-dashboard-tag{font-size:8.5px!important;padding:2px 6px!important}
+.toc-dashboard-label{font-size:13.5px!important;line-height:1.2!important}
+@media (max-width:1100px){.toc-dashboards{grid-template-columns:repeat(3,minmax(0,1fr))!important}.toc-dashboard-card:nth-child(3n){border-right:none!important}.toc-dashboard-card:nth-child(-n+3){border-bottom:1px solid #c7bc9f!important}}
+@media (max-width:640px){.toc-dashboard-card{padding:7px 4px 9px!important}.toc-dashboard-label{font-size:12px!important}.toc-dashboard-tag{font-size:7.5px!important}}
+/* Approfondimenti fissi compatti su tablet e telefono */
+@media (max-width:1100px){
+ .ap-box{padding:0 14px 2px!important}
+ .ap-head{padding:10px 0 8px!important;font-size:14px!important}
+ .ap-grid{grid-template-columns:1fr!important}
+ .ap-feat{display:grid!important;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;border-right:none!important;border-bottom:1px solid #c7bc9f;padding:10px 0!important}
+ .ap-feat .ap-kicker,.ap-feat p{display:none!important}
+ .ap-num{grid-row:1 / span 3;font-size:44px!important}
+ .ap-num-lab{margin:0!important;font-size:10.5px!important}
+ .ap-feat h3{font-size:19px!important;margin:0!important}
+ .ap-feat .ap-go{margin-top:2px!important}
+ .ap-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;column-gap:12px!important;padding-left:0!important}
+ .ap-item{padding:9px 0!important;border-bottom:none!important}
+ .ap-item p,.ap-item .ap-go{display:none!important}
+ .ap-item h4{font-size:14.5px!important;margin:0!important}
+ .ap-item h4::after{content:" →";color:#a97a1f}
+ .ap-item:last-child:nth-child(odd){grid-column:auto!important}
+}
+@media (max-width:640px){.ap-list{grid-template-columns:1fr 1fr!important}.ap-item h4{font-size:14px!important}}
+/* Termine del giorno nel riquadro approfondimenti: solo dove la colonna di destra non c'è */
+.ap-term{display:none;border-top:1px solid #c7bc9f;padding:10px 0 12px;font:400 14px/1.45 Georgia,serif;color:#3c4148}
+.ap-term b{font-size:15.5px;color:#1b1e22}
+.ap-term .ap-kicker{display:block;margin-bottom:6px;color:#1f3a5f}
+.ap-term .ap-go{margin-top:6px}
+@media (max-width:1100px){.ap-term{display:block}.side-col{display:none!important}}
+/* colonna di destra sempre piena: segue la lettura e scorre da sola */
+@media (min-width:1101px){
+ .side-col{position:relative!important;top:0!important;align-self:start;will-change:transform}
+ .side-col .sc-in{max-height:calc(100vh - 24px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#c7bc9f transparent;padding-bottom:10px}
+}
+.sm-block{margin-top:26px!important}
+.sm-dates{font:600 10px/1.3 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7a7466;margin:-8px 0 6px}
+.sm-item{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:start;padding:9px 0;border-bottom:1px solid #c7bc9f;text-decoration:none;color:inherit}
+.sm-img{display:block;width:64px;height:48px;border-radius:2px;overflow:hidden;background:#d8cfb8}
+.sm-img img{width:100%;height:100%;object-fit:cover;display:block}
+.sm-sez{display:block;font:700 9px/1.2 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7c1d16;margin-bottom:3px}
+.sm-tit{display:block;font:700 13px/1.3 Georgia,'Times New Roman',serif;color:#1b1e22}
+.sm-item:hover .sm-tit,.sm-item.tocco .sm-tit{color:#a3291f}
+/* Spazio partner ancora più piccolo */
+.partner-box{padding:8px 10px!important;margin-top:10px!important;margin-bottom:16px!important}
+.partner-head{margin-bottom:6px!important;font-size:10px!important}
+.partner-head .partner-how{padding:2px 8px!important;font-size:9px!important}
+.partner-grid{gap:6px!important}
+.partner-card.partner-empty{height:32px!important}
+.partner-empty-label{font-size:12.5px!important}
+.partner-card:not(.partner-empty){padding:6px 10px!important;gap:8px!important}
+.partner-box .partner-logo{flex:0 0 38px!important;width:38px!important;height:38px!important}
+.partner-name{font-size:12.5px!important}
+.partner-desc{font-size:10.5px!important}
+.partner-cta{font-size:9px!important}
+/* sponsor: in alto su telefono e tablet, nella colonna di destra sugli schermi grandi */
+.sp-block{display:none;margin-top:24px!important}
+@media (min-width:1101px){
+ .partner-box.sp-top{display:none!important}
+ .sp-block{display:block}
+ .sp-side{background:transparent!important;border:none!important;box-shadow:none!important;padding:0!important;margin:0!important}
+ .sp-side .partner-grid{display:flex!important;flex-direction:column!important;gap:8px!important}
+ .sp-side .partner-card{width:100%!important;background-color:#1c1f24!important;background-blend-mode:normal}
+ .sp-side .partner-card{box-shadow:0 1px 3px rgba(0,0,0,.25)!important}
+}
+/* la pagina non si sposta mai a destra e sinistra */
+html,body{overflow-x:clip!important;max-width:100%!important;overscroll-behavior-x:none}
+img,video,iframe,table{max-width:100%}
+/* --- colonna di destra (schermi grandi) --- */
+.page-grid{grid-template-columns:minmax(0,1fr) 250px!important}
+.side-col{order:2;border-left:1px solid var(--rule);padding-left:24px}
+.main-col{order:1}
+/* --- sezioni in stile quotidiano: niente card, righe sottili, colonne --- */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .section-head{border-top:3px solid var(--ink);padding-top:12px;padding-bottom:0;margin-bottom:16px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .section-head::after{display:none}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles{grid-template-columns:1fr 1fr!important;gap:0 30px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article{background:transparent!important;box-shadow:none!important;border-radius:0!important;padding:18px 0 6px!important;border-top:1px solid var(--rule);transform:none!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article::before{display:none!important}
+/* chiuso: testo a sinistra, foto a destra alta quanto il testo (niente vuoti) */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead{grid-column:1 / -1!important;border-top:none;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);column-gap:28px;align-items:stretch}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > *{grid-column:1}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image{grid-column:2!important;grid-row:1 / span 30!important;height:auto!important;min-height:260px;margin:0!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image img{height:100%!important;position:absolute;inset:0}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image{position:relative}
+/* aperto: la foto resta in alto a destra e il testo le gira intorno e poi prende tutta la larghezza */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead.expanded{display:flow-root!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead.expanded > .article-image{float:right;width:56%!important;height:380px!important;min-height:0;margin:4px 0 14px 28px!important}
+/* foto a destra con il testo che le gira intorno: aprendo l'articolo il testo scende sotto la foto, niente vuoti */
+
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article:not(.lead):nth-child(2):last-child{grid-column:1 / -1}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article .article-image{width:100%!important;margin:0 0 14px!important;border-radius:2px!important;height:230px!important}
+
+#primo-piano .article.lead.expanded .article-image{height:460px!important}
+#primo-piano .article.lead:not(.expanded) .article-image{min-height:340px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article h3{font-weight:700;font-size:21px;line-height:1.22;margin-bottom:8px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article.lead h3{font-family:'Fraunces',Georgia,serif;font-size:30px;line-height:1.12}
+#primo-piano .article.lead h3{font-size:36px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article p{font-size:16.5px;line-height:1.6}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel{background:transparent!important;box-shadow:none!important;border-radius:0!important;overflow:visible}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact{background:linear-gradient(160deg,#f8e9e5,#efd6cf)!important;color:var(--ink)!important;border-left:4px solid var(--red-deep);border-radius:6px;padding:12px 16px!important;margin:4px 0 16px;box-shadow:0 1px 2px rgba(20,15,5,.06)}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact-label{color:var(--red-deep)!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact-text{color:var(--ink)!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid{gap:0 26px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side{background:transparent!important;border:none!important;border-top:3px solid var(--navy)!important;padding:14px 0 8px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side .article-image{width:100%!important;margin:0 0 12px!important;border-radius:2px!important;height:240px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid[style*="1fr"]{border-top:none!important;margin-top:18px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:26px;align-items:stretch}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > *{grid-column:1}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > .article-image{grid-column:2!important;grid-row:1 / span 30!important;height:auto!important;min-height:240px;margin:0!important;position:relative}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > .article-image img{position:absolute;inset:0;height:100%!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded{display:flow-root!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded > .article-image{float:right;width:52%!important;height:300px!important;min-height:0;margin:4px 0 14px 26px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third .duel-tag{display:inline-block!important;max-width:100%}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded .duel-tag{display:inline!important;-webkit-box-decoration-break:clone;box-decoration-break:clone;line-height:2.1}
+
+
+@media (max-width:1100px){
+ .page-grid{grid-template-columns:1fr!important}
+ .side-col{border-left:none;padding-left:0}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles{grid-template-columns:1fr!important}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead.expanded,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded{display:block!important}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > .article-image,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead.expanded > .article-image,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded > .article-image{float:none!important;width:100%!important;height:clamp(220px,42vw,400px)!important;min-height:0!important;margin:0 0 14px!important}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image img,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > .article-image img{position:static}
+
+ #primo-piano .article.lead .article-image,#primo-piano .article.lead.expanded .article-image{height:320px!important;min-height:0!important}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article.lead h3{font-size:25px}
+ #primo-piano .article.lead h3{font-size:28px}
+ .mh-bar{flex-direction:column;gap:10px;align-items:center!important}
+ .mh-left{align-items:center}
+ .mh-right{font-size:12px}
+ .masthead-top{flex-wrap:wrap;gap:4px 14px;align-items:center!important;justify-content:center!important;text-align:center;flex-direction:row!important}
+ .sez-nav-in{justify-content:center;flex-wrap:wrap;gap:6px 16px;padding:10px 12px 13px}
+ .sez-nav a{white-space:nowrap;font-size:13.5px}
+}

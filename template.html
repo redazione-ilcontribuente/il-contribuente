@@ -2348,6 +2348,277 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 @media (max-width:640px){.partner-how{margin:8px 0 0 0;width:100%;justify-content:center;height:40px}.partner-box{margin:0 12px 20px;padding:14px 12px}.partner-grid{grid-template-columns:1fr;gap:8px}.partner-head{flex-direction:column;gap:4px}}
 .partner-empty{justify-content:center;min-height:92px;border-style:dashed}.partner-empty-label{font-family:'Fraunces',serif;font-weight:700;font-size:19px;letter-spacing:.01em}.partner-apply{background:#d6ab4a !important;color:#171a1f !important;border-color:#d6ab4a !important;font-weight:700}@media (max-width:640px){.partner-empty{min-height:72px}}</style><style id="spazio-partner-4">.partner-grid:has(> .partner-card:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}@media (max-width:1100px){.partner-grid:has(> .partner-card:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.partner-grid:has(> .partner-card:nth-child(4):last-child){grid-template-columns:1fr}}.partner-grid:has(> .partner-card:nth-child(4):last-child) .partner-logo{flex:0 0 72px;width:72px;height:72px;border-radius:12px;padding:3px}@media (max-width:640px){.partner-grid:has(> .partner-card:nth-child(4):last-child) .partner-logo{flex:0 0 62px;width:62px;height:62px}}</style>
 <style id="immagini-grandi">.section:not(#primo-piano):not(#petrolio-basilicata):not(#sicurezza-pubblica):not(#dati-immigrazione) .article-image{height:420px !important;}@media (max-width:640px){.section:not(#primo-piano):not(#petrolio-basilicata):not(#sicurezza-pubblica):not(#dati-immigrazione) .article-image{height:230px !important;}}</style>
+<style id="stile-quotidiano">
+/* NUOVO STILE QUOTIDIANO (Mario, 26/12/2026) — blocco fisso: copiarlo IDENTICO ogni giorno, mai toglierlo né modificarlo. Lo rimette strumenti/stile_quotidiano.py */
+/* --- testata --- */
+.masthead{padding:0 6vw 18px!important;text-align:center}
+.mh-bar{max-width:1260px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(239,233,218,.15);font:500 13px/1 'Inter',sans-serif}
+.mh-social{display:flex;align-items:center;gap:12px;color:#c7bc9f}
+.mh-social a{display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(239,233,218,.35);color:#efe9da}
+.mh-social a:hover{background:#a97a1f;border-color:#a97a1f}
+.mh-social svg{width:15px;height:15px}
+.mh-right{display:flex;gap:18px}
+.mh-right a{color:#efe9da;text-decoration:none;border-bottom:1px solid #a97a1f;padding-bottom:2px}
+.masthead-top{display:flex;justify-content:center;gap:26px;max-width:1260px;margin:14px auto 0!important;font-family:'Inter',sans-serif!important;letter-spacing:.08em;border:none!important}
+.masthead-title-row{justify-content:center!important}
+.masthead-title{font-size:clamp(52px,8vw,104px)!important;text-shadow:none!important;line-height:1!important}
+.masthead-brand-globe{display:none!important}
+.masthead > div[style*="height: 30px"]{display:none}
+.masthead-sub{max-width:760px;margin:6px auto 0!important;font-size:10px!important;line-height:1.55!important;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.masthead-badges,.badges-toggle-btn,.masthead .back-link{display:none!important}
+.mh-left{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.mh-left .market-notify-btn{height:28px!important;padding:0 12px!important;font-size:10.5px!important;width:auto!important;gap:6px!important}
+.mh-bar{align-items:flex-start!important}
+/* indice nascosto: c'e' gia' il menu sotto la testata (restano le card Video e Dashboard) */
+.toc-inner{display:none!important}
+/* card dei prezzi piccole che scorrono da sole, su ogni dispositivo */
+.mb-wrap{position:relative;max-width:100%}
+.mb-scroller{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:0 46px}
+.mb-scroller::-webkit-scrollbar{display:none}
+.mb-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:34px;height:34px;border-radius:50%;border:1px solid #d6ab4a;background:rgba(20,23,27,.92);color:#f4d27a;font:700 18px/1 'Inter',sans-serif;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45);transition:background .15s,transform .15s}
+.mb-arrow:hover,.mb-arrow:active{background:#a97a1f;color:#14171b;transform:translateY(-50%) scale(1.08)}
+.mb-prev{left:6px}.mb-next{right:6px}
+.market-bar-inner{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:10px!important;padding:10px 0!important;width:max-content!important;white-space:normal!important;perspective:none!important}
+
+
+.market-card{flex:0 0 168px!important;width:168px!important;max-width:none!important;min-width:0!important;padding:6px 8px 7px!important;gap:1px!important;border-radius:6px!important;transform:none!important}
+.market-label{font-size:9px!important;letter-spacing:.06em!important}
+.market-value{font-size:15px!important;line-height:1.15!important;white-space:nowrap}
+.market-delta{font-size:9.5px!important;line-height:1.25!important}
+.market-source{font-size:8px!important;line-height:1.2!important}
+@media (max-width:640px){.market-card{flex-basis:140px!important;width:140px!important}.market-value{font-size:13.5px!important;white-space:normal!important}.market-source{display:none!important}.mb-scroller{padding:0 40px}.mb-arrow{width:30px;height:30px;font-size:16px}}
+
+/* «I fatti della settimana» in una striscia sottile */
+.week-card{margin:10px auto 14px!important;padding:7px 16px!important;gap:16px!important;border-radius:999px!important;max-width:min(1260px,calc(100% - 24px))!important;flex-direction:row!important;flex-wrap:wrap;text-align:left!important;justify-content:center!important}
+.week-card-title{font-size:15px!important}
+.week-card-dates{font-size:10.5px!important}
+.week-card-desc{font-size:12px!important}
+.week-card-btn{height:26px!important;padding:0 12px!important;font-size:10.5px!important;width:auto!important}
+@media (max-width:640px){.week-card{gap:4px 10px!important;border-radius:12px!important;padding:8px 12px!important}.week-card-desc{display:none!important}.week-card-title{font-size:14px!important}}
+.market-bar{position:relative!important}
+.sez-nav{background:#efe9da;box-shadow:inset 0 -1px 0 #1b1e22,inset 0 -4px 0 #efe9da,inset 0 -5px 0 #1b1e22}
+.sez-nav-in{max-width:1260px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;padding:12px 16px 15px}
+.sez-nav a{font:500 14px/1.4 'Inter',sans-serif;color:#1b1e22;text-decoration:none}
+.sez-nav a:hover{color:#a3291f}
+/* menu: al passaggio del mouse o del dito la voce si ingrandisce e diventa rossa */
+.sez-nav a{display:inline-block;transition:transform .18s ease,color .18s ease;transform-origin:center bottom}
+.sez-nav a:hover,.sez-nav a:focus-visible,.sez-nav a:active,.sez-nav a.tocco{transform:scale(1.16);color:#a3291f!important}
+/* card degli sponsor: si sollevano al passaggio del mouse o del dito */
+.partner-card{transition:transform .2s ease,box-shadow .2s ease!important}
+.partner-card:hover,.partner-card:focus-visible,.partner-card:active,.partner-card.tocco{transform:translateY(-6px) scale(1.03)!important;box-shadow:0 10px 24px rgba(0,0,0,.35),0 0 0 1px rgba(214,171,74,.45)!important}
+@media (prefers-reduced-motion:reduce){.sez-nav a,.partner-card{transition:none!important}}
+/* «In poche parole»: riquadro con sfondo diverso in tutto il giornale */
+.ipp,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact.ipp-duel{clear:both;background:linear-gradient(160deg,#f7efd9,#ecdcb3)!important;border:none!important;border-left:4px solid #a97a1f!important;border-radius:6px;padding:12px 16px!important;margin:14px 0 12px!important;color:#1b1e22!important;box-shadow:0 1px 2px rgba(20,15,5,.06)}
+.ipp .ipp-label,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact.ipp-duel .duel-fact-label{display:block;font:700 10.5px/1 'Inter',sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:#7d5a13!important;margin-bottom:6px}
+.ipp p{margin:0!important;font:600 16px/1.45 Georgia,'Times New Roman',serif!important;color:#1b1e22!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact.ipp-duel .duel-fact-text{font-size:16px!important;color:#1b1e22!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead:not(.expanded) > .ipp{grid-column:1}
+/* ogni articolo nel suo riquadro: si vede dove comincia e dove finisce */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles{gap:22px 26px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel{background:rgba(253,252,247,.55)!important;border:1px solid #c7bc9f!important;border-top:3px solid #1b1e22!important;border-radius:4px!important;padding:18px 20px 14px!important;margin-bottom:22px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel{padding:16px 20px 6px!important}
+.main-col .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article{padding:18px 20px 14px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid{gap:0 28px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid > .duel-side.left{position:relative}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid > .duel-side.left::after{content:"";position:absolute;top:14px;bottom:8px;right:-14px;border-right:1px solid #c7bc9f}
+/* «Il fatto» un po' più piccolo */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact{padding:9px 14px!important;margin:2px 0 14px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact-label{font-size:10.5px!important;margin-bottom:4px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact-text{font-size:16px!important;line-height:1.4!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact.ipp-duel .duel-fact-text{font-size:15.5px!important}
+/* Spazio partner più piccolo */
+.partner-box{padding:10px 14px!important;margin-top:14px!important;margin-bottom:22px!important;border-radius:10px!important}
+.partner-head{gap:6px 14px!important;margin-bottom:8px!important;font-size:11px!important}
+.partner-head .partner-how{padding:3px 10px!important;font-size:10px!important}
+.partner-grid{gap:8px!important}
+.partner-card.partner-empty{min-height:0!important;height:42px!important;padding:0 10px!important}
+.partner-empty-label{font-size:14px!important}
+.partner-card:not(.partner-empty){padding:8px 12px!important;gap:10px!important}
+.partner-box .partner-logo{flex:0 0 46px!important;width:46px!important;height:46px!important}
+.partner-name{font-size:13.5px!important}
+.partner-desc{font-size:11.5px!important;line-height:1.35!important}
+.partner-cta{font-size:10px!important}
+.geo3d-index{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center;gap:8px!important;padding:12px 14px!important}
+.geo3d-index-head{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:14px!important;flex:0 0 auto!important}
+.geo3d-index-copy{flex:0 1 auto!important}
+.geo3d-index .toc-kicker{font-size:20px!important}
+.geo3d-index .geo3d-mini-globe{flex:0 0 76px!important;width:76px!important;height:76px!important}
+.geo3d-index-links{justify-content:center!important;flex:0 0 auto!important}
+@media (max-width:640px){.geo3d-index .geo3d-mini-globe{flex-basis:54px!important;width:54px!important;height:54px!important}.geo3d-index .toc-kicker{font-size:16px!important}.geo3d-index-links{flex-basis:auto!important}}
+/* Approfondimenti fissi: riquadro stile New York Times in cima alle notizie */
+.side-col .sidebar-block:first-child{display:none!important}
+.ap-box{border:1px solid #1b1e22;background:rgba(253,252,247,.6);margin:0 0 26px;padding:0 22px 6px}
+.ap-head{text-align:center;padding:14px 0 12px;border-bottom:1px solid #c7bc9f;font:400 16px/1.2 Georgia,serif;color:#1b1e22}
+.ap-head span{font-weight:700}
+.ap-head em{font-style:normal;color:#565c64;margin-left:6px}
+.ap-head em::before{content:"· "}
+.ap-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+.ap-box a{color:inherit;text-decoration:none}
+.ap-feat{display:block;padding:18px 22px 18px 0;border-right:1px solid #c7bc9f}
+.ap-kicker{font:700 10.5px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7c1d16;margin-bottom:10px}
+.ap-num{font:900 64px/1 'Fraunces',Georgia,serif;color:#a3291f}
+.ap-num-lab{font:600 12px/1.3 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#565c64;margin:4px 0 12px}
+.ap-feat h3{font:700 26px/1.15 Georgia,'Times New Roman',serif;margin:0 0 8px;color:#1b1e22}
+.ap-box p{font:400 15px/1.5 Georgia,serif;color:#3c4148;margin:0}
+.ap-go{display:inline-block;margin-top:9px;font:700 10.5px/1 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7d5a13;border-bottom:1px solid #a97a1f;padding-bottom:2px}
+.ap-list{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;padding-left:22px}
+.ap-item{display:block;padding:14px 0 12px;border-bottom:1px solid #c7bc9f;transition:transform .18s ease}
+.ap-item:nth-last-child(-n+2){border-bottom:none}
+.ap-item:last-child:nth-child(odd){grid-column:1 / -1}
+.ap-item h4{font:700 17px/1.25 Georgia,'Times New Roman',serif;margin:0 0 5px;color:#1b1e22}
+.ap-item p{font-size:13.5px!important;line-height:1.45!important}
+.ap-item:hover h4,.ap-feat:hover h3,.ap-item.tocco h4{color:#a3291f}
+@media (max-width:760px){
+ .ap-box{padding:0 14px 4px}
+ .ap-grid{grid-template-columns:1fr}
+ .ap-feat{border-right:none;border-bottom:1px solid #c7bc9f;padding:16px 0}
+ .ap-num{font-size:52px}
+ .ap-list{grid-template-columns:1fr;padding-left:0}
+ .ap-item:nth-last-child(-n+2){border-bottom:1px solid #c7bc9f}
+ .ap-item:last-child{border-bottom:none!important}
+}
+/* card Video e Dashboard: una striscia lunga tutta la riga, come il menu */
+.toc-dashboards .toc-dashboard-card.toc-dashboard-mobile-only{display:none!important}
+.toc{margin-bottom:22px!important}
+.toc-dashboards{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:0!important;width:100%!important;border-top:1px solid #1b1e22;border-bottom:1px solid #1b1e22;box-shadow:inset 0 -3px 0 #efe9da,inset 0 -4px 0 #1b1e22;margin:0!important;padding:0!important}
+.toc-dashboard-card{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:4px!important;width:auto!important;padding:9px 6px 11px!important;border:none!important;border-right:1px solid #c7bc9f!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;text-align:center;transition:transform .18s ease,background .18s ease}
+.toc-dashboard-card:last-child{border-right:none!important}
+.toc-dashboard-card:hover,.toc-dashboard-card.tocco{background:rgba(253,252,247,.8)!important;transform:none!important}
+.toc-dashboard-card:hover .toc-dashboard-label,.toc-dashboard-card.tocco .toc-dashboard-label{color:#a3291f}
+.toc-dashboard-tag{font-size:8.5px!important;padding:2px 6px!important}
+.toc-dashboard-label{font-size:13.5px!important;line-height:1.2!important}
+@media (max-width:1100px){.toc-dashboards{grid-template-columns:repeat(3,minmax(0,1fr))!important}.toc-dashboard-card:nth-child(3n){border-right:none!important}.toc-dashboard-card:nth-child(-n+3){border-bottom:1px solid #c7bc9f!important}}
+@media (max-width:640px){.toc-dashboard-card{padding:7px 4px 9px!important}.toc-dashboard-label{font-size:12px!important}.toc-dashboard-tag{font-size:7.5px!important}}
+/* Approfondimenti fissi compatti su tablet e telefono */
+@media (max-width:1100px){
+ .ap-box{padding:0 14px 2px!important}
+ .ap-head{padding:10px 0 8px!important;font-size:14px!important}
+ .ap-grid{grid-template-columns:1fr!important}
+ .ap-feat{display:grid!important;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;border-right:none!important;border-bottom:1px solid #c7bc9f;padding:10px 0!important}
+ .ap-feat .ap-kicker,.ap-feat p{display:none!important}
+ .ap-num{grid-row:1 / span 3;font-size:44px!important}
+ .ap-num-lab{margin:0!important;font-size:10.5px!important}
+ .ap-feat h3{font-size:19px!important;margin:0!important}
+ .ap-feat .ap-go{margin-top:2px!important}
+ .ap-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;column-gap:12px!important;padding-left:0!important}
+ .ap-item{padding:9px 0!important;border-bottom:none!important}
+ .ap-item p,.ap-item .ap-go{display:none!important}
+ .ap-item h4{font-size:14.5px!important;margin:0!important}
+ .ap-item h4::after{content:" →";color:#a97a1f}
+ .ap-item:last-child:nth-child(odd){grid-column:auto!important}
+}
+@media (max-width:640px){.ap-list{grid-template-columns:1fr 1fr!important}.ap-item h4{font-size:14px!important}}
+/* Termine del giorno nel riquadro approfondimenti: solo dove la colonna di destra non c'è */
+.ap-term{display:none;border-top:1px solid #c7bc9f;padding:10px 0 12px;font:400 14px/1.45 Georgia,serif;color:#3c4148}
+.ap-term b{font-size:15.5px;color:#1b1e22}
+.ap-term .ap-kicker{display:block;margin-bottom:6px;color:#1f3a5f}
+.ap-term .ap-go{margin-top:6px}
+@media (max-width:1100px){.ap-term{display:block}.side-col{display:none!important}}
+/* colonna di destra sempre piena: segue la lettura e scorre da sola */
+@media (min-width:1101px){
+ .side-col{position:relative!important;top:0!important;align-self:start;will-change:transform}
+ .side-col .sc-in{max-height:calc(100vh - 24px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#c7bc9f transparent;padding-bottom:10px}
+}
+.sm-block{margin-top:26px!important}
+.sm-dates{font:600 10px/1.3 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7a7466;margin:-8px 0 6px}
+.sm-item{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:start;padding:9px 0;border-bottom:1px solid #c7bc9f;text-decoration:none;color:inherit}
+.sm-img{display:block;width:64px;height:48px;border-radius:2px;overflow:hidden;background:#d8cfb8}
+.sm-img img{width:100%;height:100%;object-fit:cover;display:block}
+.sm-sez{display:block;font:700 9px/1.2 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#7c1d16;margin-bottom:3px}
+.sm-tit{display:block;font:700 13px/1.3 Georgia,'Times New Roman',serif;color:#1b1e22}
+.sm-item:hover .sm-tit,.sm-item.tocco .sm-tit{color:#a3291f}
+/* Spazio partner ancora più piccolo */
+.partner-box{padding:8px 10px!important;margin-top:10px!important;margin-bottom:16px!important}
+.partner-head{margin-bottom:6px!important;font-size:10px!important}
+.partner-head .partner-how{padding:2px 8px!important;font-size:9px!important}
+.partner-grid{gap:6px!important}
+.partner-card.partner-empty{height:32px!important}
+.partner-empty-label{font-size:12.5px!important}
+.partner-card:not(.partner-empty){padding:6px 10px!important;gap:8px!important}
+.partner-box .partner-logo{flex:0 0 38px!important;width:38px!important;height:38px!important}
+.partner-name{font-size:12.5px!important}
+.partner-desc{font-size:10.5px!important}
+.partner-cta{font-size:9px!important}
+/* sponsor: in alto su telefono e tablet, nella colonna di destra sugli schermi grandi */
+.sp-block{display:none;margin-top:24px!important}
+@media (min-width:1101px){
+ .partner-box.sp-top{display:none!important}
+ .sp-block{display:block}
+ .sp-side{background:transparent!important;border:none!important;box-shadow:none!important;padding:0!important;margin:0!important}
+ .sp-side .partner-grid{display:flex!important;flex-direction:column!important;gap:8px!important}
+ .sp-side .partner-card{width:100%!important;background-color:#1c1f24!important;background-blend-mode:normal}
+ .sp-side .partner-card{box-shadow:0 1px 3px rgba(0,0,0,.25)!important}
+}
+/* la pagina non si sposta mai a destra e sinistra */
+html,body{overflow-x:clip!important;max-width:100%!important;overscroll-behavior-x:none}
+img,video,iframe,table{max-width:100%}
+/* --- colonna di destra (schermi grandi) --- */
+.page-grid{grid-template-columns:minmax(0,1fr) 250px!important}
+.side-col{order:2;border-left:1px solid var(--rule);padding-left:24px}
+.main-col{order:1}
+/* --- sezioni in stile quotidiano: niente card, righe sottili, colonne --- */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .section-head{border-top:3px solid var(--ink);padding-top:12px;padding-bottom:0;margin-bottom:16px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .section-head::after{display:none}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles{grid-template-columns:1fr 1fr!important;gap:0 30px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article{background:transparent!important;box-shadow:none!important;border-radius:0!important;padding:18px 0 6px!important;border-top:1px solid var(--rule);transform:none!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article::before{display:none!important}
+/* chiuso: testo a sinistra, foto a destra alta quanto il testo (niente vuoti) */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead{grid-column:1 / -1!important;border-top:none;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);column-gap:28px;align-items:stretch}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > *{grid-column:1}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image{grid-column:2!important;grid-row:1 / span 30!important;height:auto!important;min-height:260px;margin:0!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image img{height:100%!important;position:absolute;inset:0}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image{position:relative}
+/* aperto: la foto resta in alto a destra e il testo le gira intorno e poi prende tutta la larghezza */
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead.expanded{display:flow-root!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead.expanded > .article-image{float:right;width:56%!important;height:380px!important;min-height:0;margin:4px 0 14px 28px!important}
+/* foto a destra con il testo che le gira intorno: aprendo l'articolo il testo scende sotto la foto, niente vuoti */
+
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article:not(.lead):nth-child(2):last-child{grid-column:1 / -1}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article .article-image{width:100%!important;margin:0 0 14px!important;border-radius:2px!important;height:230px!important}
+
+#primo-piano .article.lead.expanded .article-image{height:460px!important}
+#primo-piano .article.lead:not(.expanded) .article-image{min-height:340px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article h3{font-weight:700;font-size:21px;line-height:1.22;margin-bottom:8px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article.lead h3{font-family:'Fraunces',Georgia,serif;font-size:30px;line-height:1.12}
+#primo-piano .article.lead h3{font-size:36px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article p{font-size:16.5px;line-height:1.6}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel{background:transparent!important;box-shadow:none!important;border-radius:0!important;overflow:visible}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact{background:linear-gradient(160deg,#f8e9e5,#efd6cf)!important;color:var(--ink)!important;border-left:4px solid var(--red-deep);border-radius:6px;padding:12px 16px!important;margin:4px 0 16px;box-shadow:0 1px 2px rgba(20,15,5,.06)}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact-label{color:var(--red-deep)!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-fact-text{color:var(--ink)!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid{gap:0 26px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side{background:transparent!important;border:none!important;border-top:3px solid var(--navy)!important;padding:14px 0 8px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side .article-image{width:100%!important;margin:0 0 12px!important;border-radius:2px!important;height:240px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-grid[style*="1fr"]{border-top:none!important;margin-top:18px}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:26px;align-items:stretch}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > *{grid-column:1}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > .article-image{grid-column:2!important;grid-row:1 / span 30!important;height:auto!important;min-height:240px;margin:0!important;position:relative}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > .article-image img{position:absolute;inset:0;height:100%!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded{display:flow-root!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded > .article-image{float:right;width:52%!important;height:300px!important;min-height:0;margin:4px 0 14px 26px!important}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third .duel-tag{display:inline-block!important;max-width:100%}
+.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded .duel-tag{display:inline!important;-webkit-box-decoration-break:clone;box-decoration-break:clone;line-height:2.1}
+
+
+@media (max-width:1100px){
+ .page-grid{grid-template-columns:1fr!important}
+ .side-col{border-left:none;padding-left:0}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles{grid-template-columns:1fr!important}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead.expanded,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded{display:block!important}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > .article-image,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead.expanded > .article-image,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third.expanded > .article-image{float:none!important;width:100%!important;height:clamp(220px,42vw,400px)!important;min-height:0!important;margin:0 0 14px!important}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .articles > .article.lead > .article-image img,.section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .duel-side.third > .article-image img{position:static}
+
+ #primo-piano .article.lead .article-image,#primo-piano .article.lead.expanded .article-image{height:320px!important;min-height:0!important}
+ .section:not(#dati-immigrazione):not(#sicurezza-pubblica):not(#video-evidenza):not(#video-disagio) .article.lead h3{font-size:25px}
+ #primo-piano .article.lead h3{font-size:28px}
+ .mh-bar{flex-direction:column;gap:10px;align-items:center!important}
+ .mh-left{align-items:center}
+ .mh-right{font-size:12px}
+ .masthead-top{flex-wrap:wrap;gap:4px 14px;align-items:center!important;justify-content:center!important;text-align:center;flex-direction:row!important}
+ .sez-nav-in{justify-content:center;flex-wrap:wrap;gap:6px 16px;padding:10px 12px 13px}
+ .sez-nav a{white-space:nowrap;font-size:13.5px}
+}
+</style>
 </head>
 <body data-edition="2026-10-23" data-published="2026-10-23T07:30:00+02:00" id="top">
 <!-- ===== OVERLAY INTRO — SEMPRE PRESENTE, IDENTICO OGNI GIORNO ===== -->
@@ -2360,12 +2631,19 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 </div>
 </div>
 <div class="masthead">
+<div class="mh-bar"><div class="mh-left"><div class="mh-social"><span>Seguici su</span><a aria-label="Il Contribuente su Instagram" class="market-social-link instagram" href="https://www.instagram.com/ilcontribuente.redazioneit?stkn=eHFtZmc5cGo0ZnRk&amp;utm_source=qr" rel="noopener noreferrer" target="_blank" title="Instagram">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg>
+</a><a aria-label="Il Contribuente su TikTok" class="market-social-link tiktok" href="https://www.tiktok.com/@ilcontribuente_ne" rel="noopener noreferrer" target="_blank" title="TikTok">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M14.6 3c.5 2.1 1.7 3.5 3.9 4.1v3.2c-1.4 0-2.7-.4-3.9-1.1v6.1a5.3 5.3 0 1 1-4.6-5.2v3.3a2.1 2.1 0 1 0 1.4 2V3h3.2z"></path></svg>
+</a><a aria-label="Il Contribuente su Facebook" class="market-social-link facebook" href="https://facebook.com/share/1FB8pWXg2R/?mibextid=wwXIfr" rel="noopener noreferrer" target="_blank" title="Facebook">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.2-1.4 1.4-1.4h1.5V5.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v1.8H8V14h2.2v7h3.3z"></path></svg>
+</a></div><a aria-label="Ricevi un avviso ogni mattina quando esce la rassegna" class="market-notify-btn" href="#" id="notifyBtn" onclick="attivaAvvisi(event)" title="Avvisami ogni mattina"><span aria-hidden="true">🔔</span> Avvisami ogni mattina</a></div><div class="mh-right"><a href="archivio.html">Archivio edizioni</a><a href="settimana/fatti.html">I fatti della settimana</a><a href="#approfondimenti-box">Approfondimenti fissi</a></div></div>
 <div class="masthead-top">
 <span>Edizione digitale</span>
 <span>23 ottobre 2026</span>
 <span>Rassegna stampa quotidiana</span>
 </div>
-<div class="masthead-title-row"><a href="https://ilcontribuente.com/" style="color:inherit;text-decoration:none"><h1 class="masthead-title">Il <em>Contribuente</em></h1></a><div aria-hidden="true" class="masthead-brand-globe" id="geo3dMiniGlobe"></div></div>
+<div class="masthead-title-row"><a href="https://ilcontribuente.com/" style="color:inherit;text-decoration:none"><h1 class="masthead-title">Il <em>Contribuente</em></h1></a></div>
 <div class="masthead-sub">Italia, Europa, geopolitica, immigrazione, mercati e benessere — sintesi multi-fonte, con confronto diretto tra testate diverse sugli stessi fatti, senza etichette politiche.</div>
 <div class="masthead-badges"><a class="badge" href="https://www.agi.it/politica/news/2026-10-23/proteste-camionisti-misure-governo-precettazione-39666799/" rel="noopener noreferrer" target="_blank">AGI</a>
 <a class="badge" href="https://www.tgcom24.mediaset.it/cronaca/protesta-autotrasportatori-blocco-tir-cdm_117992966-202602k.shtml" rel="noopener noreferrer" target="_blank">Tgcom24</a>
@@ -2410,24 +2688,13 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 <button class="badges-toggle-btn" id="badgesToggleBtn" style="display:none;" type="button">Vedi altri</button>
 <a class="back-link" href="archivio.html">Archivio edizioni →</a>
 </div>
+<nav class="sez-nav" aria-label="Sezioni"><div class="sez-nav-in"><a href="#ultime-news">ULTIME NEWS</a><a href="#confronto">Confronto</a><a href="#estero">Dall'estero</a><a href="#italia">Italia</a><a href="#disagio">Disagio città</a><a href="#europa">Europa</a><a href="#mondo">Mondo</a><a href="#finanza">Finanza</a><a href="#benessere">Benessere</a><a href="#tecnologia">Tecnologia</a><a href="#ia">IA</a><a href="#buona-notizia">La buona notizia</a><a href="#immigrazione-italia">Immigrazione Italia</a></div></nav>
 <div class="ticker-wrap">
 <div class="ticker"><span>ULTIME NEWS · Decreto aiuti per Tir e campi, il Garante chiede la precettazione, Stellantis ferma Atessa e Melfi</span><span>CONFRONTO · Attacchi Houthi all’Arabia Saudita: Riad, gli Houthi e la voce indipendente</span><span>ESTERO · L’Italia vista da fuori: 500 soldati a Milano e aiuti ai camionisti</span><span>ITALIA · Mattarella firma il decreto sicurezza, vertice sulla manovra, attiviste fermate in Cisgiordania</span><span>DISAGIO · Napoli senza metro, treni fermi nel Casertano, bus EAV senza carburante, studenti a Bologna</span><span>EUROPA · Sakharov alla Corte penale internazionale, Francia in allerta, sciopero iberico, Polonia in piazza</span><span>MONDO · Piani Usa-Israele sull’Iran, missili su Kiev, Brasile alla pari, altoparlanti tra le Coree</span><span>FINANZA · Nasdaq −2,6%, chip in caduta, Brent vicino a 113 dollari, oro sotto 4.000</span><span>BENESSERE · IA diagnostica su Science, liste d’attesa, virus Shamonda in Francia, sonnellini e demenza</span><span>TECNOLOGIA · Class action contro Meta in Australia, Starlink e Ucraina, risparmi delle auto elettriche</span><span>IA · Dimissioni a DeepMind, Mistral con Nvidia, il conto di Meta, i giovani chiedono una legge</span><span>IMMIGRAZIONE · Italia e Spagna tolgono i controlli, a Ceuta 74 migranti in una casa</span><span>ULTIME NEWS · Decreto aiuti per Tir e campi, il Garante chiede la precettazione, Stellantis ferma Atessa e Melfi</span><span>CONFRONTO · Attacchi Houthi all’Arabia Saudita: Riad, gli Houthi e la voce indipendente</span><span>ESTERO · L’Italia vista da fuori: 500 soldati a Milano e aiuti ai camionisti</span><span>ITALIA · Mattarella firma il decreto sicurezza, vertice sulla manovra, attiviste fermate in Cisgiordania</span><span>DISAGIO · Napoli senza metro, treni fermi nel Casertano, bus EAV senza carburante, studenti a Bologna</span><span>EUROPA · Sakharov alla Corte penale internazionale, Francia in allerta, sciopero iberico, Polonia in piazza</span><span>MONDO · Piani Usa-Israele sull’Iran, missili su Kiev, Brasile alla pari, altoparlanti tra le Coree</span><span>FINANZA · Nasdaq −2,6%, chip in caduta, Brent vicino a 113 dollari, oro sotto 4.000</span><span>BENESSERE · IA diagnostica su Science, liste d’attesa, virus Shamonda in Francia, sonnellini e demenza</span><span>TECNOLOGIA · Class action contro Meta in Australia, Starlink e Ucraina, risparmi delle auto elettriche</span><span>IA · Dimissioni a DeepMind, Mistral con Nvidia, il conto di Meta, i giovani chiedono una legge</span><span>IMMIGRAZIONE · Italia e Spagna tolgono i controlli, a Ceuta 74 migranti in una casa</span></div>
 </div>
 <div class="market-bar">
 <div class="market-bar-inner"><div class="market-card"><div class="market-label">Benzina</div><div class="market-value">2,024 €/L</div><div class="market-delta">−0,005 dal 19/10 · media self</div><div class="market-source">MIMIT via Geagency · 22/10/2026 09:15</div></div><div class="market-card"><div class="market-label">Diesel</div><div class="market-value">2,260 €/L</div><div class="market-delta">+0,003 dal 19/10 · media self</div><div class="market-source">MIMIT via Geagency · 22/10/2026 09:15</div></div><div class="market-card"><div class="market-label">Petrolio Brent</div><div class="market-value">113 $/barile</div><div class="market-delta">+4% circa · chiusura 22/10</div><div class="market-source">Saxo · 23/10/2026</div></div><div class="market-card"><div class="market-label">Gas TTF</div><div class="market-value">91,2 €/MWh</div><div class="market-delta">+4,3% · seduta del 22/10</div><div class="market-source">Geagency · 22/10/2026 15:29</div></div><div class="market-card"><div class="market-label">Oro</div><div class="market-value">4.017 $/oncia</div><div class="market-delta">−2,8% giovedì · spot</div><div class="market-source">Saxo · 23/10/2026 mattina</div></div><a class="market-card market-card-bitcoin" href="https://www.coingecko.com/en/coins/bitcoin" target="_blank" rel="noopener noreferrer" aria-label="Bitcoin: prezzo in diretta su CoinGecko"><div class="market-label">Bitcoin</div><div class="market-value">81.400 $</div><div class="market-delta">−3,6% · 24 ore</div><div class="market-source">CoinDesk · 22/10/2026 22:08</div></a><a class="market-card market-card-conflitti" href="conflittiMondo/conflitto.html" style="border-color:#7c1d16;text-decoration:none;color:inherit;" aria-label="Conflitti nel mondo: apri la mappa delle guerre attive"><div class="market-label">Conflitti nel mondo</div><div class="market-value" style="color:#e07a5f;">29</div><div class="market-delta">conflitti attivi · 7 guerre maggiori</div><div class="market-source">Morti: decine di migliaia tra Ucraina, Gaza e Sudan · Vedi la mappa →</div></a><a class="market-card market-card-palestinesi" href="guerre/pi.html" style="border-color:#7c1d16;text-decoration:none;color:inherit;" aria-label="Palestinesi uccisi: apri l'approfondimento su Palestina e Israele"><div class="market-label">Palestinesi uccisi</div><div class="market-value" style="color:#e07a5f;">74.498</div><div class="market-delta">dal 7 ottobre 2023; 175.616 feriti</div><div class="market-source">Ministero della Salute di Gaza via PIC · 22/10/2026</div></a></div>
-<div aria-label="Social ufficiali de Il Contribuente" class="market-socials">
-<span class="market-social-label">Seguici sui social</span>
-<a aria-label="Il Contribuente su Instagram" class="market-social-link instagram" href="https://www.instagram.com/ilcontribuente.redazioneit?stkn=eHFtZmc5cGo0ZnRk&amp;utm_source=qr" rel="noopener noreferrer" target="_blank" title="Instagram">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg>
-</a>
-<a aria-label="Il Contribuente su TikTok" class="market-social-link tiktok" href="https://www.tiktok.com/@ilcontribuente_ne" rel="noopener noreferrer" target="_blank" title="TikTok">
-<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M14.6 3c.5 2.1 1.7 3.5 3.9 4.1v3.2c-1.4 0-2.7-.4-3.9-1.1v6.1a5.3 5.3 0 1 1-4.6-5.2v3.3a2.1 2.1 0 1 0 1.4 2V3h3.2z"></path></svg>
-</a>
-<a aria-label="Il Contribuente su Facebook" class="market-social-link facebook" href="https://facebook.com/share/1FB8pWXg2R/?mibextid=wwXIfr" rel="noopener noreferrer" target="_blank" title="Facebook">
-<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.2-1.4 1.4-1.4h1.5V5.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v1.8H8V14h2.2v7h3.3z"></path></svg>
-</a>
-<a aria-label="Ricevi un avviso ogni mattina quando esce la rassegna" class="market-notify-btn" href="#" id="notifyBtn" onclick="attivaAvvisi(event)" title="Avvisami ogni mattina"><span aria-hidden="true">🔔</span> Avvisami ogni mattina</a>
-</div>
+
 <a class="week-card" href="settimana/fatti.html" aria-label="I fatti della settimana"><span class="week-card-title">I fatti della settimana</span><span class="week-card-dates">Lun 12 – Dom 18 ottobre 2026</span><span class="week-card-desc">Cosa è successo nel mondo in sette giorni.</span><span class="week-card-btn">Leggi →</span></a>
 <div class="partner-box" aria-label="Spazio partner">
 <div class="partner-head"><span class="partner-label"><b>Spazio partner</b> · una vetrina gratuita per farsi conoscere</span><span class="partner-info">Separati dalle notizie, non influenzano la redazione <a class="partner-how" href="spazioPartner/comeFunziona.html">Come funziona →</a><a class="partner-how partner-apply" href="spazioPartner/comeFunziona.html#candidati">Candidati →</a></span></div>
@@ -2485,6 +2752,8 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 </div>
 </div>
 <div class="main-col">
+<section aria-label="Approfondimenti fissi" class="ap-box" id="approfondimenti-box"><div class="ap-head"><span>Approfondimenti fissi</span><em>aggiornato alle 7:30 del 23 ottobre 2026</em></div><div class="ap-grid"><a class="ap-feat" href="conflittiMondo/conflitto.html"><div class="ap-kicker">In primo piano</div><div class="ap-num">2,024 €/L</div><div class="ap-num-lab">−0,005 dal 19/10 · media self</div><h3>Conflitti nel mondo</h3><p>La mappa interattiva di tutte le guerre attive oggi sul pianeta.</p><span class="ap-go">Apri la mappa →</span></a><div class="ap-list"><a class="ap-item" href="SuperPotenze/superPower.html"><h4>Geopolitica</h4><p>Le tre superpotenze: guerre, alleanze e potere nel mondo</p><span class="ap-go">Apri →</span></a><a class="ap-item" href="guerre/index.html"><h4>Guerre</h4><p>Palestina-Israele, Russia-Ucraina e altri conflitti, dalle origini a oggi.</p><span class="ap-go">Apri →</span></a><a class="ap-item" href="dazi/dazi1.html"><h4>Dazi e guerre commerciali</h4><p>Dal "Liberation Day" 2025 alla sentenza della Corte Suprema, fino al nuovo fronte con il Canada.</p><span class="ap-go">Apri →</span></a><a class="ap-item" href="sanzioni/sanzioni1.html"><h4>Sanzioni nel mondo</h4><p>Iran, Russia, Corea del Nord: come funzionano i tre principali regimi sanzionatori attivi.</p><span class="ap-go">Apri →</span></a><a class="ap-item" href="glossario/glossario.html"><h4>Cosa significa</h4><p>Il piccolo glossario dei termini che tornano ogni giorno nella rassegna.</p><span class="ap-go">Apri →</span></a></div></div></section>
+
 <div class="toc">
 <div class="toc-inner">
 <div class="toc-kicker">Indice</div>
@@ -2512,7 +2781,7 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 <a class="toc-dashboard-card toc-dashboard-mobile-only" href="#approfondimenti"><span class="toc-dashboard-tag">Sezione</span><span class="toc-dashboard-label">Approfondimenti</span></a>
 </div>
 <div aria-label="Mappa delle notizie" class="geo3d-index">
-<div class="geo3d-index-head">
+<div class="geo3d-index-head"><div aria-hidden="true" class="geo3d-mini-globe" id="geo3dMiniGlobe"></div>
 <div class="geo3d-index-copy"><div class="toc-kicker">Mappa delle notizie</div><p class="geo3d-index-sub"><span>🌐</span>Esplora le notizie attraverso i luoghi</p></div>
 </div>
 <div class="geo3d-index-links"><a class="geo3d-index-link" data-geo3d="disagio" href="#disagio">Disagio città</a>
@@ -2618,7 +2887,7 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 <div class="article" data-geo-lat="35.8894" data-geo-lng="-5.3213" data-geo-name="Ceuta" data-map-city="Ceuta" data-map-lat="35.8894" data-map-lng="-5.3213" data-map-section="immigrazione-italia" id="immigrazione-2">
 <div aria-label="Immagine coerente con il tema dell’articolo" class="article-image"><img alt="Ceuta, 74 migranti stipati in una casa: dieci erano minori soli" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://images.euronews.com/articles/stories/09/92/49/09/1200x675_cmsv2_21ac5227-5286-5866-a499-ee54df16ab9e-9924909.jpg"/></div><h3>Ceuta, 74 migranti stipati in una casa: dieci erano minori soli</h3><p class="body">La polizia spagnola ha trovato 74 migranti irregolari in un’abitazione del quartiere El Príncipe, a Ceuta: 54 uomini, 10 donne e 10 minori non accompagnati. Vivevano ammassati e in condizioni precarie. È stato arrestato un residente, ritenuto il capo di un gruppo che organizza i passaggi irregolari verso la Spagna.</p><div class="body-extra"><p>L’indagine riguarda favoreggiamento dell’immigrazione irregolare, violazione dei diritti dei lavoratori, lesioni e sfruttamento di minori. Alcuni ragazzi avevano segni di aggressioni, anche morsi di cane. Secondo la polizia, lo sgombero di altri accampamenti in città ha spinto parte dei migranti verso El Príncipe. È la stessa Ceuta da cui era partita la crisi che ad agosto aveva portato l’Italia a sospendere Schengen con la Spagna.</p></div><span class="source">Fonti: <a href="https://www.euronews.com/2026/10/22/police-find-74-migrants-in-overcrowded-conditions-in-ceuta-arrest-suspected-exploitation-r" rel="noopener noreferrer" target="_blank">Euronews · 22/10 ore 16:58</a> · Edizione 23/10/2026</span><button class="read-more-btn" onclick="toggleReadMore(this)">Continua a leggere <span class="rm-arrow">↓</span></button></div>
 </div></div><div class="section" id="buona-notizia"><div class="section-head"><span class="section-tag tag-benessere">Buona notizia</span><h2 class="section-title">Natale a casa dopo un intervento ad altissimo rischio</h2></div><div class="context-box"><div class="context-box-label">Da sapere per capire</div><p>Una fistola aorto-duodenale è un collegamento anomalo tra l’aorta, la principale arteria del corpo, e il primo tratto dell’intestino. Può causare emorragie gravissime.</p></div><div class="articles">
-<div class="article lead" id="buona-notizia-1"><div aria-label="Immagine coerente con il tema dell’articolo" class="article-image"><img alt="Una sala operatoria — foto d’archivio illustrativa" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Operating_Room_and_Sterilization_DVIDS286912.jpg/1280px-Operating_Room_and_Sterilization_DVIDS286912.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Operating_Room_and_Sterilization_DVIDS286912.jpg?width=1280'" title="Una sala operatoria — foto d’archivio illustrativa"/></div><h3>Napoli, operato quando sembrava inoperabile: un uomo di 59 anni passa il Natale a casa</h3><p class="body">Un uomo di 59 anni ha trascorso il Natale a casa dopo un intervento che i medici dell’<strong>ospedale Monaldi</strong> di Napoli descrivono ad altissimo rischio, riporta l’Ansa. È stato dimesso il 23 dicembre: cammina da solo ed è in buone condizioni generali.</p><div class="body-extra"><p>Aveva una grave infezione della protesi dell’aorta, complicata da una fistola con il duodeno, e alle spalle diverse operazioni per un grosso aneurisma. All’inizio era stato giudicato non operabile.</p><p>Dopo un’emorragia massiccia, le équipe di Chirurgia generale, guidata da <strong>Diego Cuccurullo</strong>, e di Chirurgia vascolare, diretta da <strong>Bartolomeo Di Benedetto</strong>, hanno deciso di intervenire, in mancanza di alternative concrete.</p><p>«Vedere questo paziente tornare a casa sulle proprie gambe, proprio prima di Natale, è una soddisfazione professionale e umana», ha detto Cuccurullo. Per la direttrice generale dell’Azienda dei Colli, <strong>Anna Iervolino</strong>, la storia è una testimonianza «del valore della sanità pubblica».</p></div><span class="source">Fonti: <a href="https://www.ansa.it/campania/notizie/2026/12/25/natale-a-casa-per-59enne-sottoposto-a-delicatissimo-intervento-al-monaldi-di-napoli_8b94a179-89c6-41b0-ba50-4373f091bbc0.html" rel="noopener noreferrer" target="_blank">Ansa</a> · Foto: <a href="https://commons.wikimedia.org/wiki/File:Operating_Room_and_Sterilization_DVIDS286912.jpg" rel="noopener noreferrer" target="_blank">Forze armate Usa (DVIDS), Pubblico dominio — Wikimedia Commons</a> · Edizione 26/12/2026</span><button class="read-more-btn" onclick="toggleReadMore(this)">Continua a leggere <span class="rm-arrow">↓</span></button></div>
+<div class="article lead" id="buona-notizia-1"><div aria-label="Immagine coerente con il tema dell’articolo" class="article-image"><img alt="Una sala operatoria — foto d’archivio illustrativa" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Operating_Room_and_Sterilization_DVIDS286912.jpg/1280px-Operating_Room_and_Sterilization_DVIDS286912.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Operating_Room_and_Sterilization_DVIDS286912.jpg?width=1280'" title="Una sala operatoria — foto d’archivio illustrativa"/></div><h3>Napoli, operato quando sembrava inoperabile: un uomo di 59 anni passa il Natale a casa</h3><p class="body">Un uomo di 59 anni ha trascorso il Natale a casa dopo un intervento che i medici dell’<strong>ospedale Monaldi</strong> di Napoli descrivono ad altissimo rischio, riporta l’Ansa. È stato dimesso il 23 dicembre: cammina da solo ed è in buone condizioni generali.</p><div class="body-extra"><p>Aveva una grave infezione della protesi dell’aorta, complicata da una fistola con il duodeno, e alle spalle diverse operazioni per un grosso aneurisma. All’inizio era stato giudicato non operabile.</p><p>Dopo un’emorragia massiccia, le équipe di Chirurgia generale, guidata da <strong>Diego Cuccurullo</strong>, e di Chirurgia vascolare, diretta da <strong>Bartolomeo Di Benedetto</strong>, hanno deciso di intervenire, in mancanza di alternative concrete.</p><p>«Vedere questo paziente tornare a casa sulle proprie gambe, proprio prima di Natale, è una soddisfazione professionale e umana», ha detto Cuccurullo. Per la direttrice generale dell’Azienda dei Colli, <strong>Anna Iervolino</strong>, la storia è una testimonianza «del valore della sanità pubblica».</p></div><div class="ipp"><span class="ipp-label">In poche parole</span><p>Un paziente giudicato inoperabile è stato salvato da un intervento ad alto rischio ed è tornato a casa per Natale.</p></div><span class="source">Fonti: <a href="https://www.ansa.it/campania/notizie/2026/12/25/natale-a-casa-per-59enne-sottoposto-a-delicatissimo-intervento-al-monaldi-di-napoli_8b94a179-89c6-41b0-ba50-4373f091bbc0.html" rel="noopener noreferrer" target="_blank">Ansa</a> · Foto: <a href="https://commons.wikimedia.org/wiki/File:Operating_Room_and_Sterilization_DVIDS286912.jpg" rel="noopener noreferrer" target="_blank">Forze armate Usa (DVIDS), Pubblico dominio — Wikimedia Commons</a> · Edizione 26/12/2026</span><button class="read-more-btn" onclick="toggleReadMore(this)">Continua a leggere <span class="rm-arrow">↓</span></button></div>
 </div></div><div class="section" id="dati-immigrazione">
 <!------------------------------------------ blocco notizie  ---------------------------------------- -->
 <!------------------------------------------ blocco notizie  ---------------------------------------- -->
@@ -2894,13 +3163,13 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 </div>
 </div>
 <div aria-hidden="true" class="geo3d-overlay" id="geo3dOverlay"><div class="geo3d-globe" id="geo3dGlobe"></div><div class="geo3d-top"><div class="geo3d-kicker">Il Contribuente · Mappa delle notizie</div><h2 class="geo3d-title" id="geo3dTitle">Mappa delle notizie</h2><div class="geo3d-status" id="geo3dStatus">Seleziona una sezione</div></div><button aria-label="Chiudi" class="geo3d-close" id="geo3dClose">×</button><button class="geo3d-skip" id="geo3dSkip">Vai subito alla zona</button><div class="geo3d-news" id="geo3dNews"><small id="geo3dCity">Il Contribuente</small><h3 id="geo3dHeadline">Seleziona un luogo sulla mappa</h3><p class="geo3d-hint" id="geo3dHint">Clicca un punto o il nome del luogo per vedere gli articoli collegati.</p><div class="geo3d-news-list" id="geo3dNewsList"></div></div></div><a aria-label="Torna su" class="back-to-top" href="#top" id="backToTop">↑</a>
-<script>window.__GEO3D_NIGHT="/assets/globo/terra-notte.jpg";window.__GEO3D_TOPO="/assets/globo/terra-rilievo.png";</script><script src="/assets/globo/three.min.js"></script><script src="/assets/globo/globe.gl.min.js"></script><script>
+<script>window.__GEO3D_NIGHT="/assets/globo/terra-notte.jpg";window.__GEO3D_DAY="/assets/globo/terra-giorno.jpg";window.__GEO3D_TOPO="/assets/globo/terra-rilievo.png";</script><script src="/assets/globo/three.min.js"></script><script src="/assets/globo/globe.gl.min.js"></script><script>
 (function(){
  var overlay=document.getElementById('geo3dOverlay'),host=document.getElementById('geo3dGlobe'),close=document.getElementById('geo3dClose'),skip=document.getElementById('geo3dSkip'),news=document.getElementById('geo3dNews'),status=document.getElementById('geo3dStatus'),titleEl=document.getElementById('geo3dTitle'),cityEl=document.getElementById('geo3dCity'),headline=document.getElementById('geo3dHeadline'),hint=document.getElementById('geo3dHint'),list=document.getElementById('geo3dNewsList');
  var globe=null,timers=[],current=null,currentPlaces=[];
  var miniHost=document.getElementById('geo3dMiniGlobe'),miniGlobe=null;
  function miniSize(){return innerWidth<=360?44:(innerWidth<=640?54:76)}
- function buildMini(){if(!miniHost||miniGlobe||typeof Globe!=='function')return;var z=miniSize();miniGlobe=Globe()(miniHost).width(z).height(z).backgroundColor('rgba(0,0,0,0)').globeImageUrl(window.__GEO3D_NIGHT).bumpImageUrl(window.__GEO3D_TOPO).showAtmosphere(true).atmosphereColor('#7aa6d8').atmosphereAltitude(.13);miniGlobe.pointOfView({lat:18,lng:8,altitude:2.25},0);var c=miniGlobe.controls();c.enableZoom=false;c.enablePan=false;c.enableRotate=false;c.autoRotate=true;c.autoRotateSpeed=3.0}
+ function buildMini(){if(!miniHost||miniGlobe||typeof Globe!=='function')return;var z=miniSize();miniGlobe=Globe()(miniHost).width(z).height(z).backgroundColor('rgba(0,0,0,0)').globeImageUrl(window.__GEO3D_DAY||window.__GEO3D_NIGHT).bumpImageUrl(window.__GEO3D_TOPO).showAtmosphere(true).atmosphereColor('#7aa6d8').atmosphereAltitude(.13);miniGlobe.pointOfView({lat:18,lng:8,altitude:2.25},0);var c=miniGlobe.controls();c.enableZoom=false;c.enablePan=false;c.enableRotate=false;c.autoRotate=true;c.autoRotateSpeed=3.0}
  buildMini();
  function buildGeoCfg(){
   var meta={disagio:{title:'Disagio città',view:{lat:42.7,lng:12.3,altitude:.27}},italia:{title:'Italia',view:{lat:42.7,lng:12.3,altitude:.30}},europa:{title:'Europa',view:{lat:51,lng:11,altitude:.52}}};
@@ -3044,6 +3313,87 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 function pct(p){return (p>=0?'+':'\u2212')+Math.abs(p).toFixed(1).replace('.',',')+'%';}
 function upd(){fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){var b=j&&j.bitcoin;if(!b||typeof b.usd!=='number')return;v.textContent=Math.round(b.usd).toLocaleString('it-IT')+' $';if(typeof b.usd_24h_change==='number')d.textContent='24 ore \u00b7 '+pct(b.usd_24h_change);var t=new Date((b.last_updated_at||Date.now()/1000)*1000);s.textContent='CoinGecko \u00b7 in diretta, '+t.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Rome'});}).catch(function(){});}
 upd();setInterval(function(){if(!document.hidden)upd();},60000);})();
+</script>
+<script id="stile-quotidiano-js">
+/* NUOVO STILE QUOTIDIANO (Mario, 26/12/2026) — script fisso: copiarlo IDENTICO ogni giorno, mai toglierlo né modificarlo. Lo rimette strumenti/stile_quotidiano.py */
+(function(){
+var D=document,W=window,GRANDE=function(){return innerWidth>1100;};
+function $(s,r){return (r||D).querySelector(s);}
+function $$(s,r){return [].slice.call((r||D).querySelectorAll(s));}
+function tocco(el){el.addEventListener('touchstart',function(){el.classList.add('tocco');},{passive:true});['touchend','touchcancel'].forEach(function(e){el.addEventListener(e,function(){setTimeout(function(){el.classList.remove('tocco');},350);},{passive:true});});}
+
+/* «Cosa succede oggi»: solo il luogo o il tema, senza «tutto il giorno», «da stanotte»… */
+$$('.agenda-box .agenda-time').forEach(function(s){s.textContent=s.textContent.split(' · ')[0];});
+
+/* «In poche parole» delle notizie a due versioni con lo stesso sfondo degli altri */
+$$('.duel-fact').forEach(function(f){var l=$('.duel-fact-label',f);if(l&&/in poche parole/i.test(l.textContent))f.classList.add('ipp-duel');});
+
+/* Approfondimenti fissi: numeri dalla card «Conflitti nel mondo» e ora di uscita del giornale */
+(function(){var box=$('#approfondimenti-box');if(!box)return;
+var mc=$('.market-card-conflitti');if(mc){var v=$('.market-value',mc),d=$('.market-delta',mc),n=$('.ap-num',box),l=$('.ap-num-lab',box);if(v&&n)n.textContent=v.textContent.trim();if(d&&l)l.textContent=d.textContent.trim();}
+var M=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+var p=(D.body.getAttribute('data-published')||'').match(/(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/),em=$('.ap-head em',box);
+if(p&&em)em.textContent='aggiornato alle '+parseInt(p[4],10)+':'+p[5]+' del '+parseInt(p[3],10)+' '+M[parseInt(p[2],10)-1]+' '+p[1];
+/* Termine del giorno anche nel riquadro (telefono e tablet) */
+var tb=$$('.side-col .sidebar-block').filter(function(b){return $('.sidebar-term-name',b);})[0];
+if(tb&&!$('.ap-term',box)){var a=D.createElement('a');a.className='ap-term';a.href=($('.sidebar-mini-link',tb)||{}).getAttribute?$('.sidebar-mini-link',tb).getAttribute('href'):'glossario/glossario.html';
+a.innerHTML='<span class="ap-kicker">Termine del giorno</span><b></b> <span class="ap-term-def"></span> <span class="ap-go">Tutti i termini →</span>';
+$('b',a).textContent=$('.sidebar-term-name',tb).textContent.trim();$('.ap-term-def',a).textContent=$('.sidebar-term-def',tb).textContent.trim();box.appendChild(a);}
+})();
+
+/* Card dei prezzi: scorrono da sole, con le frecce e il trascinamento */
+(function(){var r=$('.market-bar-inner');if(!r||$('.mb-wrap'))return;
+var wrap=D.createElement('div');wrap.className='mb-wrap';wrap.innerHTML='<button class="mb-arrow mb-prev" type="button" aria-label="Card precedenti">‹</button><div class="mb-scroller"></div><button class="mb-arrow mb-next" type="button" aria-label="Card successive">›</button>';
+r.parentNode.insertBefore(wrap,r);var sc=$('.mb-scroller',wrap);sc.appendChild(r);
+$$('.market-card',r).forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');k.setAttribute('tabindex','-1');k.classList.add('clone');r.appendChild(k);});
+var b=$('.market-card-bitcoin:not(.clone)',r),bc=$('.market-card-bitcoin.clone',r);
+if(b&&bc&&W.MutationObserver)new MutationObserver(function(){bc.innerHTML=b.innerHTML;}).observe(b,{subtree:true,childList:true,characterData:true});
+var ferma=false,t=null,rid=W.matchMedia&&W.matchMedia('(prefers-reduced-motion: reduce)').matches,pos=0;
+function pausa(ms){ferma=true;clearTimeout(t);t=setTimeout(function(){ferma=false;},ms||3000);}
+function giro(){var m=r.scrollWidth/2;if(sc.scrollLeft>=m)sc.scrollLeft-=m;}
+function passo(){if(!ferma&&!rid&&!D.hidden){pos+=0.5;if(pos>=1){sc.scrollLeft+=Math.floor(pos);pos-=Math.floor(pos);giro();}}requestAnimationFrame(passo);}
+requestAnimationFrame(passo);
+sc.addEventListener('mouseenter',function(){ferma=true;clearTimeout(t);});sc.addEventListener('mouseleave',function(){pausa(800);});
+['touchstart','wheel','pointerdown'].forEach(function(e){sc.addEventListener(e,function(){pausa(3500);},{passive:true});});
+sc.addEventListener('scroll',giro,{passive:true});
+function sposta(d){pausa(4000);if(d<0&&sc.scrollLeft<200)sc.scrollLeft+=r.scrollWidth/2;sc.scrollBy({left:d*Math.max(180,sc.clientWidth*0.6),behavior:'smooth'});}
+$('.mb-prev',wrap).addEventListener('click',function(){sposta(-1);});$('.mb-next',wrap).addEventListener('click',function(){sposta(1);});
+})();
+
+/* Colonna di destra (solo schermi grandi): sponsor, notizie di oggi e fatti della settimana */
+(function(){var sc=$('.side-col');if(!sc)return;
+var tb=$$('.sidebar-block',sc).filter(function(b){return $('.sidebar-term-name',b);})[0];
+var sp=$$('.partner-box').filter(function(b){return !b.classList.contains('partner-box-confronto')&&!b.classList.contains('partner-box-disagio')&&!b.classList.contains('sp-side');})[0];
+var dopo=tb||$('.sidebar-block',sc);
+function aggiungi(el){if(dopo&&dopo.parentNode){dopo.parentNode.insertBefore(el,dopo.nextSibling);dopo=el;}else sc.appendChild(el);}
+if(sp&&!$('.sp-block',sc)){sp.classList.add('sp-top');var k=sp.cloneNode(true);k.classList.remove('sp-top');k.classList.add('sp-side');var bl=D.createElement('div');bl.className='sidebar-block sp-block';bl.innerHTML='<div class="sidebar-kicker">Spazio partner</div>';bl.appendChild(k);aggiungi(bl);}
+function voce(sez,tit,img,href){var a=D.createElement('a');a.className='sm-item';a.href=href;a.innerHTML='<span class="sm-img"></span><span class="sm-txt"><span class="sm-sez"></span><span class="sm-tit"></span></span>';
+$('.sm-sez',a).textContent=sez;$('.sm-tit',a).textContent=tit;if(img){var i=D.createElement('img');i.alt='';i.loading='lazy';i.setAttribute('referrerpolicy','no-referrer');i.setAttribute('data-src',img.getAttribute('src'));var oe=img.getAttribute('onerror');if(oe)i.setAttribute('data-onerror',oe);$('.sm-img',a).appendChild(i);}tocco(a);return a;}
+if(!$('.sm-oggi',sc)){var bl2=D.createElement('div');bl2.className='sidebar-block sm-block sm-oggi';bl2.innerHTML='<div class="sidebar-kicker">Le notizie di oggi</div>';
+var nomi={};$$('.toc-links a').forEach(function(a){nomi[(a.getAttribute('href')||'').replace('#','')]=a.textContent.trim().replace('Intelligenza Artificiale','IA');});
+$$('.main-col > .section').forEach(function(s){var id=s.id;if(!nomi[id])return;
+var du=$(':scope > .duel',s);
+if(du){var t=$('.section-title',s);bl2.appendChild(voce(nomi[id],t?t.textContent.trim():'',$('.duel-side img',du),'#'+id));}
+$$('.articles > .article',s).forEach(function(a){var h=$('h3',a);bl2.appendChild(voce(nomi[id],h?h.textContent.trim():'',$('img',a),'#'+(a.id||id)));});});
+aggiungi(bl2);}
+if(!$('.sm-sett',sc)&&W.fetch){fetch('/settimana/fatti.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():'';}).then(function(h){if(!h)return;var doc=new DOMParser().parseFromString(h,'text/html');var bl3=D.createElement('div');bl3.className='sidebar-block sm-block sm-sett';bl3.innerHTML='<div class="sidebar-kicker">I fatti della settimana</div><div class="sm-dates"></div>';
+var wd=doc.querySelector('.week-dates');$('.sm-dates',bl3).textContent=wd?wd.textContent.trim():'';
+[].slice.call(doc.querySelectorAll('section.week-block')).forEach(function(b){var h2=b.querySelector('h2'),ins=b.querySelector('.in-short');var tx=ins?ins.textContent.replace(/In poche parole/i,'').trim():'';bl3.appendChild(voce(h2?h2.textContent.trim():'',tx,b.querySelector('img'),'/settimana/fatti.html'));});
+var l=D.createElement('a');l.className='sidebar-mini-link';l.href='/settimana/fatti.html';l.textContent='Leggi la settimana →';bl3.appendChild(l);aggiungi(bl3);carica();}).catch(function(){});}
+function carica(){if(!GRANDE())return;$$('.sm-img img[data-src]').forEach(function(i){var oe=i.getAttribute('data-onerror');if(oe)i.setAttribute('onerror',oe);i.src=i.getAttribute('data-src');i.removeAttribute('data-src');});}
+carica();addEventListener('resize',carica);
+/* la colonna segue la lettura */
+if(!$('.sc-in',sc)){var inn=D.createElement('div');inn.className='sc-in';while(sc.firstChild)inn.appendChild(sc.firstChild);sc.appendChild(inn);}
+var g=$('.page-grid');function segui(){if(!GRANDE()||!g){sc.style.transform='';return;}var gr=g.getBoundingClientRect(),max=g.offsetHeight-sc.offsetHeight;sc.style.transform='translateY('+Math.min(Math.max(12-gr.top,0),Math.max(max,0))+'px)';}
+addEventListener('scroll',segui,{passive:true});addEventListener('resize',segui);segui();
+})();
+
+/* effetti al tocco su telefono e tablet */
+$$('.sez-nav a,.partner-card,.ap-item,.toc-dashboard-card').forEach(tocco);
+
+/* mappamondo: se non si carica, lo spazio vuoto sparisce e il titolo resta centrato */
+setTimeout(function(){var g=$('.geo3d-index .geo3d-mini-globe');if(g&&!g.querySelector('canvas'))g.style.display='none';},6000);
+})();
 </script>
 </body>
 </html>
