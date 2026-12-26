@@ -1,0 +1,33 @@
+/* Testata comune de Il Contribuente su tutte le pagine (Mario, 26/12/2026). Non modificare senza richiesta di Mario. */
+#ic-top{position:relative;background:radial-gradient(900px 300px at 20% -60%,rgba(255,255,255,.08),transparent 60%),linear-gradient(160deg,#23282e 0%,#14171b 100%);color:#efe9da;padding:0 6vw 22px;text-align:center;font-family:'Inter',system-ui,sans-serif}
+#ic-top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,#7c1d16,#a3291f 40%,#a97a1f 70%,#1f3a5f 100%)}
+#ic-top .ic-in{max-width:1260px;margin:0 auto}
+#ic-top .ic-bar{display:flex;justify-content:space-between;align-items:flex-start;padding:12px 0;border-bottom:1px solid rgba(239,233,218,.15);font-size:13px}
+#ic-top .ic-left{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+#ic-top .ic-social{display:flex;align-items:center;gap:12px;color:#c7bc9f}
+#ic-top .ic-social a{display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(239,233,218,.35);color:#efe9da}
+#ic-top .ic-social a:hover{background:#a97a1f;border-color:#a97a1f}
+#ic-top .ic-social svg{width:15px;height:15px}
+#ic-top .ic-social a.instagram{color:#f4b942}
+#ic-top .ic-notify{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:999px;border:1px solid #d6ab4a;color:#f4d27a;background:rgba(214,171,74,.10);font:600 10.5px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase;text-decoration:none}
+#ic-top .ic-right{display:flex;gap:18px}
+#ic-top .ic-right a{color:#efe9da;text-decoration:none;border-bottom:1px solid #a97a1f;padding-bottom:2px}
+#ic-top .ic-riga{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 26px;margin-top:14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#a8a196}
+#ic-top .ic-logo{display:inline-block;margin-top:6px;color:#efe9da;text-decoration:none;font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:clamp(48px,7.5vw,96px);line-height:1}
+#ic-top .ic-logo em{font-style:italic;font-weight:400;background:linear-gradient(180deg,#d84d3e,#a3291f);-webkit-background-clip:text;background-clip:text;color:transparent}
+#ic-top .ic-sub{max-width:760px;margin:6px auto 0;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#9aa0aa;opacity:.8;line-height:1.6}
+#ic-nav{background:#efe9da;box-shadow:inset 0 -1px 0 #1b1e22,inset 0 -4px 0 #efe9da,inset 0 -5px 0 #1b1e22}
+#ic-nav .ic-nav-in{max-width:1260px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;padding:12px 16px 15px}
+#ic-nav a{display:inline-block;font:500 14px/1.4 'Inter',system-ui,sans-serif;color:#1b1e22;text-decoration:none;transition:transform .18s ease,color .18s ease;transform-origin:center bottom}
+#ic-nav a:hover,#ic-nav a:focus-visible,#ic-nav a:active,#ic-nav a.tocco{transform:scale(1.16);color:#a3291f}
+@media (max-width:900px){
+ #ic-top .ic-bar{flex-direction:column;align-items:center;gap:10px}
+ #ic-top .ic-left{align-items:center}
+ #ic-top .ic-right{font-size:12px;gap:12px;flex-wrap:wrap;justify-content:center}
+ #ic-nav .ic-nav-in{justify-content:center;flex-wrap:wrap;gap:6px 16px;padding:10px 12px 13px}
+ #ic-nav a{white-space:nowrap;font-size:13.5px}
+}
+html,body{overflow-x:clip!important;max-width:100%!important;overscroll-behavior-x:none}
+img,video,iframe,table{max-width:100%}
+/* il vecchio link «← Il Contribuente» lascia il posto alla testata comune */
+body > .topnav{display:none!important}

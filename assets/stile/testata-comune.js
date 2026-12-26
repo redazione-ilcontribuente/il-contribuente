@@ -1,0 +1,2 @@
+/* Testata comune de Il Contribuente (Mario, 26/12/2026). Non modificare senza richiesta di Mario. */
+document.querySelectorAll('#ic-nav a').forEach(function(a){a.addEventListener('touchstart',function(){a.classList.add('tocco')},{passive:true});['touchend','touchcancel'].forEach(function(e){a.addEventListener(e,function(){setTimeout(function(){a.classList.remove('tocco')},350)},{passive:true})})});
