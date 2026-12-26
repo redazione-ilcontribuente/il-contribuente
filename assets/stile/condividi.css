@@ -1,0 +1,18 @@
+/* Condividi sotto ogni articolo (Mario, 26/12/2026) */
+.cd-share{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 2px;padding-top:10px;border-top:1px dashed #cdbf9f;clear:both}
+.cd-lbl{font:600 10.5px/1 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#7c1d16;margin-right:4px}
+.cd-b{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;border:1px solid #cdbf9f;background:#fffdf7;color:#1b1e22;cursor:pointer;padding:0;text-decoration:none;transition:transform .15s,background .15s,color .15s;touch-action:manipulation}
+.cd-b svg{width:16px;height:16px}
+.cd-b:hover,.cd-b:active{transform:scale(1.14);color:#fff}
+.cd-wa:hover,.cd-wa:active{background:#25d366;border-color:#25d366}
+.cd-fb:hover,.cd-fb:active{background:#1877f2;border-color:#1877f2}
+.cd-tg:hover,.cd-tg:active{background:#29a9eb;border-color:#29a9eb}
+.cd-x:hover,.cd-x:active{background:#111;border-color:#111}
+.cd-em:hover,.cd-em:active,.cd-ln:hover,.cd-ln:active{background:#a3291f;border-color:#a3291f}
+.cd-nat{background:#a3291f;border-color:#a3291f;color:#fff}
+.cd-ok{font:600 12px/1 'Inter',sans-serif;color:#2e7d32}
+.duel > .cd-share{margin:14px 4px 0}
+@media (max-width:640px){.cd-share{gap:5px}.cd-lbl{flex:0 0 100%;font-size:9.5px;margin:0 0 2px}.cd-b{width:34px;height:34px}.cd-b svg{width:17px;height:17px}}
+
+.cd-pagina-wrap{max-width:900px;margin:28px auto 22px;padding:0 16px}
+.cd-pagina{justify-content:center;border-top:1px dashed #cdbf9f}

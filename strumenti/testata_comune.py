@@ -46,6 +46,8 @@ TESTA = ('<link href="/assets/stile/testata-comune.css" id="ic-top-css" rel="sty
          '<script defer id="ic-top-js" src="/assets/stile/testata-comune.js"></script>')
 
 
+CONDIVIDI = '<link href="/assets/stile/condividi.css" id="condividi-css" rel="stylesheet"/>\n<script defer id="condividi-js" src="/assets/stile/condividi.js"></script>'  # «Condividi» (Mario, 26/12/2026)
+
 PIEDE = ('<!-- piede comune: inizio (Mario, 26/12/2026) -->\n'
          '<div id="ic-foot"><a class="ic-back" href="/">&larr; Torna a Il Contribuente</a></div>\n'
          '<!-- piede comune: fine -->')
@@ -65,6 +67,8 @@ def solo_piede(path):
     s = p.read_text(encoding='utf-8')
     if 'id="ic-foot-css"' not in s and 'id="ic-top-css"' not in s:
         s = s.replace('</head>', '<link href="/assets/stile/testata-comune.css" id="ic-foot-css" rel="stylesheet"/>\n</head>', 1)
+    if 'id="condividi-js"' not in s:
+        s = s.replace('</head>', CONDIVIDI + '\n</head>', 1)
     p.write_text(metti_piede(s), encoding='utf-8')
     print('ok (solo piede)', path)
 
@@ -74,6 +78,8 @@ def applica(path):
     s = p.read_text(encoding='utf-8')
     if 'id="ic-top-css"' not in s:
         s = s.replace('</head>', TESTA + '\n</head>', 1)
+    if 'id="condividi-js"' not in s:
+        s = s.replace('</head>', CONDIVIDI + '\n</head>', 1)
     if '<!-- testata comune: inizio' in s:
         s = re.sub(r'<!-- testata comune: inizio.*?<!-- testata comune: fine -->', lambda m: TESTATA, s, count=1, flags=re.S)
     else:
@@ -90,6 +96,10 @@ if __name__ == '__main__':
         args = TUTTE + sorted(str(x.relative_to(ROOT)) for x in (ROOT / 'guerre').glob('*.html')) \
                + sorted(str(x.relative_to(ROOT)) for x in (ROOT / 'settimana').glob('*.html'))
         solo_piede('petrolioBasilicata/petrolio.html')
+        for x in sorted((ROOT / 'rassegne').glob('*.html')):
+            t = x.read_text(encoding='utf-8')
+            if 'id="condividi-js"' not in t and '</head>' in t:
+                x.write_text(t.replace('</head>', CONDIVIDI + '\n</head>', 1), encoding='utf-8')
     for a in args:
         if a.endswith(ESCLUSE) and '/' not in a or a.startswith(('rassegne/', 'spazioPartner/', 'petrolioBasilicata/')):
             print('saltata', a); continue

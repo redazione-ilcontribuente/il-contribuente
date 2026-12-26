@@ -54,6 +54,9 @@ def blocco_div(s, start):
     raise ValueError('div non chiuso')
 
 
+CONDIVIDI = '<link href="/assets/stile/condividi.css" id="condividi-css" rel="stylesheet"/>\n<script defer id="condividi-js" src="/assets/stile/condividi.js"></script>'
+
+
 def applica(path):
     s = Path(path).read_text(encoding='utf-8')
     fatto = []
@@ -70,6 +73,10 @@ def applica(path):
     else:
         i = s.rfind('</body>')
         s = s[:i] + nuovo_js + '\n' + s[i:]; fatto.append('script')
+
+    # 1b) «Condividi» sotto ogni articolo (Mario, 26/12/2026)
+    if 'id="condividi-js"' not in s:
+        s = s.replace('</head>', CONDIVIDI + '\n</head>', 1); fatto.append('Condividi')
 
     # 2) barra in cima alla testata: social + Avvisami + link
     if 'class="mh-bar"' not in s:
