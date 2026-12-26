@@ -166,6 +166,7 @@ L'indice attuale di Il Contribuente è (aggiornato al 6/12/2026):
 10. Tecnologia
 11. Intelligenza Artificiale
 12. Immigrazione Italia
+13. La buona notizia (dal 26/12/2026, sezione 69: ultima sezione di notizie, subito prima delle dashboard)
 
 Sotto l'indice ci sono le card fisse (`.toc-dashboard-card`), in quest'ordine: Video in evidenza, Cronaca dalle città (video), Dati Immigrazione, Immigrazione in Europa (pagina `immigrazioneEuropa/immigrazione.html`), Sicurezza Pubblica, Petrolio Basilicata (pagina `petrolioBasilicata/petrolio.html`). Dati Immigrazione e Sicurezza Pubblica sono dashboard dentro l'index; Immigrazione in Europa e Petrolio Basilicata sono pagine a sé.
 
@@ -268,7 +269,7 @@ REGOLA VINCOLANTE (Mario, 20/10/2026, aggiornata il 05/12/2026): il box "Da sape
 # 9. IMMAGINI — RICERCA E SELEZIONE AUTONOMA
 
 ## REGOLA PRIORITARIA — SOLO FOTO LIBERE (Mario, 25/10/2026, prevale su tutto il resto della sezione e su ogni altra regola sulle immagini)
-- In TUTTA la rassegna (`index.html`: Confronto con le 3 prospettive, Dall'estero, Italia, Cronaca dalle città, Europa, Mondo, Finanza, Benessere, Tecnologia, IA, Immigrazione Italia) si usano SOLO fotografie libere: pubblico dominio, CC0, CC BY, CC BY-SA, da **Wikimedia Commons**.
+- In TUTTA la rassegna (`index.html`: Confronto con le 3 prospettive, Dall'estero, Italia, Cronaca dalle città, Europa, Mondo, Finanza, Benessere, Tecnologia, IA, Immigrazione Italia, La buona notizia) si usano SOLO fotografie libere: pubblico dominio, CC0, CC BY, CC BY-SA, da **Wikimedia Commons**.
 - VIETATO: og:image dei giornali, foto di agenzie (Ansa, Reuters, AP, AFP, Getty, LaPresse…), licenze NC/ND, "fair use", immagini IA.
 - Inserimento: `src="https://commons.wikimedia.org/wiki/Special:FilePath/<nome file codificato>?width=1280"` con `referrerpolicy="no-referrer"`, una per card, tutte diverse.
 - STATO AL 06/12/2026 (Mario, «sì, fallo»): le parti 1 e 2 scrivono le foto con `Special:FilePath/<nome>?width=1280` e `referrerpolicy="no-referrer"` (riga sopra); ogni mattina la parte 3 lancia `python3 strumenti/foto_dirette.py index.html template.html settimana/fatti.html`, che trasforma OGNI foto nell'indirizzo diretto upload.wikimedia.org con la riserva `onerror` descritta qui sotto. Lo script cambia solo `src` (e aggiunge `onerror`), si può rilanciare, e non va usato sulla pagina Petrolio Basilicata. Non modificarlo.
@@ -300,7 +301,7 @@ Regola vincolante e PRIORITARIA: NON RIPETERE MAI LA STESSA IMMAGINE NELLA STESS
 
 REGOLA VINCOLANTE E PERMANENTE — IMMAGINI TUTTE NUOVE OGNI GIORNO (Mario, 26/11/2026, sostituisce la regola precedente sulla varietà delle immagini nel tempo):
 - FOTO VIETATA (Mario, 15/12/2026: «la vedo da settimane»): `A_NASA_computer_server_farm_-a.jpg` (la sala server della Nasa) non va MAI più usata, in nessuna sezione. Per Tecnologia e IA la foto mostra il protagonista della notizia (azienda, persona, prodotto, sede, Borsa dove è quotata) e non può essere una usata nelle ultime 7 edizioni.
-- A ogni nuova edizione vanno cambiate le immagini di TUTTI gli articoli, nessuno escluso: Primo piano, le 3 prospettive del Confronto, Dall'estero, Italia, Cronaca dalle città, Europa, Mondo, Finanza, Benessere, Tecnologia, IA, Immigrazione Italia.
+- A ogni nuova edizione vanno cambiate le immagini di TUTTI gli articoli, nessuno escluso: Primo piano, le 3 prospettive del Confronto, Dall'estero, Italia, Cronaca dalle città, Europa, Mondo, Finanza, Benessere, Tecnologia, IA, Immigrazione Italia, La buona notizia.
 - Nessuna foto (stesso file di Wikimedia Commons) già usata nelle edizioni dei 7 giorni precedenti.
 - Anche quando la persona, il luogo o l'istituzione è lo stesso (es. Zelensky, Meloni, la Borsa di Milano), usare uno scatto diverso.
 - Controllo obbligatorio con script prima del push: confrontare i nomi file delle foto di oggi con quelli delle edizioni degli ultimi 7 giorni (`rassegne/AAAA-MM-GG.html` e cronologia git di `index.html`). Se anche una sola foto coincide, sostituirla prima di pubblicare. Il nome del file si legge dal link «Foto:» (`https://commons.wikimedia.org/wiki/File:<nome>`), che è uguale con entrambi i formati di `src` (upload.wikimedia.org o Special:FilePath); confrontarlo dopo aver decodificato l'URL e sostituito `_` con spazio.
@@ -385,7 +386,8 @@ Il giornale deve essere pieno ma leggero da produrre (regola «Rassegna leggera�
 - Immigrazione Italia → 2 articoli (parte 1);
 - Dall'estero → 1 notizia con due versioni opposte + 1 articolo normale (parte 2);
 - Finanza, Benessere, Tecnologia → 3 articoli ciascuna (parte 2);
-- Intelligenza Artificiale → 2 articoli (parte 2).
+- Intelligenza Artificiale → 2 articoli (parte 2);
+- La buona notizia → 1 articolo (parte 2, dal 26/12/2026, sezione 69).
 
 Se una sezione ha più articoli, va riportata a questo numero (il primo resta `class="article lead"`). Se non ci sono abbastanza notizie fresche (massimo 12 ore), meglio meno articoli (minimo 1) che una notizia vecchia.
 
@@ -1238,7 +1240,7 @@ Regola vincolante (Mario, 9/10/2026, sostituisce la procedura del 16/9/2026), og
 Il lavoro è diviso in tre attività programmate (aggiornato al 6/12/2026):
 
 1. PARTE 1 (03:00): Primo piano, Confronto, Italia, Cronaca dalle città, Europa, Mondo, Immigrazione Italia, date e `sitemap.xml` (lastmod). Pubblica solo `index.html` e `sitemap.xml`.
-2. PARTE 2 (04:03): Dall'estero, Finanza, Benessere, Tecnologia, IA, ticker, market bar, citazioni, «Cosa succede oggi» (5 voci), badge e fonti, termine del giorno, video. Pubblica solo `index.html`. NON tocca gli approfondimenti fissi.
+2. PARTE 2 (04:03): Dall'estero, Finanza, Benessere, Tecnologia, IA, La buona notizia (sezione 69), ticker, market bar, citazioni, «Cosa succede oggi» (5 voci), badge e fonti, termine del giorno, video. Pubblica solo `index.html`. NON tocca gli approfondimenti fissi.
 3. PARTE 3 (04:30, dall'11/12/2026; aspetta la parte 2): archivio dell'edizione di ieri, controlli (prima pagina integra, sezioni rimaste dal giorno prima, agenda a 5 voci, canonical/robots, nomi del giornale nel JSON-LD, foto esistenti), aggiornamento OGNI MATTINA dei 7 approfondimenti fissi (`SuperPotenze`, `conflittiMondo`, `guerre`, `dazi`, `sanzioni`, `immigrazioneEuropa`, `glossario`: solo testi, dati e date quando c'è una novità; nel glossario 0-5 termini nuovi al giorno), il lunedì «I fatti della settimana», e il report a Mario con le 5 notizie principali.
 
 Il push su GitHub lo fa Claude (consenso esplicito e permanente di Mario). Cloudflare pubblica il sito da solo dopo il push. Prima del push: `git fetch` + rebase; mai `push --force`.
@@ -2026,3 +2028,14 @@ Sezione fissa dell'index, approvata da Mario il 10/11/2026. Posizione: subito do
 - Per ogni versione: la posizione più netta di quella parte, con nomi, ruoli tra parentesi, frasi testuali e fonti di testate diverse. Stesso spazio alle due versioni, nessun giudizio della redazione.
 - Tema diverso dal Primo piano, dal Confronto e tra Italia, Europa e Mondo. Al massimo 3 ricerche per ciascuna delle tre notizie; il tetto della parte 1 è salito da 40 a 46 ricerche (Mario, 07/12/2026) e a 49 con Mondo (15/12/2026).
 - Se non ci sono notizie fresche (massimo 12 ore) per i 2 articoli normali, meglio meno articoli che una notizia vecchia.
+
+## 69. LA BUONA NOTIZIA — SEZIONE FISSA DI CHIUSURA (Mario, 26/12/2026, regola permanente)
+- Ogni edizione si chiude con UNA notizia buona o curiosa: sezione `<div class="section" id="buona-notizia">`, ultima sezione di notizie, subito prima di `<div class="section" id="dati-immigrazione">`. Nell'indice: `<a class="toc-link" href="#buona-notizia">La buona notizia</a>`, subito dopo la voce «Intelligenza Artificiale». Struttura identica a template.html: section-head con `<span class="section-tag tag-benessere">Buona notizia</span>` e h2.section-title, context-box «Da sapere per capire» (1-2 frasi, se serve), poi `<div class="articles">` con UN SOLO `<div class="article lead" id="buona-notizia-1">`: foto, `<h3>` (max 15 parole), `<p class="body">`, `<div class="body-extra">` con 2-3 paragrafi, blocco `.source` con fonti, foto ed «Edizione GG/MM/AAAA», pulsante «Continua a leggere». 100-150 parole. Nessun CSS nuovo: usa le classi esistenti. Non va sulla Mappa delle notizie (niente data-map-*).
+- COSA: una scoperta scientifica, una cura o un intervento riuscito, un salvataggio, un record, una buona notizia sull'ambiente o sugli animali, un'iniziativa di solidarietà, una curiosità vera e verificata. Alternare: un giorno Italia, il giorno dopo estero.
+- FRESCHEZZA: fatti delle ultime 48 ore (data verificata sulla fonte), mai già usati nelle edizioni precedenti (controllare `rassegne/`).
+- FONTI: almeno 2 testate diverse quando possibile, almeno 1 tra agenzie e grandi testate del bacino (sezione 43: Ansa, Agi, Adnkronos, Reuters, Ap, Afp, Bbc, Il Post, Focus, Le Scienze, Nature, Science, Guardian…). Fatti e citazioni attribuiti («riporta l'Ansa», «secondo…»).
+- MAI: gossip, notizie su vip senza un fatto vero, pubblicità mascherata o comunicati di aziende e prodotti, «cure miracolose» o studi non confermati presentati come certi, nomi o foto di minori, notizie con indagati o polemiche aperte sullo stesso fatto, animali in pericolo presentati come buona notizia.
+- STILE: lo stesso del resto del giornale, professionale e semplice; tono leggero ma serio; niente esclamazioni, niente «miracolo», niente aggettivi della redazione («commovente», «straordinario»): le emozioni stanno solo nelle citazioni attribuite.
+- FOTO: solo Wikimedia Commons con autore e licenza (sezione 9), inerente (il luogo, l'animale, l'oggetto o la persona della notizia); se non esiste, una foto illustrativa generica coerente («foto d'archivio illustrativa»), mai doppioni in pagina.
+- CHI: la scrive la PARTE 2 (al massimo 3 ricerche). La PARTE 3 controlla ogni mattina che ci sia, che sia di oggi e diversa da ieri; se manca o è del giorno prima la rifà lei con le stesse regole.
+
