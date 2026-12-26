@@ -2373,7 +2373,9 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 .toc-inner{display:none!important}
 /* card dei prezzi piccole che scorrono da sole, su ogni dispositivo */
 .mb-wrap{position:relative;max-width:100%}
-.mb-scroller{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:0 46px}
+.mb-scroller{overflow:hidden;padding:0 46px;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+.mb-scroller .market-bar-inner{will-change:transform}
+.mb-scroller img{-webkit-user-drag:none}
 .mb-scroller::-webkit-scrollbar{display:none}
 .mb-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:34px;height:34px;border-radius:50%;border:1px solid #d6ab4a;background:rgba(20,23,27,.92);color:#f4d27a;font:700 18px/1 'Inter',sans-serif;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45);transition:background .15s,transform .15s}
 .mb-arrow:hover,.mb-arrow:active{background:#a97a1f;color:#14171b;transform:translateY(-50%) scale(1.08)}
@@ -2395,7 +2397,7 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 .week-card-desc{font-size:12px!important}
 .week-card-btn{height:26px!important;padding:0 12px!important;font-size:10.5px!important;width:auto!important}
 @media (max-width:640px){.week-card{gap:4px 10px!important;border-radius:12px!important;padding:8px 12px!important}.week-card-desc{display:none!important}.week-card-title{font-size:14px!important}}
-.market-bar{position:relative!important}
+.market-bar{position:relative!important;overflow:hidden!important}
 .sez-nav{background:#efe9da;box-shadow:inset 0 -1px 0 #1b1e22,inset 0 -4px 0 #efe9da,inset 0 -5px 0 #1b1e22}
 .sez-nav-in{max-width:1260px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;padding:12px 16px 15px}
 .sez-nav a{font:500 14px/1.4 'Inter',sans-serif;color:#1b1e22;text-decoration:none}
@@ -3347,16 +3349,23 @@ var wrap=D.createElement('div');wrap.className='mb-wrap';wrap.innerHTML='<button
 r.parentNode.insertBefore(wrap,r);var sc=$('.mb-scroller',wrap);sc.appendChild(r);
 $$('.market-card',r).forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');k.setAttribute('tabindex','-1');k.classList.add('clone');r.appendChild(k);});
 var b=$('.market-card-bitcoin:not(.clone)',r),bc=$('.market-card-bitcoin.clone',r);
-if(b&&bc&&W.MutationObserver)new MutationObserver(function(){bc.innerHTML=b.innerHTML;}).observe(b,{subtree:true,childList:true,characterData:true});
-var ferma=false,t=null,rid=W.matchMedia&&W.matchMedia('(prefers-reduced-motion: reduce)').matches,pos=0;
-function pausa(ms){ferma=true;clearTimeout(t);t=setTimeout(function(){ferma=false;},ms||3000);}
-function giro(){var m=r.scrollWidth/2;if(sc.scrollLeft>=m)sc.scrollLeft-=m;}
-function passo(){if(!ferma&&!rid&&!D.hidden){pos+=0.5;if(pos>=1){sc.scrollLeft+=Math.floor(pos);pos-=Math.floor(pos);giro();}}requestAnimationFrame(passo);}
-requestAnimationFrame(passo);
-sc.addEventListener('mouseenter',function(){ferma=true;clearTimeout(t);});sc.addEventListener('mouseleave',function(){pausa(800);});
-['touchstart','wheel','pointerdown'].forEach(function(e){sc.addEventListener(e,function(){pausa(3500);},{passive:true});});
-sc.addEventListener('scroll',giro,{passive:true});
-function sposta(d){pausa(4000);if(d<0&&sc.scrollLeft<200)sc.scrollLeft+=r.scrollWidth/2;sc.scrollBy({left:d*Math.max(180,sc.clientWidth*0.6),behavior:'smooth'});}
+if(b&&bc&&W.MutationObserver)new MutationObserver(function(){$$('.market-card-bitcoin.clone',r).forEach(function(x){x.innerHTML=b.innerHTML;});}).observe(b,{subtree:true,childList:true,characterData:true});
+/* Movimento continuo senza fine (Mario, 26/12/2026: «devono muoversi sempre e su tutti i dispositivi»):
+   niente scorrimento nativo, la fila si sposta con transform e ricomincia da sola; trascinamento col dito/mouse e frecce. */
+var off=0,vel=0,trasc=false,x0=0,o0=0,mosso=0,ripresa=0,ultX=0,ultT=0,metà=0;
+function misura(){var o=$('.market-card:not(.clone)',r),k=$('.market-card.clone',r);metà=(o&&k)?(k.offsetLeft-o.offsetLeft):r.scrollWidth/2;var g=0;while(metà>0&&r.scrollWidth-metà<sc.clientWidth+40&&g<6){g++;$$('.market-card:not(.clone)',r).forEach(function(c){var x=c.cloneNode(true);x.setAttribute('aria-hidden','true');x.setAttribute('tabindex','-1');x.classList.add('clone','clone-extra');r.appendChild(x);});}}
+function giro(){if(metà>0){off=((off%metà)+metà)%metà;}r.style.transform='translate3d('+(-off)+'px,0,0)';}
+function passo(now){if(!metà)misura();if(!trasc){if(Math.abs(vel)>0.05){off+=vel;vel*=0.94;}else if(!D.hidden&&now>ripresa){off+=0.5;}}giro();requestAnimationFrame(passo);}
+requestAnimationFrame(passo);W.addEventListener('resize',function(){misura();giro();});W.addEventListener('load',function(){misura();});
+sc.addEventListener('pointerdown',function(e){trasc=true;mosso=0;vel=0;x0=ultX=e.clientX;ultT=performance.now();o0=off;},{passive:true});
+W.addEventListener('pointermove',function(e){if(!trasc)return;var dx=e.clientX-x0;mosso=Math.max(mosso,Math.abs(dx));off=o0-dx;var n=performance.now();if(n>ultT){vel=-(e.clientX-ultX)/Math.max(1,(n-ultT)/16);}ultX=e.clientX;ultT=n;},{passive:true});
+function lascia(){if(!trasc)return;trasc=false;if(Math.abs(vel)>40)vel=vel>0?40:-40;ripresa=performance.now()+1500;}
+W.addEventListener('pointerup',lascia);W.addEventListener('pointercancel',lascia);
+sc.addEventListener('click',function(e){if(mosso>6){e.preventDefault();e.stopPropagation();}},true);
+sc.addEventListener('dragstart',function(e){e.preventDefault();});
+sc.addEventListener('wheel',function(e){var d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:0;if(d){e.preventDefault();off+=d;ripresa=performance.now()+1500;}},{passive:false});
+function sposta(d){vel=0;var target=off+d*Math.max(160,sc.clientWidth*0.6),start=off,t0=performance.now();ripresa=t0+1800;trasc=true;
+(function anim(n){var k=Math.min(1,(n-t0)/350);k=1-Math.pow(1-k,3);off=start+(target-start)*k;giro();if(k<1)requestAnimationFrame(anim);else{trasc=false;}})(t0);}
 $('.mb-prev',wrap).addEventListener('click',function(){sposta(-1);});$('.mb-next',wrap).addEventListener('click',function(){sposta(1);});
 })();
 

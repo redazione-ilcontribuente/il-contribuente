@@ -30,16 +30,23 @@ var wrap=D.createElement('div');wrap.className='mb-wrap';wrap.innerHTML='<button
 r.parentNode.insertBefore(wrap,r);var sc=$('.mb-scroller',wrap);sc.appendChild(r);
 $$('.market-card',r).forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');k.setAttribute('tabindex','-1');k.classList.add('clone');r.appendChild(k);});
 var b=$('.market-card-bitcoin:not(.clone)',r),bc=$('.market-card-bitcoin.clone',r);
-if(b&&bc&&W.MutationObserver)new MutationObserver(function(){bc.innerHTML=b.innerHTML;}).observe(b,{subtree:true,childList:true,characterData:true});
-var ferma=false,t=null,rid=W.matchMedia&&W.matchMedia('(prefers-reduced-motion: reduce)').matches,pos=0;
-function pausa(ms){ferma=true;clearTimeout(t);t=setTimeout(function(){ferma=false;},ms||3000);}
-function giro(){var m=r.scrollWidth/2;if(sc.scrollLeft>=m)sc.scrollLeft-=m;}
-function passo(){if(!ferma&&!rid&&!D.hidden){pos+=0.5;if(pos>=1){sc.scrollLeft+=Math.floor(pos);pos-=Math.floor(pos);giro();}}requestAnimationFrame(passo);}
-requestAnimationFrame(passo);
-sc.addEventListener('mouseenter',function(){ferma=true;clearTimeout(t);});sc.addEventListener('mouseleave',function(){pausa(800);});
-['touchstart','wheel','pointerdown'].forEach(function(e){sc.addEventListener(e,function(){pausa(3500);},{passive:true});});
-sc.addEventListener('scroll',giro,{passive:true});
-function sposta(d){pausa(4000);if(d<0&&sc.scrollLeft<200)sc.scrollLeft+=r.scrollWidth/2;sc.scrollBy({left:d*Math.max(180,sc.clientWidth*0.6),behavior:'smooth'});}
+if(b&&bc&&W.MutationObserver)new MutationObserver(function(){$$('.market-card-bitcoin.clone',r).forEach(function(x){x.innerHTML=b.innerHTML;});}).observe(b,{subtree:true,childList:true,characterData:true});
+/* Movimento continuo senza fine (Mario, 26/12/2026: «devono muoversi sempre e su tutti i dispositivi»):
+   niente scorrimento nativo, la fila si sposta con transform e ricomincia da sola; trascinamento col dito/mouse e frecce. */
+var off=0,vel=0,trasc=false,x0=0,o0=0,mosso=0,ripresa=0,ultX=0,ultT=0,metà=0;
+function misura(){var o=$('.market-card:not(.clone)',r),k=$('.market-card.clone',r);metà=(o&&k)?(k.offsetLeft-o.offsetLeft):r.scrollWidth/2;var g=0;while(metà>0&&r.scrollWidth-metà<sc.clientWidth+40&&g<6){g++;$$('.market-card:not(.clone)',r).forEach(function(c){var x=c.cloneNode(true);x.setAttribute('aria-hidden','true');x.setAttribute('tabindex','-1');x.classList.add('clone','clone-extra');r.appendChild(x);});}}
+function giro(){if(metà>0){off=((off%metà)+metà)%metà;}r.style.transform='translate3d('+(-off)+'px,0,0)';}
+function passo(now){if(!metà)misura();if(!trasc){if(Math.abs(vel)>0.05){off+=vel;vel*=0.94;}else if(!D.hidden&&now>ripresa){off+=0.5;}}giro();requestAnimationFrame(passo);}
+requestAnimationFrame(passo);W.addEventListener('resize',function(){misura();giro();});W.addEventListener('load',function(){misura();});
+sc.addEventListener('pointerdown',function(e){trasc=true;mosso=0;vel=0;x0=ultX=e.clientX;ultT=performance.now();o0=off;},{passive:true});
+W.addEventListener('pointermove',function(e){if(!trasc)return;var dx=e.clientX-x0;mosso=Math.max(mosso,Math.abs(dx));off=o0-dx;var n=performance.now();if(n>ultT){vel=-(e.clientX-ultX)/Math.max(1,(n-ultT)/16);}ultX=e.clientX;ultT=n;},{passive:true});
+function lascia(){if(!trasc)return;trasc=false;if(Math.abs(vel)>40)vel=vel>0?40:-40;ripresa=performance.now()+1500;}
+W.addEventListener('pointerup',lascia);W.addEventListener('pointercancel',lascia);
+sc.addEventListener('click',function(e){if(mosso>6){e.preventDefault();e.stopPropagation();}},true);
+sc.addEventListener('dragstart',function(e){e.preventDefault();});
+sc.addEventListener('wheel',function(e){var d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:0;if(d){e.preventDefault();off+=d;ripresa=performance.now()+1500;}},{passive:false});
+function sposta(d){vel=0;var target=off+d*Math.max(160,sc.clientWidth*0.6),start=off,t0=performance.now();ripresa=t0+1800;trasc=true;
+(function anim(n){var k=Math.min(1,(n-t0)/350);k=1-Math.pow(1-k,3);off=start+(target-start)*k;giro();if(k<1)requestAnimationFrame(anim);else{trasc=false;}})(t0);}
 $('.mb-prev',wrap).addEventListener('click',function(){sposta(-1);});$('.mb-next',wrap).addEventListener('click',function(){sposta(1);});
 })();
 
