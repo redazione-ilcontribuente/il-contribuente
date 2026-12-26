@@ -269,3 +269,19 @@ img,video,iframe,table{max-width:100%}
  .sez-nav-in{justify-content:center;flex-wrap:wrap;gap:6px 16px;padding:10px 12px 13px}
  .sez-nav a{white-space:nowrap;font-size:13.5px}
 }
+
+/* Mappa a schermo intero: uscita sempre visibile (Mario, 26/12/2026) */
+.geo3d-overlay{width:100vw;max-width:100vw;touch-action:none}
+.geo3d-back{position:absolute;z-index:6;left:18px;top:18px;padding:10px 16px;border:1px solid #c9a24a;border-radius:7px;background:#a3291f;color:#fff;font:600 13px/1.2 'Inter',system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.45);touch-action:manipulation}
+.geo3d-back:hover,.geo3d-back:active{background:#7c1d16}
+.geo3d-close{width:46px!important;height:46px!important;font-size:24px!important;touch-action:manipulation}
+.geo3d-skip,.geo3d-index-link{touch-action:manipulation}
+.geo3d-top{left:0!important;right:0!important;transform:none!important;margin:0 auto;width:auto!important;max-width:min(92vw,980px);padding:0 64px}
+.geo3d-title,.geo3d-status,.geo3d-kicker{overflow-wrap:anywhere}
+@media(max-width:640px){
+.geo3d-back{left:10px;top:10px;padding:9px 12px;font-size:12px}
+.geo3d-skip{left:10px!important;top:58px!important;bottom:auto!important}
+.geo3d-close{right:10px!important;top:10px!important}
+.geo3d-top{top:104px!important;padding:0 12px;max-width:100vw}
+}
+@media(orientation:landscape) and (max-height:520px){.geo3d-skip{top:auto!important;bottom:8px!important}.geo3d-top{top:8px!important;padding:0 200px}}
