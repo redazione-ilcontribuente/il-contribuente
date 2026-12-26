@@ -46,6 +46,29 @@ TESTA = ('<link href="/assets/stile/testata-comune.css" id="ic-top-css" rel="sty
          '<script defer id="ic-top-js" src="/assets/stile/testata-comune.js"></script>')
 
 
+PIEDE = ('<!-- piede comune: inizio (Mario, 26/12/2026) -->\n'
+         '<div id="ic-foot"><a class="ic-back" href="/">&larr; Torna a Il Contribuente</a></div>\n'
+         '<!-- piede comune: fine -->')
+
+
+def metti_piede(s):
+    """Pulsante «Torna a Il Contribuente» in fondo alla pagina, subito prima di </body>."""
+    if '<!-- piede comune: inizio' in s:
+        return re.sub(r'<!-- piede comune: inizio.*?<!-- piede comune: fine -->', lambda m: PIEDE, s, count=1, flags=re.S)
+    i = s.rfind('</body>')
+    return s[:i] + PIEDE + '\n' + s[i:]
+
+
+def solo_piede(path):
+    """Solo il pulsante in fondo (Petrolio Basilicata: niente testata, Mario 26/12/2026)."""
+    p = ROOT / path
+    s = p.read_text(encoding='utf-8')
+    if 'id="ic-foot-css"' not in s and 'id="ic-top-css"' not in s:
+        s = s.replace('</head>', '<link href="/assets/stile/testata-comune.css" id="ic-foot-css" rel="stylesheet"/>\n</head>', 1)
+    p.write_text(metti_piede(s), encoding='utf-8')
+    print('ok (solo piede)', path)
+
+
 def applica(path):
     p = ROOT / path
     s = p.read_text(encoding='utf-8')
@@ -56,6 +79,7 @@ def applica(path):
     else:
         m = re.search(r'<body\b[^>]*>', s)
         s = s[:m.end()] + '\n' + TESTATA + s[m.end():]
+    s = metti_piede(s)
     p.write_text(s, encoding='utf-8')
     print('ok', path)
 
@@ -65,6 +89,7 @@ if __name__ == '__main__':
     if args == ['--tutte']:
         args = TUTTE + sorted(str(x.relative_to(ROOT)) for x in (ROOT / 'guerre').glob('*.html')) \
                + sorted(str(x.relative_to(ROOT)) for x in (ROOT / 'settimana').glob('*.html'))
+        solo_piede('petrolioBasilicata/petrolio.html')
     for a in args:
         if a.endswith(ESCLUSE) and '/' not in a or a.startswith(('rassegne/', 'spazioPartner/', 'petrolioBasilicata/')):
             print('saltata', a); continue
