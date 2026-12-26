@@ -2,3 +2,7 @@
 document.querySelectorAll('#ic-nav a').forEach(function(a){a.addEventListener('touchstart',function(){a.classList.add('tocco')},{passive:true});['touchend','touchcancel'].forEach(function(e){a.addEventListener(e,function(){setTimeout(function(){a.classList.remove('tocco')},350)},{passive:true})})});
 /* un solo «Torna a Il Contribuente»: nasconde i doppioni fuori dalla testata (Mario, 26/12/2026) */
 (function(){var t=document.querySelector('#ic-top .ic-back');if(!t)return;document.querySelectorAll('a').forEach(function(a){if(a===t||a.closest('#ic-top')||a.closest('#ic-foot'))return;var x=(a.textContent||'').replace(/\s+/g,' ').trim();if(/^←\s*Torna a Il Contribuente$/.test(x))a.style.display='none';});})();
+/* tabelle leggibili sul telefono: ogni riga diventa una scheda con le etichette delle colonne (Mario, 26/12/2026: «non voglio che ricapiti più») */
+(function(){document.querySelectorAll('table').forEach(function(t){var th=[].slice.call(t.querySelectorAll('thead th'));if(!th.length){var r0=t.querySelector('tr');if(r0&&r0.querySelector('th')&&!r0.querySelector('td'))th=[].slice.call(r0.children);}
+if(th.length<2)return;var nomi=th.map(function(x){return (x.textContent||'').replace(/\s+/g,' ').trim();});t.classList.add('tab-schede');
+t.querySelectorAll('tr').forEach(function(tr){if(tr.querySelector('th')&&!tr.querySelector('td'))return;[].slice.call(tr.children).forEach(function(c,i){if(nomi[i]&&!c.hasAttribute('data-label'))c.setAttribute('data-label',nomi[i]);});});});})();
