@@ -3407,7 +3407,8 @@ $$('.sez-nav a,.partner-card,.ap-item,.toc-dashboard-card').forEach(tocco);
 
 /* mappamondo: se non si carica, lo spazio vuoto sparisce e il titolo resta centrato */
 setTimeout(function(){var g=$('.geo3d-index .geo3d-mini-globe');if(g&&!g.querySelector('canvas'))g.style.display='none';},6000);
-/* Mappa delle notizie a schermo intero: pulsante «Torna al giornale», tasto Indietro del telefono e niente zoom che blocca (Mario, 26/12/2026) */
+/* Mappa delle notizie a schermo intero: pulsante «Torna al giornale», tasto Indietro del telefono e niente zoom che blocca (Mario, 26/12/2026).
+   ATTENZIONE: chiudendo la mappa NON usare history.back(): annulla lo scorrimento verso la notizia cliccata (bug del 26/12/2026). */
 (function(){var ov=$('#geo3dOverlay');if(!ov||$('.geo3d-back',ov))return;
 var bk=D.createElement('button');bk.type='button';bk.className='geo3d-back';bk.innerHTML='&larr; Torna al giornale';ov.appendChild(bk);
 var meta=$('meta[name="viewport"]'),orig=meta?meta.getAttribute('content'):'',aperto=false;
@@ -3415,9 +3416,9 @@ function chiudi(){var c=$('#geo3dClose');if(c)c.click();}
 bk.addEventListener('click',chiudi);
 new MutationObserver(function(){var o=ov.classList.contains('is-open');
 if(o&&!aperto){aperto=true;if(meta)meta.setAttribute('content','width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no');try{history.pushState({geo3d:1},'');}catch(e){}}
-else if(!o&&aperto){aperto=false;if(meta)meta.setAttribute('content',orig);try{if(history.state&&history.state.geo3d){history.scrollRestoration='manual';history.back();}}catch(e){}}
+else if(!o&&aperto){aperto=false;if(meta)meta.setAttribute('content',orig);try{if(history.state&&history.state.geo3d){history.replaceState(null,'',location.href);}}catch(e){}}
 }).observe(ov,{attributes:true,attributeFilter:['class']});
-W.addEventListener('popstate',function(){if(aperto)chiudi();setTimeout(function(){try{history.scrollRestoration='auto';}catch(e){}},300);});
+W.addEventListener('popstate',function(){if(aperto)chiudi();});
 })();
 })();
 </script>
