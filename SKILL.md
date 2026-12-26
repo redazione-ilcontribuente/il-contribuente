@@ -1915,7 +1915,7 @@ Regola vincolante, permanente e IMPERATIVA dal 27/10/2026, con priorità su ogni
 Mario ha raggiunto il 78% del limite settimanale: le due attività notturne restano, ma più leggere. Questa sezione prevale sulle sezioni 11 (numero di articoli) e 42 (approfondimenti ogni giorno) e sulla regola «stesso numero di articoli del giorno prima».
 - Numero di articoli: vedi sezione 11 (aggiornata al 6/12/2026). Il CSS gestisce da solo il layout a 3 e a 2.
 - Niente subagenti: ogni attività lavora da sola, in sequenza.
-- Tetto di ricerche: al massimo 49 WebSearch per la parte 1 (dal 15/12/2026) e 44 per la parte 2 (dal 09/12/2026), come nelle istruzioni delle attività.
+- Tetto di ricerche: al massimo 49 WebSearch per la parte 1 (dal 15/12/2026) e 46 per la parte 2 (dal 26/12/2026: 44 + 2 per «La buona notizia»), come nelle istruzioni delle attività.
 - Approfondimenti fissi (SuperPotenze, sanzioni, immigrazioneEuropa, guerre, glossario, dazi, conflittiMondo): li aggiorna OGNI MATTINA SOLO la parte 3 (Mario, 06/12/2026). La parte 2 non li tocca, nemmeno il lunedì.
 - Lettura economica: di SKILL.md leggere le sezioni utili al lavoro (7-15, 29-37, 47, 54-58), non tutto il file; di index.html estrarre solo le sezioni da rifare con script, senza leggerlo per intero.
 - Controllo finale: uno screenshot desktop e uno mobile della pagina, non uno per sezione.
@@ -2037,5 +2037,5 @@ Sezione fissa dell'index, approvata da Mario il 10/11/2026. Posizione: subito do
 - MAI: gossip, notizie su vip senza un fatto vero, pubblicità mascherata o comunicati di aziende e prodotti, «cure miracolose» o studi non confermati presentati come certi, nomi o foto di minori, notizie con indagati o polemiche aperte sullo stesso fatto, animali in pericolo presentati come buona notizia.
 - STILE: lo stesso del resto del giornale, professionale e semplice; tono leggero ma serio; niente esclamazioni, niente «miracolo», niente aggettivi della redazione («commovente», «straordinario»): le emozioni stanno solo nelle citazioni attribuite.
 - FOTO: solo Wikimedia Commons con autore e licenza (sezione 9), inerente (il luogo, l'animale, l'oggetto o la persona della notizia); se non esiste, una foto illustrativa generica coerente («foto d'archivio illustrativa»), mai doppioni in pagina.
-- CHI: la scrive la PARTE 2 (al massimo 3 ricerche). La PARTE 3 controlla ogni mattina che ci sia, che sia di oggi e diversa da ieri; se manca o è del giorno prima la rifà lei con le stesse regole.
+- CHI: la scrive la PARTE 2 (al massimo 3 ricerche, comprese nel tetto di 46; non va nel report). La PARTE 3 controlla ogni mattina che ci sia, che sia di oggi e diversa da ieri; se manca o è del giorno prima la rifà lei con le stesse regole.
 
