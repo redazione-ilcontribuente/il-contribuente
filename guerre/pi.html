@@ -846,6 +846,16 @@ footer{
 <script defer id="ic-top-js" src="/assets/stile/testata-comune.js"></script>
 <link href="/assets/stile/condividi.css" id="condividi-css" rel="stylesheet"/>
 <script defer id="condividi-js" src="/assets/stile/condividi.js"></script>
+<style id="gaza-card-lunga">
+/* Gaza: le card non si allungano a vuoto; la card lunga dei bilanci va a tutta riga e si apre con un pulsante (Mario, 26/12/2026) */
+.humanitarian-grid{align-items:start}
+.humanitarian-card.card-lunga{grid-column:1/-1;position:relative;max-height:330px;overflow:hidden;font-size:.95em;line-height:1.6}
+.humanitarian-card.card-lunga.aperta{max-height:none}
+.humanitarian-card.card-lunga:not(.aperta)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(255,253,247,0),#fffdf7 75%)}
+.card-lunga-btn{display:block;margin:10px auto 0;padding:8px 18px;border:1px solid #a3291f;border-radius:999px;background:#fff;color:#a3291f;font:600 13px/1.2 Inter,system-ui,sans-serif;cursor:pointer}
+.card-lunga-btn:hover{background:#a3291f;color:#fff}
+</style>
+<style id="spezza-paragrafi">/* paragrafi brevi negli approfondimenti (Mario, 26/12/2026) */p.pz{margin:0 0 .8em}p.pz:last-child{margin-bottom:0}</style>
 </head>
 
 <body>
@@ -928,26 +938,22 @@ per i dati della guerra in corso verificare sempre gli ultimi report ONU/OCHA
 
   <p>
 
-```
 La questione del genocidio è diventata uno dei principali nodi
 giuridici e politici della guerra. La Commissione d'inchiesta
 internazionale indipendente delle Nazioni Unite ha concluso,
 nel settembre 2025, che <strong>Israele ha commesso genocidio
 contro i palestinesi nella Striscia di Gaza</strong>, individuando
 quattro atti previsti dalla Convenzione sul genocidio.
-```
 
   </p>
 
   <p>
 
-```
 Nel 2026 la Commissione ha ribadito le proprie conclusioni,
 parlando di prosecuzione del genocidio e di altri crimini
 internazionali. Si tratta di una conclusione di un organismo
 ONU indipendente, distinta dalla sentenza definitiva della
 Corte internazionale di giustizia.
-```
 
   </p>
 
@@ -986,7 +992,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   Dopo la Prima guerra mondiale la Palestina passa sotto mandato
   britannico. Nel frattempo cresce il movimento sionista,
@@ -1001,7 +1006,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   e dell'Olocausto. Crescono contemporaneamente le tensioni
   tra comunità ebraica e araba.
 </p>
-```
 
   </div>
 
@@ -1019,7 +1023,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   Nel 1947 l'Assemblea generale dell'ONU approva il piano
   di partizione della Palestina mandataria in uno Stato
@@ -1038,13 +1041,11 @@ le guerre precedenti e infine il 7 ottobre 2023.
   La guerra provoca la fuga e l'espulsione di una parte
   enorme della popolazione palestinese.
 </p>
-```
 
   </div>
 
   <div class="era-numbers">
 
-```
 <div class="era-numbers-label">
   La Nakba
 </div>
@@ -1054,7 +1055,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   a lasciare le proprie case o divennero profughi durante
   la guerra del 1948.
 </p>
-```
 
   </div>
 
@@ -1072,7 +1072,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   Dopo la guerra Israele controlla un territorio maggiore
   rispetto a quello previsto dal piano ONU del 1947.
@@ -1091,7 +1090,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   uno Stato palestinese diventano due dei problemi centrali
   del conflitto.
 </p>
-```
 
   </div>
 
@@ -1109,7 +1107,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   Nel giugno 1967 Israele sconfigge Egitto, Giordania e Siria
   e conquista la Cisgiordania, Gerusalemme Est, la Striscia
@@ -1128,7 +1125,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   illegali dal diritto internazionale dalla maggior parte
   degli organismi internazionali.
 </p>
-```
 
   </div>
 
@@ -1146,7 +1142,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   Nel 1987 esplode la prima Intifada palestinese contro
   l'occupazione israeliana. La protesta comprende scioperi,
@@ -1159,7 +1154,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   armata e che nel corso degli anni diventerà uno dei
   principali attori del conflitto.
 </p>
-```
 
   </div>
 
@@ -1177,7 +1171,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   Gli accordi di Oslo del 1993 portano al reciproco
   riconoscimento tra Israele e Organizzazione per la
@@ -1197,7 +1190,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   e l'aumento delle violenze indeboliscono ulteriormente
   il processo.
 </p>
-```
 
   </div>
 
@@ -1215,7 +1207,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   Il fallimento dei negoziati e la visita di Ariel Sharon
   alla Spianata delle Moschee nel 2000 contribuiscono
@@ -1228,13 +1219,11 @@ le guerre precedenti e infine il 7 ottobre 2023.
   incursioni nei territori palestinesi e un numero elevatissimo
   di vittime da entrambe le parti.
 </p>
-```
 
   </div>
 
   <div class="era-numbers">
 
-```
 <div class="era-numbers-label">
   Bilancio
 </div>
@@ -1244,7 +1233,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   2005 furono uccisi circa <strong>3.179 palestinesi</strong>
   e circa <strong>1.010 israeliani</strong>.
 </p>
-```
 
   </div>
 
@@ -1262,7 +1250,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   Nel 2005 Israele ritira permanentemente le proprie forze
   e gli insediamenti dalla Striscia di Gaza.
@@ -1283,7 +1270,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   Seguono grandi escalation militari nel 2008-09, 2012,
   2014 e 2021.
 </p>
-```
 
   </div>
 
@@ -1301,7 +1287,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   Il 7 ottobre 2023 Hamas e altri gruppi armati palestinesi
   attaccano il territorio israeliano. Vengono uccise circa
@@ -1319,7 +1304,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   Israele dichiara guerra ad Hamas e avvia una vasta
   operazione militare nella Striscia di Gaza.
 </p>
-```
 
   </div>
 
@@ -1337,7 +1321,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
 
   <div class="era-body">
 
-```
 <p>
   L'offensiva israeliana produce una distruzione senza
   precedenti nella Striscia di Gaza, con enormi perdite
@@ -1359,7 +1342,6 @@ le guerre precedenti e infine il 7 ottobre 2023.
   distruzione su vasta scala, sfollamento e gravi restrizioni
   all'accesso a cibo, acqua, cure e beni essenziali.
 </p>
-```
 
   </div>
 
@@ -1395,7 +1377,6 @@ e gli obiettivi dei due principali schieramenti.
 
   <ul>
 
-```
 <li>
   La perdita delle case e della terra nel 1948 rappresenta
   il nucleo della memoria nazionale palestinese.
@@ -1425,7 +1406,6 @@ e gli obiettivi dei due principali schieramenti.
   La popolazione palestinese rivendica autodeterminazione,
   sovranità e un proprio Stato.
 </li>
-```
 
   </ul>
 
@@ -1443,7 +1423,6 @@ e gli obiettivi dei due principali schieramenti.
 
   <ul>
 
-```
 <li>
   La storia ebraica è segnata da secoli di persecuzioni,
   culminate nell'Olocausto.
@@ -1472,7 +1451,6 @@ e gli obiettivi dei due principali schieramenti.
 <li>
   Il governo israeliano respinge l'accusa di genocidio.
 </li>
-```
 
   </ul>
 
@@ -1622,11 +1600,9 @@ Campagna militare contro Hamas e diritto all'autodifesa.
 
   <p>
 
-```
 La Convenzione ONU del 1948 definisce genocidio determinati
 atti commessi con l'intento di distruggere, in tutto o in parte,
 un gruppo nazionale, etnico, razziale o religioso.
-```
 
   </p>
 
@@ -1636,26 +1612,21 @@ un gruppo nazionale, etnico, razziale o religioso.
 
   <p>
 
-```
 La Commissione d'inchiesta internazionale indipendente delle
 Nazioni Unite ha concluso nel 2025 che Israele ha commesso
 genocidio nella Striscia di Gaza.
-```
 
   </p>
 
   <p>
 
-```
 La Commissione ha individuato quattro categorie di atti
 previste dalla Convenzione sul genocidio:
-```
 
   </p>
 
   <ul>
 
-```
 <li>
   uccisione di membri del gruppo;
 </li>
@@ -1672,7 +1643,6 @@ previste dalla Convenzione sul genocidio:
 <li>
   imposizione di misure intese a impedire le nascite.
 </li>
-```
 
   </ul>
 
@@ -1682,28 +1652,23 @@ previste dalla Convenzione sul genocidio:
 
   <p>
 
-```
 La Commissione d'inchiesta ONU e la Corte internazionale
 di giustizia sono organismi differenti.
-```
 
   </p>
 
   <p>
 
-```
 Nel procedimento promosso dal Sudafrica contro Israele,
 la Corte internazionale di giustizia ha adottato misure
 provvisorie a partire dal gennaio 2024, chiedendo a Israele
 di adottare misure per prevenire atti rientranti nella
 Convenzione sul genocidio e proteggere i palestinesi di Gaza.
-```
 
   </p>
 
   <p>
 
-```
 <strong>
   Questo non equivale a una sentenza definitiva che abbia
   già stabilito la responsabilità di Israele per genocidio.
@@ -1711,7 +1676,6 @@ Convenzione sul genocidio e proteggere i palestinesi di Gaza.
 
 Il procedimento davanti alla Corte riguarda proprio
 l'accertamento giuridico delle violazioni della Convenzione.
-```
 
   </p>
 
@@ -1721,13 +1685,11 @@ l'accertamento giuridico delle violazioni della Convenzione.
 
   <p>
 
-```
 Israele respinge l'accusa di genocidio e sostiene che le
 proprie operazioni siano dirette contro Hamas e altri gruppi
 armati, non contro la popolazione palestinese in quanto tale.
 Il governo israeliano contesta inoltre le ricostruzioni che
 attribuiscono alle operazioni un intento genocidario.
-```
 
   </p>
 
@@ -1781,18 +1743,15 @@ attribuiscono alle operazioni un intento genocidario.
 
   <p>
 
-```
 Secondo l'ultimo rapporto OCHA disponibile al 28 agosto 2026,
 la situazione umanitaria nella Striscia rimane critica.
 La popolazione continua a vivere tra distruzione, sfollamento,
 carenza di servizi essenziali e restrizioni all'accesso.
-```
 
   </p>
 
   <div class="humanitarian-grid">
 
-```
 <div class="humanitarian-card">
 
   <strong>94%</strong>
@@ -1814,35 +1773,32 @@ carenza di servizi essenziali e restrizioni all'accesso.
 </div>
 
 
-<div class="humanitarian-card">
+<div class="humanitarian-card"><strong>1.481</strong>
 
-  <strong>1.481</strong>
-
-  palestinesi risultano uccisi (e 5.254 feriti) secondo il
+  <p class="pz">palestinesi risultano uccisi (e 5.254 feriti) secondo il
   Ministero della Salute di Gaza nell'anno successivo al
   cessate il fuoco del 10 ottobre 2025, nel dato al 10 ottobre
-  2026 ripreso da Al Jazeera. Il bilancio dal 7 ottobre 2023
+  2026 ripreso da Al Jazeera.</p><p class="pz">Il bilancio dal 7 ottobre 2023
   è salito al 15 ottobre a 74.396 morti e 175.449 feriti
-  (Ministero della Salute di Gaza, via Wafa). Al 12 ottobre, secondo
+  (Ministero della Salute di Gaza, via Wafa).</p><p class="pz">Al 12 ottobre, secondo
   lo stesso ministero ripreso da Antiwar.com, i morti dalla
   tregua sono almeno 1.493 (Reuters riporta «almeno 1.400»);
   al 15 ottobre, secondo il bollettino ripreso da Wafa, sono 1.505,
-  con 5.332 feriti e 838 corpi recuperati. Al 18 ottobre il bilancio
+  con 5.332 feriti e 838 corpi recuperati.</p><p class="pz">Al 18 ottobre il bilancio
   dal 7 ottobre 2023 è di 74.475 morti e 175.517 feriti (Ministero
   della Salute di Gaza), salito al 19 ottobre a 74.480 morti e 175.539
   feriti (via Wafa) e al 22 ottobre a 74.498 morti e 175.616 feriti;
   dalla tregua i morti sono 1.538, i feriti 5.498 e i corpi recuperati
   almeno 841 (Ministero della Salute di Gaza, via Wafa); il bollettino
   del 24 ottobre porta il totale a 74.540 morti e 175.678 feriti
-  (Ministero della Salute di Gaza). Al 25 ottobre i morti dal 7 ottobre
+  (Ministero della Salute di Gaza).</p><p class="pz">Al 25 ottobre i morti dal 7 ottobre
   2023 sono 74.544 e i feriti 175.692; dalla tregua almeno 1.551 morti
-  e 5.573 feriti (Ministero della Salute di Gaza, via Al Jazeera). Lo
+  e 5.573 feriti (Ministero della Salute di Gaza, via Al Jazeera).</p><p class="pz">Lo
   stesso giorno un raid israeliano sull'Università islamica di Gaza City
-  uccide tre guardie di sicurezza. Il 26 ottobre un raid su un campo
+  uccide tre guardie di sicurezza.</p><p class="pz">Il 26 ottobre un raid su un campo
   di sfollati a Khan Younis uccide quattro persone, tra cui Jouri
   al-Soufi, sette anni; secondo fonti mediche il totale sale a 74.555
-  morti e 175.727 feriti, con 1.559 morti e 5.608 feriti dalla tregua.
-  Nella notte precedente un incendio, che il ministero dei Lavori
+  morti e 175.727 feriti, con 1.559 morti e 5.608 feriti dalla tregua.</p><p class="pz">Nella notte precedente un incendio, che il ministero dei Lavori
   pubblici di Gaza attribuisce a droni israeliani, distrugge un campo
   allo svincolo di Shujayea e lascia senza riparo oltre 800 persone
   (Al Jazeera). A Hebron, dopo
@@ -1852,17 +1808,17 @@ carenza di servizi essenziali e restrizioni all'accesso.
   riferisce demolizioni a Farsh al-Hawa, il ministero degli Esteri
   palestinese parla di «punizione collettiva» e l'Onu si dice
   «estremamente allarmata» per le restrizioni a movimenti e servizi di
-  base (The Times of Israel, Xinhua, Anadolu). Il 24 ottobre l'esercito
+  base (The Times of Israel, Xinhua, Anadolu).</p><p class="pz">Il 24 ottobre l'esercito
   ordina nella notte lo sgombero di intere zone di Hebron: il sindaco
   Youssef al-Jaabari parla di circa 2.200 sfollati, il ministro della
   Difesa Israel Katz di circa 2.000, e il comune di circa 35 ettari
   distrutti o destinati alla demolizione; in Cisgiordania, sotto chiusura
   totale, i raid toccano almeno 15 località con circa 70 arresti, e
   B'Tselem afferma che le misure possono configurare crimini di guerra
-  (The National Desk, Afp/Taipei Times). Il 25 ottobre l'Autorità
+  (The National Desk, Afp/Taipei Times).</p><p class="pz">Il 25 ottobre l'Autorità
   palestinese conta 2.670 sfollati a Hebron; l'esercito annuncia la
   chiusura della Cisgiordania per i palestinesi nel giorno del voto
-  israeliano del 27 ottobre (The Times of Israel, Haaretz). Il 26
+  israeliano del 27 ottobre (The Times of Israel, Haaretz).</p><p class="pz">Il 26
   ottobre Wafa conta 3.971 sfollati a Hebron, tra cui circa 200 bambini
   sotto i due anni; il Club dei prigionieri palestinesi segnala oltre
   80 arresti. Secondo la tv pubblica Kan, il capo di Stato maggiore
@@ -1872,9 +1828,7 @@ carenza di servizi essenziali e restrizioni all'accesso.
   mascherati aggrediscono una delegazione di diplomatici di Francia,
   Belgio e Polonia; l'Ue chiede «piena responsabilità» e, secondo l'Ocha
   ripreso da Al Jazeera, gli attacchi legati alla raccolta delle olive
-  sono già quasi 200, più dei 185 dell'intera stagione 2025.
-
-</div>
+  sono già quasi 200, più dei 185 dell'intera stagione 2025.</p></div>
 
 
 <div class="humanitarian-card">
@@ -1885,7 +1839,6 @@ carenza di servizi essenziali e restrizioni all'accesso.
   non alimentari.
 
 </div>
-```
 
   </div>
 
@@ -1897,25 +1850,31 @@ carenza di servizi essenziali e restrizioni all'accesso.
   La Cisgiordania: il conflitto che continua fuori da Gaza
 </h2>
 
-<p class="section-lead">
-
-La guerra di Gaza non esaurisce il conflitto israelo-palestinese.
-In Cisgiordania continuano insediamenti, operazioni militari,
-restrizioni alla mobilità, demolizioni e violenza dei coloni.
-Il 12 ottobre 2026 l'Alta corte di giustizia israeliana ha ordinato a ministero della Difesa ed esercito di presentare entro il 23 novembre un calendario per il rientro degli abitanti nei campi profughi di Jenin, Tulkarem e Nur Shams, svuotati dall'operazione «Muro di ferro» del gennaio 2025, pur riconoscendo che oggi non ci sono le condizioni di sicurezza per un ritorno immediato; secondo i dati Onu depositati in giudizio e riportati da The Media Line, oltre 33mila persone non possono ancora tornare a casa. Il ministro della Difesa Israel Katz ha replicato che la presenza dell'esercito nei campi è «permanente» (fonti: The Times of Israel, The Media Line).
-
- Al 31 ottobre il ministero della Salute di Gaza conta 74.594 morti e 175.834 feriti dal 7 ottobre 2023 (via Abna). Il 29 ottobre l'Egitto annuncia l'invio di decine di tonnellate di farina, mentre dalla Striscia arrivano nuove segnalazioni di carenza di pane (Ansa). Il 29 ottobre la Farnesina riferisce che cinque attivisti italiani sono stati fermati in Cisgiordania e chiede il loro rilascio (Ansa).
- Al 7 novembre il ministero della Salute di Gaza conta 74.640 morti dal 7 ottobre 2023, di cui 1.610 dopo il cessate il fuoco di ottobre 2025 (via Apa e Palinfo). In Israele, l'8 novembre il presidente Herzog affida a Gadi Eisenkot l'incarico di formare il nuovo governo (Times of Israel, Al Jazeera).
- Secondo il ministero della Salute di Gaza, citato da Al Jazeera, a fine novembre i palestinesi uccisi dall'inizio del cessate il fuoco sono almeno 1.720. Il 24 novembre un raid israeliano ha ucciso Naim Abu Nahal, capo della sicurezza interna di Hamas; il 29 novembre il gabinetto di sicurezza israeliano ha approvato una prima missione di prova della Forza internazionale di stabilizzazione, circa 200 soldati con il compito dichiarato di disarmare Hamas, che chiede prima un «cessate il fuoco autentico» e la fine del blocco. Tra il 1° e il 2 dicembre una tempesta ha allagato circa 20mila tende degli sfollati, e il 4 dicembre il ministero della Salute ha attivato il piano d'emergenza di massimo livello per la mancanza di carburante negli ospedali. Nella notte del 1° dicembre presunti coloni estremisti hanno attaccato tre luoghi cristiani in Cisgiordania, tra cui la chiesa di Taybeh. Il 6 dicembre Israele ha annunciato di aver ucciso in un raid su Gaza City Nafez Sabih, capo delle Brigate al-Qassam, l'ala militare di Hamas (Al Jazeera, Times of Israel, Jerusalem Post, Ap). Il 10 dicembre in Israele la Knesset ha votato la fiducia al governo di Gadi Eisenkot e Benjamin Netanyahu è passato all'opposizione (Ansa, Al Jazeera). Il primo ministro israeliano Gadi Eisenkot ha ribadito l'impegno a smantellare Hamas entro 18 mesi e ha legato la ricostruzione di Gaza al disarmo del movimento; Hamas lo accusa di «palese disprezzo» per la tregua (The Times of Israel, Ansa). Al 21 dicembre il ministero della Salute di Gaza conta 74.947 palestinesi uccisi dal 7 ottobre 2023, di cui almeno 1.808 dall'inizio del cessate il fuoco (Palestinian Information Center, Wafa). Il 15 dicembre l'Alta rappresentante dell'Ue Kaja Kallas, in visita in Israele e a Ramallah, ha parlato del bisogno urgente di far arrivare aiuti a Gaza; ha detto che elezioni e riforme «peseranno molto» sui futuri aiuti europei all'Autorità nazionale palestinese e si è rammaricata del rinvio del voto (Ansa, Hngn). Il 17 dicembre il patriarca latino di Gerusalemme, cardinale Pierbattista Pizzaballa, è entrato nella Striscia per trascorrere con la comunità cristiana i giorni che precedono il Natale: è la sua sesta visita pastorale a Gaza dall'inizio della guerra (Euronews, Vatican News, Ansa). Il 21 dicembre il ministro degli Esteri francese Jean-Noël Barrot arriva al valico di Kerem Shalom con sette camion di tende e sostiene di essere entrato a Gaza per pochi minuti; il ministero degli Esteri israeliano afferma che non ha mai lasciato il valico e che «non c'era nessun blocco» (Ansa, The Times of Israel). Al 24 dicembre, secondo il ministero della Salute di Gaza, i palestinesi uccisi dall'inizio della tregua sono 1.833 e i feriti 6.583. Lo stesso giorno l'ospedale pediatrico al-Rantisi ha perso anche il secondo generatore principale per la mancanza di olio e filtri, mettendo a rischio incubatrici, terapia intensiva e dialisi dei bambini; un attacco israeliano su una casa del campo profughi di Khan Younis ha ucciso un uomo e sua moglie, mentre l'esercito israeliano afferma di aver colpito un combattente di Hamas (Al Jazeera, Imemc).
-
-
-</p>
+<p class="section-lead">La guerra di Gaza non esaurisce il conflitto israelo-palestinese. In Cisgiordania continuano insediamenti, operazioni militari,
+restrizioni alla mobilità, demolizioni e violenza dei coloni.</p>
+<p class="section-lead">Il 12 ottobre 2026 l'Alta corte di giustizia israeliana ha ordinato a ministero della Difesa ed esercito di presentare entro il 23 novembre un calendario per il rientro degli abitanti nei campi profughi di Jenin, Tulkarem e Nur Shams, svuotati dall'operazione «Muro di ferro» del gennaio 2025, pur riconoscendo che oggi non ci sono le condizioni di sicurezza per un ritorno immediato; secondo i dati Onu depositati in giudizio e riportati da The Media Line, oltre 33mila persone non possono ancora tornare a casa.</p>
+<p class="section-lead">Il ministro della Difesa Israel Katz ha replicato che la presenza dell'esercito nei campi è «permanente» (fonti: The Times of Israel, The Media Line).</p>
+<p class="section-lead">Al 31 ottobre il ministero della Salute di Gaza conta 74.594 morti e 175.834 feriti dal 7 ottobre 2023 (via Abna).</p>
+<p class="section-lead">Il 29 ottobre l'Egitto annuncia l'invio di decine di tonnellate di farina, mentre dalla Striscia arrivano nuove segnalazioni di carenza di pane (Ansa).</p>
+<p class="section-lead">Il 29 ottobre la Farnesina riferisce che cinque attivisti italiani sono stati fermati in Cisgiordania e chiede il loro rilascio (Ansa).</p>
+<p class="section-lead">Al 7 novembre il ministero della Salute di Gaza conta 74.640 morti dal 7 ottobre 2023, di cui 1.610 dopo il cessate il fuoco di ottobre 2025 (via Apa e Palinfo). In Israele, l'8 novembre il presidente Herzog affida a Gadi Eisenkot l'incarico di formare il nuovo governo (Times of Israel, Al Jazeera). Secondo il ministero della Salute di Gaza, citato da Al Jazeera, a fine novembre i palestinesi uccisi dall'inizio del cessate il fuoco sono almeno 1.720.</p>
+<p class="section-lead">Il 24 novembre un raid israeliano ha ucciso Naim Abu Nahal, capo della sicurezza interna di Hamas; il 29 novembre il gabinetto di sicurezza israeliano ha approvato una prima missione di prova della Forza internazionale di stabilizzazione, circa 200 soldati con il compito dichiarato di disarmare Hamas, che chiede prima un «cessate il fuoco autentico» e la fine del blocco.</p>
+<p class="section-lead">Tra il 1° e il 2 dicembre una tempesta ha allagato circa 20mila tende degli sfollati, e il 4 dicembre il ministero della Salute ha attivato il piano d'emergenza di massimo livello per la mancanza di carburante negli ospedali.</p>
+<p class="section-lead">Nella notte del 1° dicembre presunti coloni estremisti hanno attaccato tre luoghi cristiani in Cisgiordania, tra cui la chiesa di Taybeh.</p>
+<p class="section-lead">Il 6 dicembre Israele ha annunciato di aver ucciso in un raid su Gaza City Nafez Sabih, capo delle Brigate al-Qassam, l'ala militare di Hamas (Al Jazeera, Times of Israel, Jerusalem Post, Ap).</p>
+<p class="section-lead">Il 10 dicembre in Israele la Knesset ha votato la fiducia al governo di Gadi Eisenkot e Benjamin Netanyahu è passato all'opposizione (Ansa, Al Jazeera).</p>
+<p class="section-lead">Il primo ministro israeliano Gadi Eisenkot ha ribadito l'impegno a smantellare Hamas entro 18 mesi e ha legato la ricostruzione di Gaza al disarmo del movimento; Hamas lo accusa di «palese disprezzo» per la tregua (The Times of Israel, Ansa).</p>
+<p class="section-lead">Al 21 dicembre il ministero della Salute di Gaza conta 74.947 palestinesi uccisi dal 7 ottobre 2023, di cui almeno 1.808 dall'inizio del cessate il fuoco (Palestinian Information Center, Wafa).</p>
+<p class="section-lead">Il 15 dicembre l'Alta rappresentante dell'Ue Kaja Kallas, in visita in Israele e a Ramallah, ha parlato del bisogno urgente di far arrivare aiuti a Gaza; ha detto che elezioni e riforme «peseranno molto» sui futuri aiuti europei all'Autorità nazionale palestinese e si è rammaricata del rinvio del voto (Ansa, Hngn).</p>
+<p class="section-lead">Il 17 dicembre il patriarca latino di Gerusalemme, cardinale Pierbattista Pizzaballa, è entrato nella Striscia per trascorrere con la comunità cristiana i giorni che precedono il Natale: è la sua sesta visita pastorale a Gaza dall'inizio della guerra (Euronews, Vatican News, Ansa).</p>
+<p class="section-lead">Il 21 dicembre il ministro degli Esteri francese Jean-Noël Barrot arriva al valico di Kerem Shalom con sette camion di tende e sostiene di essere entrato a Gaza per pochi minuti; il ministero degli Esteri israeliano afferma che non ha mai lasciato il valico e che «non c'era nessun blocco» (Ansa, The Times of Israel).</p>
+<p class="section-lead">Al 24 dicembre, secondo il ministero della Salute di Gaza, i palestinesi uccisi dall'inizio della tregua sono 1.833 e i feriti 6.583.</p>
+<p class="section-lead">Lo stesso giorno l'ospedale pediatrico al-Rantisi ha perso anche il secondo generatore principale per la mancanza di olio e filtri, mettendo a rischio incubatrici, terapia intensiva e dialisi dei bambini; un attacco israeliano su una casa del campo profughi di Khan Younis ha ucciso un uomo e sua moglie, mentre l'esercito israeliano afferma di aver colpito un combattente di Hamas (Al Jazeera, Imemc).</p>
 
 <div class="stats-grid">
 
   <div class="stat">
 
-```
 <div class="number">
   79
 </div>
@@ -1925,13 +1884,11 @@ Il 12 ottobre 2026 l'Alta corte di giustizia israeliana ha ordinato a ministero 
   Cisgiordania dall'inizio del 2026, secondo OCHA
   al 28 agosto 2026.
 </div>
-```
 
   </div>
 
   <div class="stat">
 
-```
 <div class="number">
   ~1.870
 </div>
@@ -1940,13 +1897,11 @@ Il 12 ottobre 2026 l'Alta corte di giustizia israeliana ha ordinato a ministero 
   Palestinesi feriti in Cisgiordania nello stesso periodo,
   secondo OCHA.
 </div>
-```
 
   </div>
 
   <div class="stat">
 
-```
 <div class="number">
   24
 </div>
@@ -1956,7 +1911,6 @@ Il 12 ottobre 2026 l'Alta corte di giustizia israeliana ha ordinato a ministero 
   dall'inizio del 2026 in seguito a procedimenti di sfratto
   a Gerusalemme Est, secondo OCHA.
 </div>
-```
 
   </div>
 
@@ -1972,7 +1926,6 @@ Il 12 ottobre 2026 l'Alta corte di giustizia israeliana ha ordinato a ministero 
 
   <div class="view left">
 
-```
 <div class="view-tag">
   Violazioni attribuite a Israele
 </div>
@@ -1996,13 +1949,11 @@ Il 12 ottobre 2026 l'Alta corte di giustizia israeliana ha ordinato a ministero 
   crimini contro l'umanità e genocidio.
 
 </p>
-```
 
   </div>
 
   <div class="view right">
 
-```
 <div class="view-tag">
   Violazioni attribuite a Hamas e altri gruppi armati
 </div>
@@ -2026,7 +1977,6 @@ Il 12 ottobre 2026 l'Alta corte di giustizia israeliana ha ordinato a ministero 
   derivanti dalle azioni dello Stato israeliano.
 
 </p>
-```
 
   </div>
 
@@ -2042,37 +1992,31 @@ Il 12 ottobre 2026 l'Alta corte di giustizia israeliana ha ordinato a ministero 
 
   <p>
 
-```
 <strong>
   Il 7 ottobre 2023 non può essere cancellato dalla storia,
   ma nemmeno può essere utilizzato per cancellare la storia
   precedente.
 </strong>
-```
 
   </p>
 
   <p>
 
-```
 L'attacco di Hamas contro civili israeliani e la presa degli
 ostaggi costituiscono crimini gravissimi. Allo stesso tempo,
 le responsabilità di Israele come Stato, potenza occupante
 e forza militare devono essere valutate secondo le regole
 del diritto internazionale.
-```
 
   </p>
 
   <p>
 
-```
 Il risultato è un conflitto nel quale esistono vittime,
 responsabilità e traumi su entrambi i lati, ma nel quale
 il rapporto di forza militare e il livello di distruzione
 prodotto a Gaza rendono impossibile un'analisi seria basata
 soltanto sulla formula "due parti ugualmente responsabili".
-```
 
   </p>
 
@@ -2166,7 +2110,6 @@ soltanto sulla formula "due parti ugualmente responsabili".
 
   <ul>
 
-```
 <li>
   Corte internazionale di giustizia (ICJ) —
   procedimento <em>South Africa v. Israel</em> sulla Convenzione
@@ -2195,7 +2138,6 @@ soltanto sulla formula "due parti ugualmente responsabili".
   ONU — risoluzioni e documentazione sul conflitto
   israelo-palestinese.
 </li>
-```
 
   </ul>
 
@@ -2216,7 +2158,6 @@ soltanto sulla formula "due parti ugualmente responsabili".
 
   <div class="footer-legal">
 
-```
 <p>
   Pubblicazione indipendente e personale, priva di finalità commerciali.
   Non sono presenti pubblicità, abbonamenti, sponsorizzazioni o
@@ -2252,7 +2193,6 @@ soltanto sulla formula "due parti ugualmente responsabili".
     redazione.ilcontribuente@protonmail.com
   </a>.
 </p>
-```
 
   </div>
 
@@ -2262,5 +2202,8 @@ soltanto sulla formula "due parti ugualmente responsabili".
 <!-- piede comune: inizio (Mario, 26/12/2026) -->
 <div id="ic-foot"><a class="ic-back" href="/">&larr; Torna a Il Contribuente</a></div>
 <!-- piede comune: fine -->
+<script id="gaza-card-lunga-js">
+(function(){document.querySelectorAll('.humanitarian-grid .humanitarian-card').forEach(function(c){if(c.textContent.length<900||c.classList.contains('card-lunga'))return;c.classList.add('card-lunga');var b=document.createElement('button');b.type='button';b.className='card-lunga-btn';b.textContent='Leggi tutti gli aggiornamenti ↓';c.parentNode.insertBefore(b,c.nextSibling);b.style.gridColumn='1/-1';b.addEventListener('click',function(){var o=c.classList.toggle('aperta');b.textContent=o?'Chiudi ↑':'Leggi tutti gli aggiornamenti ↓';if(!o)c.scrollIntoView({block:'nearest'});});});})();
+</script>
 </body>
 </html>

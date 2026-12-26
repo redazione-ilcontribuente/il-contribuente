@@ -15,6 +15,7 @@ petrolioBasilicata/, 404.html, google*.html. Non modificare senza richiesta di M
 """
 import re, sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 ROOT = Path(__file__).resolve().parent.parent
 TUTTE = ['SuperPotenze/superPower.html', 'conflittiMondo/conflitto.html', 'dazi/dazi1.html',
@@ -87,6 +88,13 @@ def applica(path):
         s = s[:m.end()] + '\n' + TESTATA + s[m.end():]
     s = metti_piede(s)
     p.write_text(s, encoding='utf-8')
+    # paragrafi brevi e niente ``` negli approfondimenti (Mario, 26/12/2026)
+    try:
+        import spezza_paragrafi
+        if not path.startswith(('archivio', 'redazione')):
+            spezza_paragrafi.applica(p)
+    except Exception as e:
+        print('paragrafi non divisi in', path, e)
     print('ok', path)
 
 
