@@ -31,3 +31,7 @@ html,body{overflow-x:clip!important;max-width:100%!important;overscroll-behavior
 img,video,iframe,table{max-width:100%}
 /* il vecchio link «← Il Contribuente» lascia il posto alla testata comune */
 body > .topnav{display:none!important}
+
+/* pulsante «Torna a Il Contribuente» in cima a ogni pagina (Mario, 26/12/2026) */
+#ic-top .ic-back{display:inline-block;margin:12px 0 2px;padding:7px 16px;border:1px solid #c9a24a;border-radius:3px;background:#a3291f;color:#fff;font:600 13px/1.2 'Inter',system-ui,sans-serif;letter-spacing:.02em;text-decoration:none;transition:transform .15s,background .15s}
+#ic-top .ic-back:hover,#ic-top .ic-back.tocco{background:#7c1d16;transform:scale(1.06)}

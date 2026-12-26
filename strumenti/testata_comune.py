@@ -38,6 +38,7 @@ TESTATA = ('<!-- testata comune: inizio (Mario, 26/12/2026) -->\n'
            '<div class="ic-riga"><span>Rassegna stampa quotidiana</span></div>'
            '<a aria-label="Il Contribuente, prima pagina" class="ic-logo" href="/"><span aria-hidden="true">✎𝔦𝔩<em> ℭ𝔬𝔫𝔱𝔯𝔦𝔟𝔲𝔢𝔫𝔱𝔢</em></span></a>'
            '<div class="ic-sub">Italia, Europa, geopolitica, immigrazione, mercati e benessere — sintesi multi-fonte, con confronto diretto tra testate diverse sugli stessi fatti, senza etichette politiche.</div>'
+           '<a class="ic-back" href="/">&larr; Torna a Il Contribuente</a>'
            '</div></header>\n<nav aria-label="Sezioni" id="ic-nav"><div class="ic-nav-in">'
            + ''.join(f'<a href="/#{i}">{n}</a>' for i, n in SEZ) +
            '</div></nav>\n<!-- testata comune: fine -->')
