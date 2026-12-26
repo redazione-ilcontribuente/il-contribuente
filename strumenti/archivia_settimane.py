@@ -205,6 +205,14 @@ def esegui(radice="."):
 if __name__ == "__main__":
     radice = sys.argv[1] if len(sys.argv) > 1 else "."
     attuale, nuove, tutte = esegui(radice)
+    # testata comune e pulsanti «Torna a Il Contribuente» anche sulle pagine nuove delle settimane (Mario, 26/12/2026)
+    try:
+        import testata_comune, glob
+        if os.path.abspath(radice) == str(testata_comune.ROOT):
+            for f in sorted(glob.glob(os.path.join(radice, "settimana", "*.html"))):
+                testata_comune.applica(os.path.relpath(f, radice))
+    except Exception as e:
+        print("Testata comune non applicata alle settimane:", e)
     import archivia
     archivia.aggiorna_sitemap(radice, archivia.pota(radice, archivia.edizioni(radice)), datetime.date.today().isoformat())
     print(f"Settimana in pagina: {periodo(attuale, anno=True)}.")
