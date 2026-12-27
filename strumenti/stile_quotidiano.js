@@ -72,10 +72,9 @@ var wd=doc.querySelector('.week-dates');$('.sm-dates',bl3).textContent=wd?wd.tex
 var l=D.createElement('a');l.className='sidebar-mini-link';l.href='/settimana/fatti.html';l.textContent='Leggi la settimana →';bl3.appendChild(l);aggiungi(bl3);carica();}).catch(function(){});}
 function carica(){if(!GRANDE())return;$$('.sm-img img[data-src]').forEach(function(i){var oe=i.getAttribute('data-onerror');if(oe)i.setAttribute('onerror',oe);i.src=i.getAttribute('data-src');i.removeAttribute('data-src');});}
 carica();addEventListener('resize',carica);
-/* la colonna segue la lettura */
+/* la colonna scorre con la pagina; lo Spazio partner in fondo resta fermo (solo CSS, Mario 27/12/2026) */
 if(!$('.sc-in',sc)){var inn=D.createElement('div');inn.className='sc-in';while(sc.firstChild)inn.appendChild(sc.firstChild);sc.appendChild(inn);}
-var g=$('.page-grid');function segui(){if(!GRANDE()||!g){sc.style.transform='';return;}var gr=g.getBoundingClientRect(),max=g.offsetHeight-sc.offsetHeight;sc.style.transform='translateY('+Math.min(Math.max(12-gr.top,0),Math.max(max,0))+'px)';}
-addEventListener('scroll',segui,{passive:true});addEventListener('resize',segui);segui();
+sc.style.transform='';
 })();
 
 /* effetti al tocco su telefono e tablet */

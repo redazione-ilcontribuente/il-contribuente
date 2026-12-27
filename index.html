@@ -2516,10 +2516,11 @@ a.market-card:focus-visible{outline:2px solid #f0d083;outline-offset:3px;}
 .ap-term .ap-kicker{display:block;margin-bottom:6px;color:#1f3a5f}
 .ap-term .ap-go{margin-top:6px}
 @media (max-width:1100px){.ap-term{display:block}.side-col{display:none!important}}
-/* colonna di destra sempre piena: segue la lettura e scorre da sola */
+/* colonna di destra (Mario, 27/12/2026): scorre con la pagina come nei grandi quotidiani; in fondo resta fermo solo lo Spazio partner */
 @media (min-width:1101px){
- .side-col{position:relative!important;top:0!important;align-self:start;will-change:transform}
- .side-col .sc-in{max-height:calc(100vh - 24px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#c7bc9f transparent;padding-bottom:10px}
+ .side-col{position:relative!important;top:0!important;align-self:stretch;transform:none!important}
+ .side-col .sc-in{display:flex;flex-direction:column;height:100%}
+ .side-col .sc-in > .sp-block{order:99;position:sticky;top:12px}
 }
 .sm-block{margin-top:26px!important}
 .sm-dates{font:600 10px/1.3 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7a7466;margin:-8px 0 6px}
@@ -3399,10 +3400,9 @@ var wd=doc.querySelector('.week-dates');$('.sm-dates',bl3).textContent=wd?wd.tex
 var l=D.createElement('a');l.className='sidebar-mini-link';l.href='/settimana/fatti.html';l.textContent='Leggi la settimana →';bl3.appendChild(l);aggiungi(bl3);carica();}).catch(function(){});}
 function carica(){if(!GRANDE())return;$$('.sm-img img[data-src]').forEach(function(i){var oe=i.getAttribute('data-onerror');if(oe)i.setAttribute('onerror',oe);i.src=i.getAttribute('data-src');i.removeAttribute('data-src');});}
 carica();addEventListener('resize',carica);
-/* la colonna segue la lettura */
+/* la colonna scorre con la pagina; lo Spazio partner in fondo resta fermo (solo CSS, Mario 27/12/2026) */
 if(!$('.sc-in',sc)){var inn=D.createElement('div');inn.className='sc-in';while(sc.firstChild)inn.appendChild(sc.firstChild);sc.appendChild(inn);}
-var g=$('.page-grid');function segui(){if(!GRANDE()||!g){sc.style.transform='';return;}var gr=g.getBoundingClientRect(),max=g.offsetHeight-sc.offsetHeight;sc.style.transform='translateY('+Math.min(Math.max(12-gr.top,0),Math.max(max,0))+'px)';}
-addEventListener('scroll',segui,{passive:true});addEventListener('resize',segui);segui();
+sc.style.transform='';
 })();
 
 /* effetti al tocco su telefono e tablet */
