@@ -1262,184 +1262,165 @@ Se il push non dovesse riuscire, i file vanno comunque preparati e consegnati a 
 ---
 
 # 43. BACINO PERMANENTE DELLE FONTI — REGOLA VINCOLANTE
-Regola vincolante e permanente (Mario, 20/9/2026).
+Regola vincolante e permanente (Mario, 20/9/2026; resa obbligatoria ed esclusiva da Mario il 27/12/2026).
 
-Per ogni edizione de **Il Contribuente**, la ricerca delle notizie deve utilizzare prioritariamente il bacino di testate giornalistiche, agenzie, fonti scientifiche, istituzionali e specialistiche elencato in questa sezione.
+**Dal 27/12/2026 le notizie si cercano e si prendono SOLO dalle testate dell'elenco qui sotto.** Ogni testata è stata provata il 27/12/2026: si trova con la ricerca e si legge per intero. Lo scopo è avere per ogni fatto versioni **diverse e contrastanti**, prese da fonti che si possono davvero leggere.
+
+## Come si cerca (obbligatorio)
+
+- Ogni WebSearch per trovare una notizia si fa con `allowed_domains` impostato su **un solo sito dell'elenco** (con più siti insieme il filtro spesso fallisce). Prima le agenzie e le testate neutre, poi le versioni contrapposte del gruppo giusto.
+- Si apre con WebFetch solo l'URL esatto uscito dalla ricerca.
+- **Fuori elenco sono ammesse solo le fonti ufficiali** (governi, ministeri, parlamenti, tribunali, Onu e agenzie Onu, Ue, Nato, banche centrali, Istat, comunicati ufficiali delle aziende sui propri conti): al massimo una per articolo, indicata come tale.
+- Mai siti aggregatori, blog, siti di contenuti copiati o testate non in elenco.
+- Se un fatto non è riportato da **almeno 2 testate dell'elenco**, non si usa: si sceglie un'altra notizia.
+- I gruppi («vicine al governo», «critiche», «versione di…») servono SOLO a cercare le versioni opposte. **Nei testi non si scrivono mai etichette politiche delle testate**: si scrive cosa riporta ciascuna fonte.
+- «(Stato)» = media di un governo: si cita sempre come versione di quel governo («secondo l'agenzia di Stato russa Tass»).
 
 ## Regole operative
 
-- Ogni articolo deve essere costruito tramite **confronto diretto tra testate/fonti diverse sullo stesso fatto**.
+- Ogni articolo deve essere costruito tramite **confronto diretto tra testate/fonti diverse sullo stesso fatto**: quando esistono, almeno una versione per parte del gruppo pertinente (es. Kiev e Mosca; governo e opposizione; Riad, Doha e Teheran).
 - Quando disponibili, utilizzare **almeno 3 fonti realmente consultate, pertinenti e utili** per ogni articolo.
 - Le fonti devono apportare verifica, dettagli, dati, contesto, reazioni o prospettive utili. Non aggiungere una fonte soltanto per aumentare artificialmente il numero delle citazioni.
-- **ANSA non deve essere utilizzata automaticamente come fonte principale o dominante** dell'edizione. Va usata quando pertinente, insieme alle altre fonti del bacino.
-- Distribuire la ricerca tra fonti italiane, internazionali, locali, specialistiche, scientifiche e primarie in funzione dell'argomento.
-- Quando le fonti concordano, indicare chiaramente la convergenza.
-- Quando differiscono su fatti, numeri, ricostruzioni, responsabilità, interpretazioni o conseguenze, rendere visibile la divergenza e attribuirla alla fonte corretta.
-- Non creare contrasti artificiali quando le fonti non divergono realmente.
-- **Non attribuire etichette politiche o ideologiche alle testate.** Descrivere concretamente ciò che ciascuna fonte riporta.
-- Per dati, documenti, normative e dichiarazioni ufficiali, privilegiare quando disponibili anche le fonti primarie o istituzionali presenti nel bacino.
-- La presenza di una fonte in questo elenco non elimina le altre regole di qualità del presente `SKILL.md`: freschezza, verifica, attendibilità, pertinenza, confronto, attribuzione e distinzione tra fatti e interpretazioni restano obbligatorie.
-- Se una notizia importante non è adeguatamente verificabile attraverso fonti di questo bacino, non inventare collegamenti o citazioni. È preferibile scegliere un'altra notizia solida. Fonti esterne al bacino possono essere usate eccezionalmente quando indispensabili per una fonte primaria, un documento originale o una verifica che le fonti elencate non consentono, specificandone chiaramente la natura.
+- **ANSA non deve essere utilizzata automaticamente come fonte principale o dominante** dell'edizione: non in ogni articolo.
+- Quando le fonti concordano, indicare chiaramente la convergenza. Quando differiscono su fatti, numeri, responsabilità o interpretazioni, rendere visibile la divergenza e attribuirla alla fonte corretta. Non creare contrasti artificiali.
+- Per dati, documenti, normative e dichiarazioni ufficiali, privilegiare anche le fonti primarie o istituzionali.
+- Le altre regole di qualità restano obbligatorie: freschezza, verifica, attendibilità, pertinenza, attribuzione, distinzione tra fatti e interpretazioni.
+
+## Israele — regola permanente (Mario, 27/12/2026)
+
+- **Mai più notizie su Israele in sé** (politica interna, governo, proteste, partiti, leader israeliani) in nessuna sezione, né in Primo piano, né nella «Citazione del giorno», né nelle 5 notizie del report.
+- Israele compare solo dentro notizie sulla **Palestina, sull'occupazione che subisce e sul genocidio a Gaza**. La versione dell'esercito o del governo israeliano si cita solo lì, quando serve al confronto, attribuita.
 
 ## Elenco permanente delle fonti da utilizzare
 
 **Regola fissa (Mario, 22/12/2026): ogni edizione deve contenere almeno una notizia presa da [L'Indipendente](https://www.lindipendente.online/), con il link all'articolo nel blocco «Fonti» della card. Scegliere un fatto recente (delle ultime 24-48 ore), confermarlo quando possibile con una seconda fonte dell'elenco e attribuire a L'Indipendente le sue affermazioni. Non riprendere fatti già dati in edizioni precedenti.**
 
+**1. Agenzie e testate neutre (il fatto di base)**
 - [ANSA](https://www.ansa.it)
-- [LaPresse](https://www.lapresse.it)
-- [Corriere della Sera](https://www.corriere.it)
-- [Il Sole 24 Ore](https://www.ilsole24ore.com)
-- [Tgcom24](https://www.tgcom24.mediaset.it)
+- [Agi](https://www.agi.it)
 - [Adnkronos](https://www.adnkronos.com)
-- [Open](https://www.open.online)
-- [Il Post](https://www.ilpost.it)
-- [Il Fatto Quotidiano](https://www.ilfattoquotidiano.it)
-- [L'Indipendente](https://www.lindipendente.online)
-- [Il Giornale](https://www.ilgiornale.it)
-- [La Nazione](https://www.lanazione.it)
-- [Il Mattino](https://www.ilmattino.it)
-- [Il Giorno](https://www.ilgiorno.it)
-- [RomaToday](https://www.romatoday.it)
 - [Dire](https://www.dire.it)
-- [RSI](https://www.rsi.ch)
-- [Euronews](https://it.euronews.com)
-- [Quotidiano Nazionale](https://www.quotidiano.net)
-- [Globalist](https://www.globalist.it)
-- [Panorama](https://www.panorama.it)
-- [Il Tempo](https://www.iltempo.it)
-- [Virgilio Notizie](https://www.virgilio.it)
-- [CNN](https://www.cnn.com)
-- [Bloomberg](https://www.bloomberg.com)
-- [CNBC](https://www.cnbc.com)
-- [Internazionale (Reuters)](https://www.internazionale.it)
-- [El Español](https://www.elespanol.com)
-- [laRegione.ch](https://www.laregione.ch)
-- [Sky TG24](https://tg24.sky.it)
-- [Il Giornale d'Italia](https://www.ilgiornaleditalia.it)
-- [Yahoo Finanza Italia](https://it.finance.yahoo.com)
-- [Il Sussidiario](https://www.ilsussidiario.net)
-- [Agenzia Nova](https://www.agenzianova.com)
-- [Journal du Net](https://www.journaldunet.com)
-- [Public Sénat](https://www.publicsenat.fr)
-- [The Objective](https://theobjective.com)
-- [Times of Israel](https://www.timesofisrael.com)
-- [CFR](https://www.cfr.org)
-- [Tech Startups](https://techstartups.com)
-- [Frontex](https://www.frontex.europa.eu)
-- [FNSI](https://www.fnsi.it)
-- [MilanoToday](https://www.milanotoday.it)
-- [ScienceDaily](https://www.sciencedaily.com)
-- [JAMA Network Open](https://jamanetwork.com)
-- [Nature](https://www.nature.com)
-- [UT Health San Antonio](https://news.uthscsa.edu)
-- [University of Cambridge](https://www.cam.ac.uk)
-- [Dataconomy](https://dataconomy.com)
-- [TechCrunch](https://techcrunch.com)
-- [Washington Post](https://www.washingtonpost.com)
-- [Fortune](https://fortune.com)
-- [Al Jazeera](https://www.aljazeera.com)
-- [anews](https://www.anews.com.tr)
-- [WTOP](https://wtop.com)
-- [Axios](https://www.axios.com)
-- [Adn24](https://www.adn24.it)
-- [Arab News](https://www.arabnews.com)
-- [Human Rights Watch](https://www.hrw.org)
-- [Xinhua](https://english.news.cn)
-- [Spaceflight Now](https://spaceflightnow.com)
-- [Reuters](https://www.reuters.com)
-- [Wall Street Journal](https://www.wsj.com)
-- [LuccaInDiretta](https://www.luccaindiretta.it)
-- [forzearmate.org](https://forzearmate.org)
-- [RIA Novosti](https://ria.ru)
-- [NPR](https://www.npr.org)
-- [CBS News](https://www.cbsnews.com)
-- [Anadolu Agency](https://www.aa.com.tr)
-- [La Voce di New York](https://www.lavocedinewyork.com)
-- [Federconsumatori](https://federconsumatori.it)
-- [InfoCilento](https://www.infocilento.it)
-- [SalernoToday](https://www.salernotoday.it)
-- [Il Gallo](https://www.ilgallo.it)
-- [Corriere Salentino](https://www.corrieresalentino.it)
-- [l'Immediato](https://www.immediato.net)
-- [Altarimini](https://altarimini.it)
-- [Stato Quotidiano](https://www.statoquotidiano.it)
-- [PBS NewsHour](https://www.pbs.org)
-- [Pakistan Today](https://www.pakistantoday.com.pk)
-- [Sudan Tribune](https://sudantribune.com)
-- [MilanoFinanza](https://www.milanofinanza.it)
-- [Eastern Herald](https://easternherald.com)
-- [Spaziocrypto](https://en.spaziocrypto.com)
-- [QuiFinanza](https://www.quifinanza.it)
-- [Federal Reserve](https://www.federalreserve.gov)
+- [LaPresse](https://www.lapresse.it)
 - [Italpress](https://www.italpress.com)
-- [Blitz Quotidiano](https://www.blitzquotidiano.it)
-- [Teleacras](https://www.teleacras.it)
-- [Imola Oggi](https://www.imolaoggi.it)
-- [Yahoo Finance](https://finance.yahoo.com)
-- [98Zero](https://www.98zero.com)
-- [AGI](https://www.agi.it)
-- [BleepingComputer](https://www.bleepingcomputer.com)
-- [Borsa Italiana/Radiocor](https://www.borsaitaliana.it)
-- [CatanzaroInforma](https://www.catanzaroinforma.it)
-- [China Daily](https://www.chinadaily.com.cn)
-- [CoinDesk](https://www.coindesk.com)
-- [Cyprus Mail](https://cyprus-mail.com)
-- [Engadget](https://www.engadget.com)
-- [El País](https://english.elpais.com)
+- [Agenzia Nova](https://www.agenzianova.com)
+- [AgenSir](https://www.agensir.it)
+- [Euronews](https://www.euronews.com)
+- [RSI](https://www.rsi.ch)
+- [Swissinfo (lanci Efe, Afp, Keystone-Ats)](https://www.swissinfo.ch)
+- [ABC News (lanci Ap)](https://abcnews.com)
+- [Anadolu (Stato, Turchia)](https://www.aa.com.tr)
+- [Sky TG24](https://tg24.sky.it)
+- [Tgcom24](https://www.tgcom24.mediaset.it)
+- [Open](https://www.open.online)
 - [Fanpage](https://www.fanpage.it)
-- [GrandangoloAgrigento](https://www.grandangoloagrigento.it)
-- [Infobae](https://www.infobae.com)
-- [Investing.com](https://www.investing.com)
-- [MacRumors](https://www.macrumors.com)
-- [OpenAI](https://openai.com)
-- [TASS](https://tass.com)
-- [Telenuova](https://www.telenuova.tv)
-- [Tempo Stretto](https://www.tempostretto.it)
-- [The Decoder](https://the-decoder.com)
-- [The Guardian](https://www.theguardian.com)
-- [Venezuelanalysis](https://venezuelanalysis.com)
-- [WAFA](https://english.wafa.ps)
+- [Quotidiano Nazionale](https://www.quotidiano.net)
 
-<!-- Fonti aggiunte il 13/12/2026 (Mario): testate serie già usate nelle edizioni ma assenti dall'elenco; servono a strumenti/controlla_fonti.py -->
-- [Associated Press](https://apnews.com)
-- [AFP](https://www.afp.com)
-- [BBC](https://www.bbc.com)
-- [France 24](https://www.france24.com)
-- [Le Monde](https://www.lemonde.fr)
-- [Der Spiegel](https://www.spiegel.de)
-- [Financial Times](https://www.ft.com)
-- [The New York Times](https://www.nytimes.com)
-- [Politico Europe](https://www.politico.eu)
-- [Deutsche Welle](https://www.dw.com)
-- [CBC](https://www.cbc.ca)
-- [RTÉ](https://www.rte.ie)
-- [ABC News Australia](https://www.abc.net.au)
-- [South China Morning Post](https://www.scmp.com)
-- [The Japan Times](https://www.japantimes.co.jp)
-- [Ukrainska Pravda](https://www.pravda.com.ua)
-- [The Kyiv Independent](https://kyivindependent.com)
-- [Meduza](https://meduza.io)
-- [Haaretz](https://www.haaretz.com)
-- [L'Orient-Le Jour / L'Orient Today](https://today.lorientlejour.com)
-- [Al-Monitor](https://www.al-monitor.com)
-- [Asharq Al-Awsat](https://english.aawsat.com)
-- [Middle East Eye](https://www.middleeasteye.net)
-- [la Repubblica](https://www.repubblica.it)
-- [La Stampa](https://www.lastampa.it)
-- [Il Messaggero](https://www.ilmessaggero.it)
-- [Avvenire](https://www.avvenire.it)
+**2. Politica italiana — vicine al governo**
+- [Il Giornale](https://www.ilgiornale.it)
+- [Libero](https://www.liberoquotidiano.it)
+- [Il Tempo](https://www.iltempo.it)
+- [Secolo d'Italia](https://www.secoloditalia.it)
+- [Panorama](https://www.panorama.it)
+- [Affaritaliani](https://www.affaritaliani.it)
+- [Il Sussidiario](https://www.ilsussidiario.net)
+- [Nicola Porro (Atlantico)](https://www.nicolaporro.it)
+
+**2. Politica italiana — critiche verso il governo**
+- [Il Fatto Quotidiano](https://www.ilfattoquotidiano.it)
 - [Domani](https://www.editorialedomani.it)
-- [Leggo](https://www.leggo.it)
-- [Rai News](https://www.rainews.it)
+- [Globalist](https://www.globalist.it)
+- [Collettiva (Cgil)](https://www.collettiva.it)
+
+**2. Politica italiana — indipendenti, liberali, verifica dei fatti**
+- [Il Post](https://www.ilpost.it)
+- [Linkiesta](https://www.linkiesta.it)
+- [Valigia Blu](https://www.valigiablu.it)
+- [L'Indipendente](https://www.lindipendente.online)
+- [Pagella Politica](https://pagellapolitica.it)
+- [Facta](https://www.facta.news)
+- [IrpiMedia](https://www.irpimedia.eu)
+
+**3. Cronaca dalle città** (le testate «Today» non si aprono più: non usarle)
+- [Il Giorno](https://www.ilgiorno.it)
 - [il Resto del Carlino](https://www.ilrestodelcarlino.it)
-- [TorinoToday](https://www.torinotoday.it)
-- [Giornale di Sicilia](https://gds.it)
-- [Gazzetta del Sud](https://gazzettadelsud.it)
-- [TargatoCN](https://www.targatocn.it)
-- [Trading Economics](https://tradingeconomics.com)
+- [La Nazione](https://www.lanazione.it)
+- [Il Tirreno](https://www.iltirreno.it)
+- [L'Unione Sarda](https://www.unionesarda.it)
+
+**4. Economia e finanza**
+- [Il Sole 24 Ore (Radiocor)](https://www.ilsole24ore.com)
+- [Milano Finanza](https://www.milanofinanza.it)
 - [Teleborsa](https://www.teleborsa.it)
-- [EurekAlert! (AAAS)](https://www.eurekalert.org)
-- [LSM (radiotelevisione pubblica lettone)](https://eng.lsm.lv)
+- [FirstOnline](https://www.firstonline.info)
+- [SoldiOnline](https://www.soldionline.it)
+- [Investing.com Italia](https://it.investing.com)
+- [Money.it](https://www.money.it)
+- [CoinDesk](https://www.coindesk.com)
+- [CoinGecko](https://www.coingecko.com)
+- [lavoce.info](https://lavoce.info)
+
+**5. Tecnologia e sicurezza informatica**
+- [TechCrunch](https://techcrunch.com)
+- [Engadget](https://www.engadget.com)
+- [BleepingComputer](https://www.bleepingcomputer.com)
+- [HDblog](https://www.hdblog.it)
+- [Red Hot Cyber](https://www.redhotcyber.com)
+
+**6. Intelligenza artificiale**
+- [MIT Technology Review](https://www.technologyreview.com)
+- [The Decoder](https://the-decoder.com)
+- [VentureBeat](https://venturebeat.com)
+- [AI4Business](https://www.ai4business.it)
+
+**7. Benessere, salute e scienza**
+- [ScienceDaily](https://www.sciencedaily.com)
+- [Focus](https://www.focus.it)
+- [Fondazione Veronesi](https://www.fondazioneveronesi.it)
+- [Quotidiano Sanità](https://www.quotidianosanita.it)
+
+**8. Ucraina e Russia**
+- [Kyiv Independent](https://kyivindependent.com)
+- [Ukrinform](https://www.ukrinform.net)
+- [Tass (Stato, Russia)](https://tass.com)
+- [RIA Novosti (Stato, Russia)](https://ria.ru)
+- [Meduza](https://meduza.io)
+- [The Moscow Times](https://www.themoscowtimes.com)
+
+**9. Palestina**
+- [Wafa](https://english.wafa.ps)
+- [Al Jazeera](https://www.aljazeera.com)
+- [Middle East Eye](https://www.middleeasteye.net)
+- [+972 Magazine](https://www.972mag.com)
+- [Amnesty International](https://www.amnesty.org)
+
+**10. Stati Uniti**
+- [Washington Times](https://www.washingtontimes.com)
+- [The Intercept](https://theintercept.com)
+- [Mother Jones](https://www.motherjones.com)
+
+**11. Medio Oriente e Golfo**
+- [Al Arabiya](https://english.alarabiya.net)
+- [Arab News](https://www.arabnews.com)
+- [IRNA (Stato, Iran)](https://en.irna.ir)
+- [Tehran Times](https://www.tehrantimes.com)
+
+**12. Cina**
+- [Xinhua (Stato, Cina)](https://english.news.cn)
+- [Global Times (Stato, Cina)](https://www.globaltimes.cn)
+- [South China Morning Post](https://www.scmp.com)
+
+**13. Geopolitica e analisi**
+- [ISPI](https://www.ispionline.it)
+- [Affarinternazionali (Iai)](https://www.affarinternazionali.it)
+- [Formiche](https://formiche.net)
+
+**Riserva** (si leggono solo in parte: usare solo se il testo che serve si vede)
+- [Il Manifesto](https://ilmanifesto.it)
+- [La Verità](https://www.laverita.info)
+- [Internazionale (Reuters)](https://www.internazionale.it)
+- [Avvenire](https://www.avvenire.it)
+
+**Da non usare** (la ricerca non le trova o il sito blocca la lettura, prova del 27/12/2026): Corriere della Sera, Repubblica, La Stampa, Il Messaggero, Il Mattino, Il Gazzettino, HuffPost Italia, Il Secolo XIX, Wired Italia, Rai News, Limes, Askanews, Il Giornale d'Italia, La Sicilia, tutte le testate «Today» (MilanoToday, RomaToday, NapoliToday, TorinoToday…), Reuters, Ap, Bbc, Guardian, Independent, Sky News, Deutsche Welle, France 24, Efe, Cnn, Npr, Nbc News, The Hill, Politico, Vox, Us News, Cnbc, The Verge, Ars Technica, New Scientist, Medical Xpress, Bmj, Press Tv, Tasnim, Mehr.
 
 ### Principio finale
 
