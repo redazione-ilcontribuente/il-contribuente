@@ -1358,6 +1358,11 @@ Regola vincolante e permanente (Mario, 20/9/2026; resa obbligatoria ed esclusiva
 - [CoinDesk](https://www.coindesk.com)
 - [CoinGecko](https://www.coingecko.com)
 - [lavoce.info](https://lavoce.info)
+- [Borse.it](https://www.borse.it)
+- [Websim](https://www.websim.it)
+- [QuiFinanza](https://quifinanza.it)
+- [Wall Street Italia](https://www.wallstreetitalia.com)
+- [Investire.biz](https://investire.biz)
 
 **5. Tecnologia e sicurezza informatica**
 - [TechCrunch](https://techcrunch.com)
@@ -1377,6 +1382,21 @@ Regola vincolante e permanente (Mario, 20/9/2026; resa obbligatoria ed esclusiva
 - [Focus](https://www.focus.it)
 - [Fondazione Veronesi](https://www.fondazioneveronesi.it)
 - [Quotidiano Sanità](https://www.quotidianosanita.it)
+- [EurekAlert](https://www.eurekalert.org)
+- [Galileo](https://www.galileonet.it)
+- [Il Fatto Alimentare](https://ilfattoalimentare.it)
+- [OK Salute](https://www.ok-salute.it)
+
+**7b. Studi originali** (solo come seconda fonte per scienza e salute, con il link diretto allo studio o al comunicato; anche università ed enti di ricerca)
+- [Nature](https://www.nature.com)
+- [Science](https://www.science.org)
+- [Jama Network](https://jamanetwork.com)
+- [The Lancet](https://www.thelancet.com)
+- [Nejm](https://www.nejm.org)
+- [Bmj](https://www.bmj.com)
+- [Pnas](https://www.pnas.org)
+- [Plos](https://journals.plos.org)
+- [Cell](https://www.cell.com)
 
 **8. Ucraina e Russia**
 - [Kyiv Independent](https://kyivindependent.com)
@@ -1420,7 +1440,7 @@ Regola vincolante e permanente (Mario, 20/9/2026; resa obbligatoria ed esclusiva
 - [Internazionale (Reuters)](https://www.internazionale.it)
 - [Avvenire](https://www.avvenire.it)
 
-**Da non usare** (la ricerca non le trova o il sito blocca la lettura, prova del 27/12/2026): Corriere della Sera, Repubblica, La Stampa, Il Messaggero, Il Mattino, Il Gazzettino, HuffPost Italia, Il Secolo XIX, Wired Italia, Rai News, Limes, Askanews, Il Giornale d'Italia, La Sicilia, tutte le testate «Today» (MilanoToday, RomaToday, NapoliToday, TorinoToday…), Reuters, Ap, Bbc, Guardian, Independent, Sky News, Deutsche Welle, France 24, Efe, Cnn, Npr, Nbc News, The Hill, Politico, Vox, Us News, Cnbc, The Verge, Ars Technica, New Scientist, Medical Xpress, Bmj, Press Tv, Tasnim, Mehr.
+**Da non usare** (la ricerca non le trova o il sito blocca la lettura, prova del 27/12/2026): Corriere della Sera, Repubblica, La Stampa, Il Messaggero, Il Mattino, Il Gazzettino, HuffPost Italia, Il Secolo XIX, Wired Italia, Rai News, Limes, Askanews, Il Giornale d'Italia, La Sicilia, tutte le testate «Today» (MilanoToday, RomaToday, NapoliToday, TorinoToday…), Reuters, Ap, Bbc, Guardian, Independent, Sky News, Deutsche Welle, France 24, Efe, Cnn, Npr, Nbc News, The Hill, Politico, Vox, Us News, Cnbc, The Verge, Ars Technica, New Scientist, Medical Xpress, Le Scienze, Press Tv, Tasnim, Mehr.
 
 ### Principio finale
 
