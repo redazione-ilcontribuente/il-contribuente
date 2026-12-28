@@ -19,6 +19,12 @@ Controlla:
    comunque a piena larghezza: la pagina è ROTTA se quella regola manca.
 5. Testata di index.html (Mario, 16/12/2026): data e numero dell'edizione
    devono corrispondere a data-edition. Si correggono con strumenti/testata.py.
+6. Blocchi fissi di stile (Mario, 28/12/2026, «non deve accadere mai più»):
+   <style id="testo-uniforme"> (testo degli articoli tutto della stessa
+   grandezza) e <style id="sponsor-mobile"> (sponsor su telefono e tablet)
+   devono esserci in index.html IDENTICI a template.html. Se mancano o sono
+   diversi la pagina è ROTTA: rimetterli copiandoli da template.html,
+   subito prima di <style id="spazio-partner">.
 """
 import os
 import re
@@ -26,6 +32,8 @@ import sys
 from html.parser import HTMLParser
 
 from testata import in_ordine
+
+BLOCCHI_FISSI = ('testo-uniforme', 'sponsor-mobile')
 
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link',
         'meta', 'source', 'track', 'wbr', 'param'}
@@ -98,6 +106,19 @@ def controlla(path):
         errs.append(f'{len(note)} note «Edizione … Orari italiani»: deve essercene una sola -> ' + ' | '.join(note))
     if os.path.normpath(path) == 'index.html' and not in_ordine(s):
         errs.append('testata: data o numero dell\'edizione sbagliati -> lancia: python3 strumenti/testata.py')
+    if os.path.normpath(path) == 'index.html' and os.path.exists('template.html'):
+        t = open('template.html', encoding='utf-8').read()
+        for bid in BLOCCHI_FISSI:
+            mi = re.search(r'<style id="' + bid + r'">.*?</style>', s, re.S)
+            mt = re.search(r'<style id="' + bid + r'">.*?</style>', t, re.S)
+            if mt and not mi:
+                errs.append(f'manca <style id="{bid}">: rimettilo copiandolo IDENTICO da template.html, subito prima di <style id="spazio-partner">')
+            elif mt and mi and mi.group(0) != mt.group(0):
+                errs.append(f'<style id="{bid}"> diverso da template.html: ricopialo IDENTICO da template.html')
+    elif os.path.basename(path) == 'template.html':
+        for bid in BLOCCHI_FISSI:
+            if f'<style id="{bid}">' not in s:
+                errs.append(f'template.html: manca <style id="{bid}"> (non va mai tolto)')
     return errs
 
 
