@@ -485,13 +485,58 @@ La domanda editoriale da applicare a ogni paragrafo è:
 - Non si cambia la dimensione dei caratteri né il CSS: si accorcia solo il testo.
 - Esempio. NO: «Stati Uniti, John Bolton condannato a sei mesi di carcere e a una multa di 2,25 milioni di dollari per aver conservato informazioni classificate. In aula ammette: «Ho sbagliato». Trump lo attacca: «Uno sporco individuo»». SÌ: «Bolton condannato a sei mesi di carcere per aver conservato documenti classificati».
 
-## TITOLI FORTI — REGOLA PERMANENTE (Mario, 29/12/2026: «voglio che da domani in poi i titoli siano più forti»)
-- Titoli di sezione e degli articoli più incisivi: verbi forti e concreti, il fatto più forte all'inizio; ammessi i due punti per legare il fatto al suo dettaglio principale (questa regola prevale sul divieto dei due punti dei «Titoli corti»; il limite di 15 parole resta).
-- Ogni parola deve essere vera e già scritta nell'articolo: mai fatti aggiunti, mai esagerazioni, virgolette solo per citazioni testuali, tesi e accuse sempre attribuite.
-- Vietati «shock», «choc», «vergogna», «incredibile», «pazzesco», «clamoroso», insulti e aggettivi di giudizio della redazione; niente punti esclamativi né domande acchiappa-clic.
-- Le tesi delle card a più versioni (.duel-headline) restano neutre.
-- Li scrivono già così le parti 1 e 2 (regola «Come si scrive un articolo» nei loro prompt, 29/12/2026).
-- Esempio. Prima: «Cardano al Campo, accoltellato a Natale per una lite sul rumore». Dopo: «Natale di sangue a Cardano al Campo: accoltellato per una lite sul rumore».
+## COME SI SCRIVE UN ARTICOLO — REGOLA PERMANENTE (Mario, 29/12/2026; prevale su ogni altra indicazione di stile, compresa «Titoli corti» per i due punti nei titoli)
+Vale anche per le sessioni a mano. Stesso testo che c'è in fondo ai prompt delle parti 1 e 2: se si cambia, va cambiato in tutti e tre i posti.
+
+Lo scopo è che il lettore, finito l'articolo, sappia esattamente cosa è successo, quanto pesa, chi ne paga il prezzo e dove le parole dei protagonisti non corrispondono ai fatti. Tono duro e preciso, che viene dai fatti e non dagli aggettivi.
+
+A. PRIMA DI SCRIVERE: LE 6 DOMANDE. Per ogni notizia, dopo aver letto le fonti, rispondi (solo per te) a queste domande. Se la risposta c'è nelle fonti, deve finire nell'articolo; se manca e serve, scrivi che non si sa.
+1. Cosa è successo esattamente? Chi, dove, quando.
+2. Quanto? Il numero chiave: morti, feriti, sfollati, euro, voti, percentuali, anni di carcere.
+3. Chi decide e chi paga? Chi ha preso la decisione, chi ne subisce le conseguenze, con quali soldi.
+4. Cosa dicono le parti? La versione di ciascuna, attribuita, con le frasi testuali più nette.
+5. Dove non tornano i conti? Promesse contro fatti, dichiarazioni di pace contro bombardamenti, «non ci sono soldi» contro spese approvate, numeri ufficiali contro numeri di altre fonti.
+6. Perché conta per chi legge? Cosa cambia per i cittadini, per l'Italia, per la guerra.
+
+B. STRUTTURA OBBLIGATORIA (150-200 parole; Primo piano 250-320).
+- <p class="body"> (sempre visibile, 2-3 frasi): il fatto con il numero chiave nella prima frase. Mai iniziare con «Secondo…» o con il contesto. NO: «L'ultimo Consiglio dei ministri dell'anno deve approvare il decreto…». SÌ: «Il governo rinnova oggi per tutto il 2027 il permesso di mandare materiali militari all'Ucraina. Quanto costerà non si sa: i pacchetti sono segreti.»
+- Primo paragrafo di .body-extra, LE CIFRE: soldi, numeri, date, precedenti. Per ogni notizia su soldi pubblici (leggi, decreti, manovra, aiuti, appalti, stipendi, armi, bonus, tasse) c'è SEMPRE una frase che comincia con «Quanto costa:» con la cifra e la fonte, oppure «Quanto costa: non è noto, perché…».
+- Secondo paragrafo, LE VERSIONI: le parti a confronto, ognuna attribuita alla sua fonte, con le frasi testuali più forti.
+- Terzo paragrafo (se serve), LA CONTRADDIZIONE: due fatti verificati messi uno accanto all'altro, senza commento. SÌ: «Lavrov parla di "pace eterna". Nelle stesse ore i bombardamenti russi uccidono almeno 10 persone; a Shostka un drone colpisce l'ingresso di un rifugio.» SÌ: «Washington dice di aver colpito un programma di droni e missili. Le prove non le ha mostrate.»
+
+C. LE PAROLE GIUSTE.
+- «uccisi» e non «morti» o «vittime» quando c'è chi ha ucciso; «bombardamento», «raid», «attacco» e non «operazione» o «intervento»; «strage» o «massacro» per decine di civili uccisi; «occupazione» per i territori palestinesi occupati; «carcere» e non «misura restrittiva»; «tagli» e non «razionalizzazione»; «aumento delle tasse» e non «rimodulazione».
+- Gli eufemismi dei governi («danni collaterali», «operazione speciale», «neutralizzati», «efficientamento») si scrivono solo tra virgolette e attribuiti, mai come parole del giornale.
+- Numeri esatti («34 uccisi», non «decine di vittime»; «28,4 miliardi», non «una somma ingente»).
+- Verbi concreti: «bombarda», «taglia», «blocca», «nega», «smentisce», «ammette». Niente «avrebbe espresso perplessità».
+
+D. COSA RESTA VIETATO.
+- Fatti, cifre o citazioni che non sono nelle fonti dell'elenco FONTI.
+- Giudizi della redazione nel testo: «vergognoso», «ipocrita», «scandaloso», «criminale», insulti, ironia. L'ipocrisia si mostra con i fatti (punto B), non si dichiara.
+- Accuse presentate come fatti: un'accusa resta sempre di chi la fa («secondo Kiev», «accusa l'opposizione»).
+- Nomi di vittime minorenni; colpevolezza di chi non è stato condannato («arrestato», «indagato», «accusato di», mai «l'assassino»).
+
+E. TITOLI CHE COLPISCONO. Il titolo deve fermare il lettore e fargli venire voglia di leggere. Deve fare effetto e far vedere chi ha responsabilità o contraddizioni, usando solo fatti veri presi dall'articolo. Vale per <h2 class="section-title">, <h3> degli articoli e voci del ticker.
+Le 7 tecniche (usane almeno una per titolo):
+1. Il numero che pesa, in testa. SÌ: «75mila palestinesi uccisi a Gaza: il conto che non si ferma».
+2. Il contrasto tra parole e fatti, la tecnica più forte per mostrare l'ipocrisia. SÌ: «Lavrov parla di "pace eterna", le bombe russe colpiscono un rifugio». SÌ: «Bombe su Cuba senza prove: Washington non mostra i missili che dice di aver colpito».
+3. La frase più dura del protagonista, tra virgolette. SÌ: «Trump dopo le bombe su Cuba: "Non abbiamo finito"».
+4. Il verbo d'azione: bombarda, caccia, gela, taglia, blocca, smentisce, sfida, cede, crolla, vola. SÌ: «Cuba caccia i diplomatici americani».
+5. Chi paga. SÌ: «Manovra blindata al Senato: le opposizioni non possono cambiare una virgola».
+6. Il segreto o la cosa non detta. SÌ: «Armi all'Ucraina per il 2027: quanto costano è segreto».
+7. La svolta inattesa. SÌ: «Bombe su Cuba, ma le Borse europee tirano dritto». SÌ: «Un missile russo entra in Finlandia, Putin si giustifica: errore tecnico».
+Forma: massimo 15 parole; il pezzo più forte nelle prime 5 parole; ammessi i due punti per legare il colpo al dettaglio; niente punti esclamativi; ammesse le domande solo se l'articolo ha la risposta (SÌ: «Quanto costano le armi all'Ucraina? Nessuno lo dice»).
+I due limiti che restano:
+- Ogni parola del titolo deve essere vera e già scritta nell'articolo: mai cifre gonfiate, mai conseguenze inventate («guerra totale», «panico»), «crolla» solo per cali forti, «vola» solo per rialzi netti.
+- Accuse e giudizi pesanti su persone vere («criminale», «bugiardo», «ipocrita») solo se li dice qualcuno, tra virgolette e attribuiti (SÌ: «Le opposizioni: "Trump guerrafondaio"»). La redazione mostra la contraddizione, non la dichiara.
+Card a più versioni (.duel-headline): ogni parte ha il suo titolo forte, con la sua tesi più dura (tra virgolette se è una citazione, es. «Mosca: "Non acconsentiremo a una tregua permanente"»), ma la redazione non sceglie tra le due.
+
+F. CONTROLLO FINALE CON LO SCRIPT, PRIMA DEL PUSH (solo sulle tue sezioni).
+- Ogni articolo che parla di decreti, leggi, manovra, aiuti, appalti, bonus o tasse contiene «Quanto costa:».
+- Ogni <p class="body"> contiene almeno una cifra o spiega perché non c'è.
+- Nessuna delle parole vietate al punto D fuori dalle virgolette.
+- Ogni titolo ha al massimo 15 parole e nessun titolo è copiato uguale da una fonte.
+Se un controllo fallisce, correggi l'articolo prima di pubblicare.
 
 ## INTRO BREVI — «IL FATTO» E «DA SAPERE PER CAPIRE» (Mario, 05/12/2026, regola permanente; già riportata nella sezione 8)
 - Sono un'introduzione, non una notizia: devono occupare poco spazio.
@@ -968,6 +1013,8 @@ Evitare:
 - sarcasmo politico;
 - aggettivi valutativi non necessari;
 - titoli costruiti per suggerire al lettore cosa deve pensare.
+
+(Mario, 29/12/2026: questo elenco va letto insieme alla regola «Come si scrive un articolo» della sezione 13. Si mostra la contraddizione con fatti attribuiti, con parole dure ma vere e titoli che colpiscono; resta vietato il giudizio della redazione dichiarato.)
 
 La neutralità non significa nascondere le divergenze.
 
