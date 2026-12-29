@@ -538,6 +538,14 @@ F. CONTROLLO FINALE CON LO SCRIPT, PRIMA DEL PUSH (solo sulle tue sezioni).
 - Ogni titolo ha al massimo 15 parole e nessun titolo è copiato uguale da una fonte.
 Se un controllo fallisce, correggi l'articolo prima di pubblicare.
 
+PRECISAZIONI ALLA REGOLA «COME SI SCRIVE UN ARTICOLO» (Mario, 29/12/2026; valgono sopra i punti A-F)
+- Lunghezze: restano quelle di ogni sezione (La buona notizia 100-150 parole, Primo piano 250-320, tutti gli altri 150-200). Il punto B non le cambia.
+- Card a più versioni (Confronto, Dall'estero, Italia, Europa, Mondo): il punto B non vale, perché hanno la loro struttura; valgono il punto C per le parole e il punto E per .duel-headline.
+- «Quanto costa:» solo per decisioni di spesa o di entrate pubbliche (governo, Parlamento, Regioni, Ue, enti pubblici). Non per notizie su aziende, Borsa, scienza o tecnologia. Per trovare la cifra non si fanno ricerche in più oltre ai limiti già fissati: se non è nelle fonti, «Quanto costa: non è noto».
+- La buona notizia resta leggera come dice la sua regola: per lei non valgono il punto C sulle parole dure né il controllo «una cifra nel <p class="body">».
+- Le parole dure del punto C si usano dove c'entrano (guerre, violenze, decisioni politiche), non in Benessere, Tecnologia o IA se il fatto non lo richiede.
+- Nei testi mai la parola «soldi»: usa fondi, risorse, bilancio, spesa.
+
 ## INTRO BREVI — «IL FATTO» E «DA SAPERE PER CAPIRE» (Mario, 05/12/2026, regola permanente; già riportata nella sezione 8)
 - Sono un'introduzione, non una notizia: devono occupare poco spazio.
 - **«Il fatto»** (`.duel-fact` del Confronto e di Dall'estero): 1-2 frasi, MASSIMO 30 parole. Solo chi, cosa, dove. Niente citazioni, reazioni o «lo stesso giorno…»: vanno nelle prospettive sotto.
