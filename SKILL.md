@@ -490,7 +490,7 @@ La domanda editoriale da applicare a ogni paragrafo è:
 - Ogni parola deve essere vera e già scritta nell'articolo: mai fatti aggiunti, mai esagerazioni, virgolette solo per citazioni testuali, tesi e accuse sempre attribuite.
 - Vietati «shock», «choc», «vergogna», «incredibile», «pazzesco», «clamoroso», insulti e aggettivi di giudizio della redazione; niente punti esclamativi né domande acchiappa-clic.
 - Le tesi delle card a più versioni (.duel-headline) restano neutre.
-- Ogni mattina li riscrive in automatico il compito «titoli forti» (04:14, dopo la parte 2).
+- Ogni mattina li riscrive in automatico la «parte 2.5» (04:14, dopo la parte 2).
 - Esempio. Prima: «Cardano al Campo, accoltellato a Natale per una lite sul rumore». Dopo: «Natale di sangue a Cardano al Campo: accoltellato per una lite sul rumore».
 
 ## INTRO BREVI — «IL FATTO» E «DA SAPERE PER CAPIRE» (Mario, 05/12/2026, regola permanente; già riportata nella sezione 8)
