@@ -27,6 +27,7 @@ Controlla:
    subito prima di <style id="spazio-partner">.
 """
 import os
+import html
 import re
 import sys
 from html.parser import HTMLParser
@@ -119,6 +120,36 @@ def controlla(path):
         for bid in BLOCCHI_FISSI:
             if f'<style id="{bid}">' not in s:
                 errs.append(f'template.html: manca <style id="{bid}"> (non va mai tolto)')
+    if os.path.normpath(path) == 'index.html':
+        errs += titoli_doppi(s)
+    return errs
+
+
+def _pulisci(t):
+    t = re.sub(r'<[^>]+>', '', t)
+    t = html.unescape(t).replace('\u2019', "'").lower()
+    return re.sub(r'[^\w]+', ' ', t).strip()
+
+
+def titoli_doppi(s):
+    """Mario, 30/12/2026 («che non capiti mai più»): il titolo della sezione
+    (h2.section-title) non deve mai essere uguale al titolo (h3) di un suo articolo."""
+    errs = []
+    parti = re.split(r'(?=<div class="section"[^>]*\bid=")', s)
+    for parte in parti[1:]:
+        m_id = re.match(r'<div class="section"[^>]*\bid="([^"]+)"', parte)
+        m_h2 = re.search(r'<h2 class="section-title">(.*?)</h2>', parte, re.S)
+        if not m_id or not m_h2:
+            continue
+        h2 = _pulisci(m_h2.group(1))
+        if not h2:
+            continue
+        for h3 in re.findall(r'<h3[^>]*>(.*?)</h3>', parte, re.S):
+            if _pulisci(h3) == h2:
+                errs.append(f'sezione #{m_id.group(1)}: il titolo della sezione è UGUALE al titolo dell\'articolo '
+                            f'(«{re.sub(r"<[^>]+>", "", m_h2.group(1)).strip()}»): riscrivi l\'h2 con parole diverse '
+                            f'che riassumono la sezione, e la sua voce nel ticker')
+                break
     return errs
 
 
