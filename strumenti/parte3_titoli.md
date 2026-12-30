@@ -17,6 +17,10 @@ Regola permanente (Mario, 30/12/2026). È la regola «Come si scrive un articolo
      7. la svolta inattesa («Bombe su Cuba, ma le Borse europee tirano dritto»).
    - Ammessi i due punti. Niente punti esclamativi. Domande solo se l'articolo ha la risposta. Vietati «shock», «choc», «vergogna», «incredibile», «pazzesco», «clamoroso», insulti e giudizi della redazione.
 
+2b. REGOLE PIÙ IMPORTANTI DI TUTTE (Mario, 30/12/2026):
+   - Il titolo deve essere una frase italiana completa e chiara, che chiunque capisce al primo colpo senza leggere l'articolo. Niente frasi telegrafiche (NO: «arrestato un 30enne, agente da operare»). Tra forte e chiaro vince chiaro.
+   - Il `<h2 class="section-title">` di una sezione NON deve mai essere uguale (né quasi uguale) all'`<h3>` di un suo articolo: deve riassumere la sezione con parole diverse (es. h2 «Coltelli e machete in città: da Milano a Firenze, un poliziotto ferito e quattro fermati», h3 «Minaccia i passanti col coltello vicino al Duomo, poi manda in ospedale un poliziotto»). Se sono uguali, riscrivi l'h2 e la sua voce nel ticker.
+
 3. Le `.duel-headline` (Confronto e card a più versioni) NON cominciano con «La tesi:». Ognuna riporta la tesi più dura della sua parte, tra virgolette se è una citazione (es. «Mosca: "Non acconsentiremo a una tregua permanente"»), senza che la redazione scelga tra le parti.
 
 4. Riscrivi SOLO i titoli deboli: descrittivi, senza verbo forte né numero, con il fatto forte in fondo, oltre 15 parole, o `.duel-headline` che cominciano con «La tesi:». Quelli già buoni restano come sono.
