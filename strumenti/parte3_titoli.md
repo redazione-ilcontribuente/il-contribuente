@@ -30,8 +30,23 @@ Regola permanente (Mario, 30/12/2026). È la regola «Come si scrive un articolo
    - «La buona notizia» resta leggera: non toccarla.
    - Mai notizie su Israele in sé (regola ISRAELE).
 
+4b. TEST SEVERO, OBBLIGATORIO PER OGNI TITOLO (Mario, 31/12/2026: «non deve mai più succedere». Quel giorno la parte 3 ha lasciato passare 5 titoli deboli giudicandoli «già buoni» perché corti e con un numero). Il dubbio NON salva il titolo: nel dubbio si riscrive.
+   Per ogni `<h2 class="section-title">`, `<h3>` e `.duel-headline` (esclusa «La buona notizia») stampa con lo script una tabella con queste 3 domande e rispondi SÌ/NO a ciascuna:
+   a) Nelle prime 5 parole c'è il colpo (numero che pesa, verbo d'azione, citazione dura, nome del responsabile)?
+   b) Il titolo usa almeno una delle 7 tecniche in modo evidente (non basta un numero messo in fondo o in mezzo)?
+   c) Un lettore che legge solo il titolo capisce cosa è successo E perché dovrebbe leggerlo?
+   Se anche una sola risposta è NO, il titolo è DEBOLE e va riscritto. Avere meno di 15 parole o contenere un numero NON basta a renderlo buono.
+   Segnali di titolo debole da riscrivere sempre: verbi burocratici o generici in testa («lancia una stretta», «chiedono colloqui», «guadagna», «rivendica», «fissa», «resta», «segue», «annuncia», «prosegue», «registra»); il fatto forte dopo la virgola o i due punti; la sola cronaca di un andamento («X sale del Y%»); duel-headline che ripete la tesi senza la frase più dura della parte.
+   Esempi del 31/12/2026 (NO → SÌ):
+   - «Piazza Affari guadagna quasi il 15% nel 2026, la metà dell'anno prima» → «Opa per 16 miliardi, quotazioni per 215 milioni: il 2026 di Piazza Affari»
+   - «Papua, almeno 62 uccisi negli scontri: i leader locali chiedono colloqui di pace» → «Prabowo inaugura un ospedale, la Papua conta 62 uccisi e 11mila sfollati»
+   - «Il Bangladesh lancia una stretta sui sostenitori di Hasina dopo almeno 17 uccisi» → «Almeno 17 uccisi, il Bangladesh schiera esercito e polizia contro il «terrorismo»»
+   - «Trump rivendica lo scambio e fissa con Putin un nuovo round a gennaio» → «Trump: «L'accordo che la mia squadra ha negoziato», nuovo round con Putin a gennaio»
+   - «Mosca: la tregua resta di 48 ore, lo scambio segue gli accordi di Abu Dhabi» → «Mosca: 350 prigionieri per parte e nessuna tregua oltre i termini fissati»
+   Dopo le riscritture rilancia la tabella: ogni titolo deve avere SÌ a tutte e 3 le domande. Se un titolo, dopo che lo hai riscritto, ha ancora un NO, riscrivilo di nuovo.
+
 5. Se cambi un `<h2 class="section-title">`, aggiorna con lo stesso testo anche la sua voce nel ticker (se c'è). Cambia SOLO il testo dei titoli: struttura, classi, testi degli articoli, foto e CSS restano identici.
 
 6. Poi rilancia `python3 strumenti/controlla_pagina.py index.html template.html` (deve dire «OK»), controlla con Playwright nessuno scroll orizzontale a 1280 e 390 px e nessun errore JavaScript, e pubblica con un commit a parte "Titoli più incisivi AAAA-MM-GG" (git fetch + rebase, mai push --force). Se non c'è niente da cambiare, nessun commit.
 
-7. Nel report, tra i «Problemi», scrivi solo se hai riscritto più di 5 titoli (quanti e di quale parte, 1 o 2).
+7. Nel report, tra i «Problemi», scrivi solo se hai riscritto più di 5 titoli (quanti e di quale parte, 1 o 2), oppure se un titolo debole è rimasto e perché.
