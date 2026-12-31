@@ -43,6 +43,7 @@ Regola permanente (Mario, 30/12/2026). È la regola «Come si scrive un articolo
    - «Il Bangladesh lancia una stretta sui sostenitori di Hasina dopo almeno 17 uccisi» → «Almeno 17 uccisi, il Bangladesh schiera esercito e polizia contro il «terrorismo»»
    - «Trump rivendica lo scambio e fissa con Putin un nuovo round a gennaio» → «Trump: «L'accordo che la mia squadra ha negoziato», nuovo round con Putin a gennaio»
    - «Mosca: la tregua resta di 48 ore, lo scambio segue gli accordi di Abu Dhabi» → «Mosca: 350 prigionieri per parte e nessuna tregua oltre i termini fissati»
+   SCRIPT OBBLIGATORIO (Mario, 31/12/2026): lancia python3 strumenti/controlla_titoli.py index.html. Ogni riga DEBOLE va riscritta (anche nel ticker, se il titolo c'è). Rilancia lo script finché stampa «OK» come ultima riga: senza «OK» il punto 4o NON è finito e non si passa al punto 5. Non modificare lo script.
    Dopo le riscritture rilancia la tabella: ogni titolo deve avere SÌ a tutte e 3 le domande. Se un titolo, dopo che lo hai riscritto, ha ancora un NO, riscrivilo di nuovo.
 
 5. Se cambi un `<h2 class="section-title">`, aggiorna con lo stesso testo anche la sua voce nel ticker (se c'è). Cambia SOLO il testo dei titoli: struttura, classi, testi degli articoli, foto e CSS restano identici.
