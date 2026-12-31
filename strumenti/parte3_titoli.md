@@ -50,3 +50,5 @@ Regola permanente (Mario, 30/12/2026). È la regola «Come si scrive un articolo
 6. Poi rilancia `python3 strumenti/controlla_pagina.py index.html template.html` (deve dire «OK»), controlla con Playwright nessuno scroll orizzontale a 1280 e 390 px e nessun errore JavaScript, e pubblica con un commit a parte "Titoli più incisivi AAAA-MM-GG" (git fetch + rebase, mai push --force). Se non c'è niente da cambiare, nessun commit.
 
 7. Nel report, tra i «Problemi», scrivi solo se hai riscritto più di 5 titoli (quanti e di quale parte, 1 o 2), oppure se un titolo debole è rimasto e perché.
+
+8. «DA SAPERE PER CAPIRE» — MASSIMO 40 PAROLE (Mario, 31/12/2026, regola permanente). Nello stesso controllo conta con lo script le parole di ogni riquadro .context-box di index.html. Se uno supera le 40 parole, accorcialo togliendo parole e frasi superflue, senza aggiungere fatti nuovi e senza toccare struttura o CSS. Includi la modifica nel commit "Titoli più incisivi AAAA-MM-GG".
