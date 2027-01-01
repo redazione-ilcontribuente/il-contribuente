@@ -2,13 +2,22 @@
 
 Valgono per la parte 1, la parte 2 e la parte 3 (Mario, 31/12/2026). Le istruzioni di ogni parte dicono di leggere questo file all'inizio e di seguirlo alla lettera. Se le istruzioni di una parte dicono una cosa diversa su un punto preciso, vale quella della parte. Non modificare questo file durante le esecuzioni automatiche.
 
+## 0. MAI IL NOME DEI GIORNALI NEL TESTO DEGLI ARTICOLI (Mario, 01/01/2027, regola permanente; PREVALE su ogni altra istruzione: SKILL.md, istruzioni delle parti 1, 2 e 3, prompt delle esecuzioni automatiche)
+
+In nessun articolo del quotidiano (tutte le sezioni: Primo piano, Confronto, Dall'estero, Italia, Cronaca dalle città, Europa, Mondo, Finanza, Benessere, Tecnologia, IA, La buona notizia) si citano le testate nel testo: mai «scrive l'Ansa», «riporta Adnkronos», «secondo L'Indipendente», «ricorda Abc News», «citato dal Kyiv Independent», «titola Open», «lo stesso giornale», «la stessa agenzia». Le testate stanno SOLO nel blocco «Fonti:» in fondo all'articolo, con i link.
+- Si attribuiscono invece le affermazioni alle persone e alle istituzioni che le fanno («ha detto Piantedosi», «secondo il ministero della Difesa russo», «sostiene l'esercito iraniano», «secondo lo studio dell'Università di Stoccolma»).
+- Ogni fatto scritto deve comunque essere nelle pagine linkate nel blocco «Fonti:» e letto davvero (punto 2): la regola cambia come si scrive, non cosa si verifica.
+- Nei media di Stato (Tass, Xinhua, Irna…) la versione si attribuisce al governo o all'ente che parla («secondo il Cremlino», «secondo il ministero»), non alla testata.
+- Valgono ancora il blocco «Fonti:», la «Citazione del giorno» con il suo link e le fonti di «Accadde oggi».
+- La parte 3, al controllo delle fonti (4i), toglie dal testo ogni nome di testata rimasto, senza cambiare i fatti.
+
 ## 1. FONTI: SOLO L'ELENCO TESTATO (Mario, 27/12/2026, regola permanente e obbligatoria)
 
 Le notizie si cercano e si prendono SOLO dalle testate di questo elenco: sono state provate una per una e si leggono per intero. Lo scopo è mettere a confronto, per ogni fatto, versioni diverse e contrastanti prese da fonti che si possono davvero leggere.
 - Ogni WebSearch per una notizia si fa con allowed_domains su UN SOLO sito dell'elenco (con più siti insieme il filtro fallisce). Prima le agenzie e le testate neutre, poi le versioni opposte del gruppo giusto.
 - Fuori elenco sono ammesse solo fonti ufficiali (governi, ministeri, parlamenti, tribunali, Onu e agenzie Onu, Ue, Nato, banche centrali, Istat, Mimit, comunicati ufficiali delle aziende sui propri conti), al massimo una per articolo, indicata come tale; per le foto Wikimedia Commons, per i video YouTube. Mai aggregatori, blog, siti copiati o testate non in elenco.
 - Se un fatto non è riportato da almeno 2 testate dell'elenco, non si usa: si sceglie un'altra notizia.
-- I gruppi servono SOLO a cercare le versioni opposte: nei testi non si scrivono mai etichette politiche delle testate. «(Stato)» = media di un governo, da citare sempre come tale («secondo l'agenzia di Stato russa Tass»).
+- I gruppi servono SOLO a cercare le versioni opposte: nei testi non si scrivono mai etichette politiche delle testate. «(Stato)» = media di un governo: la sua versione si attribuisce al governo che rappresenta (vedi punto 0), mai alla testata nel testo.
 - Ansa non va usata in ogni articolo.
 
 ELENCO (dominio da usare in allowed_domains tra parentesi):
@@ -31,7 +40,7 @@ NON USARE (la ricerca non le trova o il sito blocca la lettura): Corriere della 
 ## 2. APERTURA DELLE PAGINE E ATTRIBUZIONI (Mario, 09/12, 13/12 e 31/12/2026)
 
 - Per leggere un articolo fai PRIMA una WebSearch con allowed_domains sul sito della testata (un solo sito) e il titolo o il tema, poi apri con WebFetch l'URL esatto uscito dai risultati. Mai un URL scritto a mano, mai curl, wget o script Python per leggere pagine web. Se una pagina non si apre, apri un altro articolo della stessa testata sullo stesso fatto uscito dalla ricerca.
-- Un fatto si attribuisce a una testata («riporta l'Agi», «scrive il Kyiv Independent», «secondo…», «ricorda…») SOLO se hai letto quella pagina e il fatto c'è davvero. Se l'hai visto solo nel riassunto di un risultato di ricerca, NON scriverlo. Mai attribuire a una testata un fatto preso da un'altra, mai cifre (manifestanti, vittime, voti) senza una fonte precisa.
+- Un fatto si scrive (e la pagina va nel blocco «Fonti:») SOLO se hai letto quella pagina e il fatto c'è davvero. Nel testo il nome della testata non compare mai (punto 0). Se l'hai visto solo nel riassunto di un risultato di ricerca, NON scriverlo. Mai attribuire a una testata un fatto preso da un'altra, mai cifre (manifestanti, vittime, voti) senza una fonte precisa.
 - I link nel blocco .source sono quelli degli articoli usati, mai la homepage del giornale.
 
 ## 3. ISRAELE (Mario, 27/12/2026, regola permanente)
@@ -66,7 +75,7 @@ A. Prima di scrivere rispondi (solo per te) a 6 domande; se la risposta c'è nel
 B. Struttura degli articoli normali:
 - <p class="body"> (sempre visibile, 2-3 frasi): il fatto con il numero chiave nella prima frase. Mai iniziare con «Secondo…» o con il contesto.
 - Primo paragrafo di .body-extra, LE CIFRE: numeri, date, precedenti. Per ogni decisione di spesa o di entrate pubbliche (governo, Parlamento, Regioni, Ue, enti pubblici) c'è SEMPRE una frase che comincia con «Quanto costa:» con la cifra e la fonte, oppure «Quanto costa: non è noto, perché…». Non per aziende, Borsa, scienza o tecnologia. Niente ricerche in più per trovare la cifra.
-- Secondo paragrafo, LE VERSIONI: le parti a confronto, ognuna attribuita alla sua fonte.
+- Secondo paragrafo, LE VERSIONI: le parti a confronto, ognuna attribuita a chi parla (persona, governo, ente), mai alla testata (punto 0).
 - Terzo paragrafo (se serve), LA CONTRADDIZIONE: due fatti verificati messi uno accanto all'altro, senza commento.
 - Le card a più versioni (Confronto, Dall'estero, Italia, Europa, Mondo) hanno la loro struttura: per loro il punto B non vale.
 

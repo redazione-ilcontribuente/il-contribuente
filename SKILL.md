@@ -1337,7 +1337,8 @@ Regola vincolante e permanente (Mario, 20/9/2026; resa obbligatoria ed esclusiva
 - Mai siti aggregatori, blog, siti di contenuti copiati o testate non in elenco.
 - Se un fatto non è riportato da **almeno 2 testate dell'elenco**, non si usa: si sceglie un'altra notizia.
 - I gruppi («vicine al governo», «critiche», «versione di…») servono SOLO a cercare le versioni opposte. **Nei testi non si scrivono mai etichette politiche delle testate**: si scrive cosa riporta ciascuna fonte.
-- «(Stato)» = media di un governo: si cita sempre come versione di quel governo («secondo l'agenzia di Stato russa Tass»).
+- «(Stato)» = media di un governo: la sua versione si attribuisce al governo che rappresenta («secondo il Cremlino»), mai alla testata.
+- **MAI IL NOME DEI GIORNALI NEL TESTO DEGLI ARTICOLI (Mario, 01/01/2027, regola permanente, prevale su ogni altra regola di questo file):** nessuna sezione scrive «scrive l'Ansa», «riporta Adnkronos», «secondo L'Indipendente», «citato dal…» ecc. Le testate stanno solo nel blocco «Fonti:» in fondo all'articolo; nel testo le affermazioni si attribuiscono a persone e istituzioni. Dettagli in strumenti/regole_comuni.md, punto 0.
 
 ## Regole operative
 
