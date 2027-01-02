@@ -1,6 +1,6 @@
-# Regole comuni delle 3 parti de «Il Contribuente»
+# Regole comuni delle 4 parti de «Il Contribuente»
 
-Valgono per la parte 1, la parte 2 e la parte 3 (Mario, 31/12/2026). Le istruzioni di ogni parte dicono di leggere questo file all'inizio e di seguirlo alla lettera. Se le istruzioni di una parte dicono una cosa diversa su un punto preciso, vale quella della parte. Non modificare questo file durante le esecuzioni automatiche.
+Valgono per la parte 1, la parte 2, la parte 3 e la parte 4 (Mario, 31/12/2026; parte 4 aggiunta il 02/01/2027). Le istruzioni di ogni parte dicono di leggere questo file all'inizio e di seguirlo alla lettera. Se le istruzioni di una parte dicono una cosa diversa su un punto preciso, vale quella della parte. Non modificare questo file durante le esecuzioni automatiche.
 
 ## 0. MAI IL NOME DEI GIORNALI NEL TESTO DEGLI ARTICOLI (Mario, 01/01/2027, regola permanente; PREVALE su ogni altra istruzione: SKILL.md, istruzioni delle parti 1, 2 e 3, prompt delle esecuzioni automatiche)
 
@@ -96,3 +96,9 @@ Il titolo deve fermare il lettore e mostrare responsabilità o contraddizioni, u
 ## 8. NUOVO STILE — NON TOCCARE MAI (Mario, 26/12/2026)
 
 <style id="stile-quotidiano"> in <head>, <script id="stile-quotidiano-js"> prima di </body>, la barra <div class="mh-bar"> in cima alla .masthead, <nav class="sez-nav"> sotto la testata, <section class="ap-box" id="approfondimenti-box"> in cima a .main-col, il mappamondo dentro la card «Mappa delle notizie» e window.__GEO3D_DAY. Copiali identici. Se un blocco manca, rimettilo con python3 strumenti/stile_quotidiano.py index.html (non modificare lo script). L'indice <div class="toc-links"> è nascosto ma va aggiornato come sempre. Mai toccare: Petrolio Basilicata, la dashboard Sicurezza Pubblica e la sua foto fissa, la dashboard Dati immigrazione (la aggiorna Mario la domenica), il footer legale, i tre box Spazio partner (10 card .partner-card: 4 sponsor e 3+3 spazi vuoti), Analytics. Ultime news è eliminata per sempre.
+
+## 9. CHIAREZZA E TITOLI DIRETTI — PARTE 4 (Mario, 02/01/2027, regola permanente)
+
+Il lettore deve capire subito cosa sta succedendo. Vale per tutte le parti mentre scrivono, e alle 5:00 la parte 4 rilegge tutto il quotidiano (metodo completo in strumenti/parte4_chiarezza.md):
+- Ogni titolo, in tutto il quotidiano (h2, h3, .duel-headline, ticker, La buona notizia), dice subito CHI fa COSA, poi il dettaglio più grave. Esempio: «Trump bombarda l'Iran: colpite 11 città, Teheran risponde con i missili». Non partire da una citazione o da un numero che da soli non fanno capire il fatto. Tra forte e chiaro vince chiaro.
+- Testi: frasi corte, prima il fatto e il numero chiave, termini tecnici spiegati con parole comuni, niente nomi di esperti, centri studi o cifre che non aiutano a capire.
