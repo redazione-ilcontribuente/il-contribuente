@@ -53,6 +53,13 @@ Vale per OGNI titolo dell'edizione, nessuno escluso: h2 di tutte le sezioni, h3,
    - Playwright (chromium): nessuno scroll orizzontale a 1280 e 390 px, #primo-piano dentro .main-col, nessun errore JavaScript.
    - Non toccare template.html, le dashboard, Petrolio Basilicata, Spazio partner, Analytics, le foto fisse, la market bar, «Cosa succede oggi», «Accadde oggi».
 
+6b. CONTROLLO FINALE TOTALE — TITOLI E TESTI (Mario, 02/01/2027, obbligatorio, mai saltare). Dopo le riscritture e prima di pubblicare, rileggi con uno script TUTTO il quotidiano un'ultima volta, come un lettore che non sa niente:
+   - TITOLI: stampa una tabella con OGNI titolo (h2 di tutte le sezioni, h3, .duel-headline, voci del ticker, La buona notizia) e rispondi SÌ/NO a 3 domande: a) nelle prime parole c'è chi fa cosa (soggetto + verbo)? b) si capisce al primo colpo senza leggere l'articolo? c) è vero e preciso, con i dati non confermati attribuiti? Ogni NO: riscrivi e rifai la tabella finché sono tutti SÌ. Controlla anche che ogni voce del ticker sia uguale al suo titolo.
+   - TESTI: con lo script segnala in ogni articolo (p.body, .body-extra, .ipp, «Il fatto», «Da sapere per capire»): frasi oltre 35 parole; sigle in maiuscolo o parole tecniche non spiegate (es. gnl, Usmca, Pil, Bce, prognosi); nomi di giornali nel testo; «soldi», «Kyiv», «shock», «choc». Poi leggi la prima frase di ogni articolo: deve dire il fatto e il numero chiave. Correggi ogni segnalazione e rilancia finché non ne resta nessuna.
+   - Rilancia controlla_titoli.py («OK») e controlla_pagina.py («OK»).
+
+ORARIO (Mario, 02/01/2027): tutto deve essere pubblicato ENTRO LE 6:00 (ora di Roma). Se alle 5:50 non hai finito, pubblica subito quello che hai già corretto (dopo controlla_pagina.py «OK») e scrivi nel report cosa è rimasto da fare.
+
 7. Pubblica: un solo commit "Articoli riscritti in modo più chiaro AAAA-MM-GG" solo con index.html; git fetch + rebase, mai push --force (se il push è rifiutato, rifai fetch + rebase, massimo 3 volte). Se non c'è nulla da cambiare, nessun commit.
 
 8. Report (stesso testo con SendUserMessage e PushNotification, in italiano semplice, massimo 80 parole):
