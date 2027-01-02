@@ -4,6 +4,10 @@ Regola permanente (Mario, 02/01/2027). Gira ogni mattina alle 5:00, DOPO la part
 
 Perché esiste (Mario, 02/01/2027): «il lettore deve capire subito cosa sta succedendo». Le parti 1 e 2 scrivono testi fitti, tradotti dall'inglese, pieni di cifre, nomi di esperti e parole tecniche; titoli che partono da una citazione invece che dal fatto. Ogni giorno lo stesso problema. La parte 4 è l'ultimo passaggio prima che il lettore apra il giornale.
 
+## TITOLI DIRETTI E CHIARI IN TUTTO IL QUOTIDIANO (Mario, 02/01/2027, regola permanente)
+
+Vale per OGNI titolo dell'edizione, nessuno escluso: h2 di tutte le sezioni, h3, .duel-headline, voci del ticker, titoli di «Cosa succede oggi», «Accadde oggi» e «La buona notizia». Ogni titolo dice subito chi fa cosa, con parole semplici, senza giri di parole: prima il soggetto e il verbo, poi il dettaglio più grave. Esempio approvato da Mario: «Trump bombarda l'Iran: colpite 11 città, Teheran risponde con i missili». Da evitare: titoli che partono da una citazione o da un numero che da soli non fanno capire il fatto («La lunga attesa è finita»: Trump riapre…; «37% delle chat con Replika…»).
+
 ## La psicologia: come pensare
 
 - Scrivi per chi legge di corsa sul telefono e non sa niente della notizia. Dopo il titolo deve sapere CHI ha fatto COSA. Dopo la prima frase deve sapere quanto è grave.
@@ -14,7 +18,7 @@ Perché esiste (Mario, 02/01/2027): «il lettore deve capire subito cosa sta suc
 
 ## Il metodo, passo per passo
 
-1. Preparazione. Dalla cartella del repository (clonalo se manca, con storia di 3 giorni): git fetch; controlla che su origin/main ci sia il commit di oggi della parte 3 («Approfondimenti fissi aggiornati AAAA-MM-GG» oppure «Archivio AAAA-MM-GG» con la data di ieri, commit fatto oggi). Se non c'è, git fetch ogni 5 minuti fino alle 6:30, poi procedi comunque e segnalalo nel report. Leggi per intero strumenti/regole_comuni.md e seguilo (fonti, regola Israele, nomi dei giornali mai nel testo, lunghezze, «Quanto costa:»). Dove questo file dice una cosa diversa, vale questo file.
+1. Preparazione. Dalla cartella del repository (clonalo se manca, con storia di 3 giorni): git fetch; controlla che su origin/main ci sia il commit di oggi della parte 3 («Approfondimenti fissi aggiornati AAAA-MM-GG» oppure «Archivio AAAA-MM-GG» con la data di ieri, commit fatto oggi). Se non c'è, git fetch ogni 5 minuti fino alle 5:30 (Mario, 02/01/2027: non oltre), poi procedi comunque e segnalalo nel report. Leggi per intero strumenti/regole_comuni.md e seguilo (fonti, regola Israele, nomi dei giornali mai nel testo, lunghezze, «Quanto costa:»). Dove questo file dice una cosa diversa, vale questo file.
 
 2. Estrai il testo. Con uno script Python stampa, sezione per sezione (primo-piano, confronto, estero, italia, disagio, europa, mondo, finanza, benessere, tecnologia, ia, buona-notizia): h2 .section-title, «Da sapere per capire» (.context-box), «Il fatto» e «In poche parole» delle card a due versioni (.duel-fact-text), .duel-headline, h3, p.body, .body-extra, .ipp, e i link del blocco .source. Leggili tutti, come un lettore.
 
